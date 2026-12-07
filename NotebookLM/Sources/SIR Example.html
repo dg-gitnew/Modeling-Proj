@@ -1,0 +1,10 @@
+<p>SIR Example
+Import your libraries -- notice we need the odeint for continuous systems
+import numpy as np from scipy.integrate import odeint import matplotlib.pyplot as plt
+#Define the ODE. #Let your first state variable = x[0], your second state variable = x[1], and your third state variable = x[2] #You return [sdot equation , idot equation , rdot equation]
+def dx_dt(x,t): return [-beta <em>x[0]</em>  <em>x[0]</em>  <em>x[1],gamma</em> x[1]]
+#Parameters beta=.3 gamma=.2
+#Define the time interval where: t_initial=0, t_final=100, #_integration points=10000 t=np.linspace(0,100,10000)
+#Define the initial condition vector (starting value) = [s0,i0,r0] IC=[.9,.1,0]
+#Solve the ODE solution=odeint(dx_dt,IC,t)
+#This first plot looks at the time series in (t,s),(t,i),(t,r) plt.plot(t,solution[:,0],&#39;b&#39;) plt.plot(t,solution[:,1],&#39;orange&#39;) plt.plot(t,solution[:,2],&#39;magenta&#39;) plt.ylim(0,1) plt.xlabel(&#39;Time&#39;) plt.ylabel(&#39;Population&#39;)</p>

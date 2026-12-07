@@ -1,0 +1,80 @@
+SUAR MODEL: SENSITIVITY ANALYSIS
+================================
+
+Methodology
+Each parameter is increased and decreased by 20% independently, with all other parameters and initial conditions held constant.
+The outcomes are total active users U(4)+A(4) and addicted users A(4).
+Normalized sensitivity = [Y(1.2p) - Y(0.8p)] / [0.4 Y(p)].
+Positive values indicate that increasing the parameter increases the outcome; negative values indicate the opposite.
+For example, a coefficient of -0.5 implies an approximate 0.5% reduction in the outcome for a 1% parameter increase near the baseline.
+
+Results by substance
+
+Alcohol
+-------
+Baseline year-4 active users: 389.41 per 1,000.
+Baseline year-4 addicted users: 101.94 per 1,000.
+Largest absolute sensitivity for active use: mu (student turnover), -0.422.
+Top three parameters excluding student turnover for active use:
+  delta_1 (casual user cessation): -0.302
+  alpha (independent initiation): +0.252
+  beta_U (peer influence from casual users): +0.188
+Largest absolute sensitivity for addiction: mu (student turnover), -0.735.
+Top three parameters excluding student turnover for addiction:
+  gamma (progression to addiction): +0.711
+  delta_1 (casual user cessation): -0.227
+  delta_2 (addiction recovery): -0.199
+
+Nicotine (Vaping)
+-----------------
+Baseline year-4 active users: 293.12 per 1,000.
+Baseline year-4 addicted users: 145.78 per 1,000.
+Largest absolute sensitivity for active use: mu (student turnover), -0.537.
+Top three parameters excluding student turnover for active use:
+  alpha (independent initiation): +0.408
+  beta_U (peer influence from casual users): +0.233
+  delta_1 (casual user cessation): -0.154
+Largest absolute sensitivity for addiction: mu (student turnover), -0.714.
+Top three parameters excluding student turnover for addiction:
+  gamma (progression to addiction): +0.545
+  alpha (independent initiation): +0.348
+  beta_U (peer influence from casual users): +0.203
+
+Marijuana
+---------
+Baseline year-4 active users: 250.62 per 1,000.
+Baseline year-4 addicted users: 55.10 per 1,000.
+Largest absolute sensitivity for active use: mu (student turnover), -0.478.
+Top three parameters excluding student turnover for active use:
+  delta_1 (casual user cessation): -0.422
+  alpha (independent initiation): +0.368
+  beta_U (peer influence from casual users): +0.202
+Largest absolute sensitivity for addiction: mu (student turnover), -0.772.
+Top three parameters excluding student turnover for addiction:
+  gamma (progression to addiction): +0.708
+  delta_2 (addiction recovery): -0.306
+  delta_1 (casual user cessation): -0.306
+
+Unprescribed Opioids
+--------------------
+Baseline year-4 active users: 55.80 per 1,000.
+Baseline year-4 addicted users: 32.44 per 1,000.
+Largest absolute sensitivity for active use: alpha (independent initiation), +0.622.
+Top three parameters excluding student turnover for active use:
+  alpha (independent initiation): +0.622
+  beta_U (peer influence from casual users): +0.084
+  delta_1 (casual user cessation): -0.080
+Largest absolute sensitivity for addiction: mu (student turnover), -0.758.
+Top three parameters excluding student turnover for addiction:
+  alpha (independent initiation): +0.510
+  gamma (progression to addiction): +0.467
+  delta_2 (addiction recovery): -0.081
+
+Mathematical interpretation
+The direct progression term gamma*U cancels when the U and A equations are added. Gamma can still affect active use indirectly because peer influence and cessation differ between U and A.
+
+Limitations
+These are one-at-a-time, local finite-difference sensitivity estimates under the supplied parameter assumptions, not empirical causal estimates. The 20% perturbation is an analyst-selected scenario, not a confidence interval.
+The model includes continuous entry of susceptible students and departure from all compartments; it is an open college population, not a fixed cohort.
+Population turnover is a structural assumption rather than a direct prevention or treatment intervention.
+The supplied parameter values are not independently validated by this script.

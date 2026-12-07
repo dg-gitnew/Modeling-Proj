@@ -1,0 +1,75 @@
+{
+  "title": "intervention_effects_simulation.png",
+  "type": "ARTIFACT_TYPE_FILE",
+  "sources": [{
+    "sourceId": {
+      "id": "cbdc1670-4f60-4231-9566-b69cd96fdcb5"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "f13650e8-1930-4e85-83e4-bf2c2b3ab6b9"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "55e30955-7319-469e-aff2-0f6a749bb05c"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "e29032ff-4a78-46c4-9971-e1e4e4a29ef6"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "31a2317a-ef48-4cdc-adbe-ca1bb8f8a5f0"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "c2e0b278-7c1c-41ee-ae98-949e25383fba"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_TEXT"
+  }, {
+    "sourceId": {
+      "id": "7a33ce96-49f0-408f-a7ed-b9b82c56c5a4"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "83586620-61cd-4bac-9829-6fe305d3cf2d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_URL"
+  }, {
+    "sourceId": {
+      "id": "b3ecb899-3a31-4993-a278-ec581a812343"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "89b80a70-520c-43c6-831a-18eb5b40432a"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_URL"
+  }, {
+    "sourceId": {
+      "id": "0e943bfb-27b0-4851-9938-6604a22f3720"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "07fc11db-461b-4a48-982e-5d336cbb3170"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_MARKDOWN"
+  }, {
+    "sourceId": {
+      "id": "5922bd99-3ddc-472c-bdb8-886178a90a6d"
+    },
+    "sourceContentType": "SOURCE_CONTENT_TYPE_URL"
+  }],
+  "status": "ARTIFACT_STATUS_READY",
+  "file": {
+    "fileName": "intervention_effects_simulation.png",
+    "mimeType": "image/png"
+  }
+}

@@ -1,0 +1,36 @@
+<p>You need to import any libraries you will be using. This will always be the first step! You may/may not need certain ones for different situations.</p>
+<p>import numpy as np</p>
+<p>from scipy.integrate import odeint</p>
+<p>import matplotlib.pyplot as plt</p>
+<p>Continuous-time code (1D ode)</p>
+<p>#Define the ODE. In the (I,t): I represents the state variable vector and t is time.</p>
+<p>def dI_dt(I,t):</p>
+<p>return [-alpha*I[0]]</p>
+<p>#Parameters</p>
+<p>alpha=3/10</p>
+<p>#Define the time interval where: t_initial=0, t_final=15, #_steps=100</p>
+<p>t=np.linspace(0,15,100)</p>
+<p>#Define the initial condition vector (starting value)</p>
+<p>IC=[100]</p>
+<p>#Solve the ODE</p>
+<p>cont_solution=odeint(dI_dt,IC,t)</p>
+<p>Discrete-time code (1D map)</p>
+<p>#Define the time interval where: t_initial=0, t_final=15+dt, dt=step size change</p>
+<p>dt=.5</p>
+<p>time=np.arange(0,15+dt,dt)</p>
+<p>#Initialize the solution vector for the length of how many steps I am taking</p>
+<p>I=np.zeros(len(time))</p>
+<p>#Parameters</p>
+<p>p=alpha*dt</p>
+<p>#Define the initial condition vector (starting value)</p>
+<p>I[0]=100</p>
+<p>#Iteratively solve the map</p>
+<p>for n in range(len(time)-1):</p>
+<p>I[n+1]=I[n]-p*I[n]</p>
+<p>Plotting the solutions</p>
+<p>plt.plot(t,cont_solution[:,0])</p>
+<p>plt.plot(time, I,&#39;.&#39;)</p>
+<p>plt.xlabel(&#39;Time (Days)&#39;)</p>
+<p>plt.ylabel(&#39;Number of Infected People&#39;)</p>
+<p>plt.ylim(0,100.5)</p>
+<p>plt.xlim(-.1,15)</p>

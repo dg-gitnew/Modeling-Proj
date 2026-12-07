@@ -1,0 +1,28 @@
+<p>You need to import any libraries you will be using. This will always be the first step! You may/may not need certain ones for different situations.</p>
+<p>import numpy as np</p>
+<p>from scipy.integrate import odeint</p>
+<p>import matplotlib.pyplot as plt</p>
+<p>Helpful python notation for different functions</p>
+<p>#For square roots, do np.sqrt(x[n])</p>
+<p>#For exponentials, do np.exp(x[n])</p>
+<p>#For raising things to powers, do (x[n])**power</p>
+<p>#For trig, do np.sin(x[n]), np.cos(x[n]), np.tan(x[n])</p>
+<p>#If you do multiplication, make sure to put &#39;<em>&#39;: 4</em>x[n]</p>
+<p>Code for running a specific discrete time model for a chosen time, timestep, and initial condition</p>
+<p>dt=.5 #Timestep</p>
+<p>time=np.arange(0,15+dt,dt) #This is of the form (initial time, final time + dt, dt). So here the initial time is 0 and the final time is 15.</p>
+<p>#Initialize the solution vector for the length of how many steps I am taking.</p>
+<p>x=np.zeros(len(time))</p>
+<p>#Parameters, if you have them, you should define here. You might not have any.</p>
+<p>p=.5</p>
+<p>#Define the initial condition, which is your starting value at the initial time. Change this to see different things happen after you plot.</p>
+<p>x[0]=100</p>
+<p>#Iteratively solve the map, you only need to change the second line here on the right hand side to match the map you are trying to plot.</p>
+<p>for n in range(len(time)-1):</p>
+<p>x[n+1]=x[n]-p*x[n]</p>
+<p>Plotting your solution from the block of code above</p>
+<p>plt.plot(time,x,&#39;o&#39;)</p>
+<p>plt.xlabel(&#39;x label&#39;) #You can put in what you want the labels to say.</p>
+<p>plt.ylabel(&#39;y label&#39;)</p>
+<p>plt.xlim(0,15) #This is of the form (smallest x, largest x).</p>
+<p>plt.ylim(0,100) #This is of the form (smallest y, largest y).</p>

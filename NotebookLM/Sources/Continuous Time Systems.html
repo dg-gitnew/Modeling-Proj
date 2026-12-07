@@ -1,0 +1,11 @@
+<p>Continuous Time Systems
+Import your libraries -- notice we need the odeint for continuous systems
+import numpy as np from scipy.integrate import odeint import matplotlib.pyplot as plt
+Example
+#Define the ODE. #Let your first state variable = x[0] and your second state variable = x[1] #You return [xdot equation , ydot equation]
+def dx_dt(x,t): return [a <em>x[0]-b</em> x[0] <em>x[1] , -c</em> x[1]+d*x[0]*x[1]]
+#Parameters a=.8 b=.01 c=.2 d=.002
+#Define the time interval where: t_initial=0, t_final=100, #_integration points=10000 t=np.linspace(0,100,10000)
+#Define the initial condition vector (starting value) = [x0,y0] IC=[1000,50]
+#Solve the ODE cont_solution=odeint(dx_dt,IC,t)
+#This first plot looks at the time series in (t,x)/(t,y) plt.plot(t,cont_solution[:,0]) plt.plot(t,cont_solution[:,1]) plt.xlabel(&#39;Time&#39;) plt.ylabel(&#39;Population Size&#39;) plt.show() #This second plot looks at the phase plane in (x,y) space plt.plot(cont_solution[:,0],cont_solution[:,1])</p>

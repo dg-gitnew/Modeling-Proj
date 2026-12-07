@@ -1,0 +1,65 @@
+﻿Substance,Outcome,Rank,Parameter,Sensitivity,Absolute Sensitivity
+Alcohol,Active Sensitivity,1,mu,-0.42154436,0.42154436
+Alcohol,Active Sensitivity,2,delta_1,-0.30182103,0.30182103
+Alcohol,Active Sensitivity,3,alpha,0.25166768,0.25166768
+Alcohol,Active Sensitivity,4,beta_U,0.18761577,0.18761577
+Alcohol,Active Sensitivity,5,rho,0.16249560,0.16249560
+Alcohol,Active Sensitivity,6,delta_2,-0.04019622,0.04019622
+Alcohol,Active Sensitivity,7,beta_A,0.02502060,0.02502060
+Alcohol,Active Sensitivity,8,gamma,0.01431459,0.01431459
+Alcohol,Addiction Sensitivity,1,mu,-0.73477250,0.73477250
+Alcohol,Addiction Sensitivity,2,gamma,0.71073110,0.71073110
+Alcohol,Addiction Sensitivity,3,delta_1,-0.22722715,0.22722715
+Alcohol,Addiction Sensitivity,4,delta_2,-0.19930236,0.19930236
+Alcohol,Addiction Sensitivity,5,alpha,0.15704911,0.15704911
+Alcohol,Addiction Sensitivity,6,beta_U,0.13122745,0.13122745
+Alcohol,Addiction Sensitivity,7,rho,0.09815594,0.09815594
+Alcohol,Addiction Sensitivity,8,beta_A,0.01489334,0.01489334
+Nicotine (Vaping),Active Sensitivity,1,mu,-0.53722839,0.53722839
+Nicotine (Vaping),Active Sensitivity,2,alpha,0.40814563,0.40814563
+Nicotine (Vaping),Active Sensitivity,3,beta_U,0.23307765,0.23307765
+Nicotine (Vaping),Active Sensitivity,4,delta_1,-0.15398747,0.15398747
+Nicotine (Vaping),Active Sensitivity,5,beta_A,0.11808763,0.11808763
+Nicotine (Vaping),Active Sensitivity,6,rho,0.11738115,0.11738115
+Nicotine (Vaping),Active Sensitivity,7,delta_2,-0.05175145,0.05175145
+Nicotine (Vaping),Active Sensitivity,8,gamma,0.00915541,0.00915541
+Nicotine (Vaping),Addiction Sensitivity,1,mu,-0.71355008,0.71355008
+Nicotine (Vaping),Addiction Sensitivity,2,gamma,0.54491594,0.54491594
+Nicotine (Vaping),Addiction Sensitivity,3,alpha,0.34796798,0.34796798
+Nicotine (Vaping),Addiction Sensitivity,4,beta_U,0.20276441,0.20276441
+Nicotine (Vaping),Addiction Sensitivity,5,delta_1,-0.13979744,0.13979744
+Nicotine (Vaping),Addiction Sensitivity,6,delta_2,-0.13070463,0.13070463
+Nicotine (Vaping),Addiction Sensitivity,7,rho,0.09733218,0.09733218
+Nicotine (Vaping),Addiction Sensitivity,8,beta_A,0.08937390,0.08937390
+Marijuana,Active Sensitivity,1,mu,-0.47765802,0.47765802
+Marijuana,Active Sensitivity,2,delta_1,-0.42159070,0.42159070
+Marijuana,Active Sensitivity,3,alpha,0.36766045,0.36766045
+Marijuana,Active Sensitivity,4,beta_U,0.20176436,0.20176436
+Marijuana,Active Sensitivity,5,rho,0.19734155,0.19734155
+Marijuana,Active Sensitivity,6,delta_2,-0.05459655,0.05459655
+Marijuana,Active Sensitivity,7,beta_A,0.02109505,0.02109505
+Marijuana,Active Sensitivity,8,gamma,0.01953262,0.01953262
+Marijuana,Addiction Sensitivity,1,mu,-0.77221003,0.77221003
+Marijuana,Addiction Sensitivity,2,gamma,0.70826734,0.70826734
+Marijuana,Addiction Sensitivity,3,delta_2,-0.30615724,0.30615724
+Marijuana,Addiction Sensitivity,4,delta_1,-0.30559199,0.30559199
+Marijuana,Addiction Sensitivity,5,alpha,0.22607765,0.22607765
+Marijuana,Addiction Sensitivity,6,beta_U,0.13793469,0.13793469
+Marijuana,Addiction Sensitivity,7,rho,0.11343081,0.11343081
+Marijuana,Addiction Sensitivity,8,beta_A,0.01312090,0.01312090
+Unprescribed Opioids,Active Sensitivity,1,alpha,0.62230331,0.62230331
+Unprescribed Opioids,Active Sensitivity,2,mu,-0.61510397,0.61510397
+Unprescribed Opioids,Active Sensitivity,3,beta_U,0.08445270,0.08445270
+Unprescribed Opioids,Active Sensitivity,4,delta_1,-0.07975268,0.07975268
+Unprescribed Opioids,Active Sensitivity,5,rho,0.07490619,0.07490619
+Unprescribed Opioids,Active Sensitivity,6,beta_A,0.05475475,0.05475475
+Unprescribed Opioids,Active Sensitivity,7,delta_2,-0.03288512,0.03288512
+Unprescribed Opioids,Active Sensitivity,8,gamma,0.01414053,0.01414053
+Unprescribed Opioids,Addiction Sensitivity,1,mu,-0.75836693,0.75836693
+Unprescribed Opioids,Addiction Sensitivity,2,alpha,0.51046420,0.51046420
+Unprescribed Opioids,Addiction Sensitivity,3,gamma,0.46674888,0.46674888
+Unprescribed Opioids,Addiction Sensitivity,4,delta_2,-0.08065829,0.08065829
+Unprescribed Opioids,Addiction Sensitivity,5,delta_1,-0.07652714,0.07652714
+Unprescribed Opioids,Addiction Sensitivity,6,beta_U,0.07191993,0.07191993
+Unprescribed Opioids,Addiction Sensitivity,7,rho,0.06718315,0.06718315
+Unprescribed Opioids,Addiction Sensitivity,8,beta_A,0.04094443,0.04094443

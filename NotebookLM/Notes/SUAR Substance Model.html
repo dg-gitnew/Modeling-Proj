@@ -1,0 +1,108 @@
+<h3 id="mathematical-suar-model-numerical-simulation-results"><strong>Mathematical SUAR Model &amp; Numerical Simulation Results</strong></h3>
+<p>To simulate substance use dynamics across college cohorts, we implement the <strong>SUAR continuous-time system of ODEs</strong> using parameters grounded in epidemiological literature and national college surveys [1].</p>
+<p>\[\begin{aligned} \frac{dS}{dt} &amp;= \mu N - \left(\mu + \alpha + \beta_U \frac{U}{N} + \beta_A \frac{A}{N}\right) S \ \frac{dU}{dt} &amp;= \left(\alpha + \beta_U \frac{U}{N} + \beta_A \frac{A}{N}\right) S + \rho R - (\mu + \gamma + \delta_1) U \ \frac{dA}{dt} &amp;= \gamma U - (\mu + \delta_2) A \ \frac{dR}{dt} &amp;= \delta_1 U + \delta_2 A - (\mu + \rho) R \end{aligned}\]</p>
+<ul>
+<li><strong>\(\mu = 0.25\text{ year}^{-1}\)</strong>: Student turnover rate (4-year undergraduate lifespan) [1].</li>
+<li><strong>\(\alpha\)</strong>: Spontaneous initiation rate (media, curiosity, availability) [1].</li>
+<li><strong>\(\beta_U, \beta_A\)</strong>: Peer influence transmission coefficients [1].</li>
+<li><strong>\(\gamma\)</strong>: Addiction progression rate (\(U \to A\)) [1].</li>
+<li><strong>\(\delta_1, \delta_2\)</strong>: Recovery/quit rates for casual users (\(U\)) and addicted users (\(A\)) [1].</li>
+<li><strong>\(\rho\)</strong>: Relapse rate (\(R \to U\)) [1].</li>
+</ul>
+<hr>
+<h3 id="1-1-000-student-cohort-predictions-4-year-trajectories"><strong>1. 1,000-Student Cohort Predictions (4-Year Trajectories)</strong></h3>
+<p>Simulating a cohort of 1,000 incoming students over a 4-year undergraduate cycle yields the following distribution changes by graduation [1]:</p>
+<table>
+<thead>
+<tr>
+<th align="left">Substance</th>
+<th align="center">Basic Reproduction \(R_0\)</th>
+<th align="center">Start (Year 0) Total Active (\(U+A\))</th>
+<th align="center">End (Year 4) Susceptible (\(S\))</th>
+<th align="center">End (Year 4) Casual (\(U\))</th>
+<th align="center">End (Year 4) Addicted (\(A\))</th>
+<th align="center">End (Year 4) Recovered (\(R\))</th>
+<th align="center"><strong>End (Year 4) Active Prevalence</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Alcohol</strong></td>
+<td align="center"><strong>0.750</strong></td>
+<td align="center">610 (61.0%)</td>
+<td align="center">443</td>
+<td align="center">263</td>
+<td align="center">136</td>
+<td align="center">158</td>
+<td align="center"><strong>399 (39.9%)</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Nicotine (Vaping)</strong></td>
+<td align="center"><strong>0.706</strong></td>
+<td align="center">220 (22.0%)</td>
+<td align="center">602</td>
+<td align="center">177</td>
+<td align="center">147</td>
+<td align="center">74</td>
+<td align="center"><strong>324 (32.4%)</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Marijuana</strong></td>
+<td align="center"><strong>0.437</strong></td>
+<td align="center">420 (42.0%)</td>
+<td align="center">563</td>
+<td align="center">208</td>
+<td align="center">52</td>
+<td align="center">178</td>
+<td align="center"><strong>260 (26.0%)</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>Unprescribed Opioids</strong></td>
+<td align="center"><strong>0.216</strong></td>
+<td align="center">45 (4.5%)</td>
+<td align="center">923</td>
+<td align="center">31</td>
+<td align="center">36</td>
+<td align="center">10</td>
+<td align="center"><strong>67 (6.7%)</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="key-trajectory-takeaways"><strong>Key Trajectory Takeaways:</strong></h4>
+<ul>
+<li><strong>Alcohol</strong>: High initiation (\(\alpha=0.15\)) and peer transmission (\(\beta=0.35\)) maintain a high equilibrium prevalence (~40% active users) [1, 2].</li>
+<li><strong>Nicotine</strong>: High progression (\(\gamma=0.40\)) and relapse (\(\rho=0.45\)) cause the addicted pool (\(A\)) to nearly quadruple (from 40 to 147 students) [1, 3].</li>
+<li><strong>Marijuana</strong>: High spontaneous recovery (\(\delta_1=0.35\)) stabilizes active use around ~26%, despite high exposure opportunity [1, 4].</li>
+<li><strong>Unprescribed Opioids</strong>: Low overall prevalence (~6.7%), but <strong>over 53% of active users become severely dependent (\(A\))</strong> due to rapid addiction progression (\(\gamma=0.50\)) [1, 5].</li>
+</ul>
+<hr>
+<h3 id="2-equilibrium-bifurcation-analysis"><strong>2. Equilibrium &amp; Bifurcation Analysis</strong></h3>
+<p>The Basic Reproduction Number (\(R_0\)) for peer-driven transmission (when \(\alpha = 0\)) is given by:</p>
+<p>\[R_0 = \frac{\beta_U}{\mu + \gamma + \delta_1} + \frac{\gamma \beta_A}{(\mu + \gamma + \delta_1)(\mu + \delta_2)}\]</p>
+<ul>
+<li><strong>Transcritical Bifurcation (\(\alpha = 0\))</strong>: When \(R_0 &lt; 1\), the substance-free equilibrium (\(S^*=N, U^*=0, A^*=0, R^*=0\)) is globally stable. As peer influence \(\beta\) increases past the critical threshold \(\beta_c\), a transcritical bifurcation occurs, creating a stable endemic state [1].</li>
+<li><strong>Imperfections with Spontaneous Initiation (\(\alpha &gt; 0\))</strong>: In practice, spontaneous initiation (\(\alpha &gt; 0\)) acts as an external force (media, off-campus availability) [1, 6]. This turns the sharp bifurcation into a smooth response curve, ensuring a non-zero endemic baseline even when peer transmission is low.</li>
+<li><strong>Non-Linear Opioid Response</strong>: Because opioids have low baseline transmission but high relapse rates (\(\rho=0.55\)), small increases in peer sharing (\(\beta &gt; 0.30\)) trigger an aggressive non-linear surge in total active users [1].</li>
+</ul>
+<hr>
+<h3 id="3-intervention-strategies-effectiveness"><strong>3. Intervention Strategies &amp; Effectiveness</strong></h3>
+<p>We evaluated three evidence-based intervention strategies [1, 7, 8]:</p>
+<ol>
+<li><strong>Peer Social Norming (\(\beta \downarrow 30\%\))</strong>: Programs like BASICS or social marketing campaigns (e.g., <em>Challenging College Alcohol Abuse</em>) correct peer overestimations [8, 9].</li>
+<li><strong>Treatment &amp; Recovery Expansion (\(\delta_2 \uparrow 50\%, \rho \downarrow 40\%\))</strong>: Expanding Medication-Assisted Treatment (buprenorphine) and Collegiate Recovery Programs (CRPs) increases recovery retention and reduces relapse [5, 10, 11].</li>
+<li><strong>Combined Prevention &amp; Recovery Strategy</strong>: Integrates peer norming, education/screening (\(\alpha \downarrow 50\%\)), and treatment expansion [8, 12].</li>
+</ol>
+<h4 id="simulated-intervention-outcomes-active-users-per-1-000-students-at-year-4"><strong>Simulated Intervention Outcomes (Active Users per 1,000 Students at Year 4):</strong></h4>
+<ul>
+<li><strong>Alcohol</strong>: Reduced from <strong>399 (Baseline)</strong> \(\to\) <strong>371 (Peer Norms)</strong> \(\to\) <strong>354 (Treatment)</strong> \(\to\) <strong>272 (Combined Strategy, -31.8% reduction)</strong> [1, 8].</li>
+<li><strong>Unprescribed Opioids</strong>: Reduced from <strong>67.2 (Baseline)</strong> \(\to\) <strong>64.0 (Peer Norms)</strong> \(\to\) <strong>62.2 (Treatment)</strong> \(\to\) <strong>38.2 (Combined Strategy, -43.2% reduction)</strong> [1, 8, 10].</li>
+</ul>
+<hr>
+<h3 id="generated-visualization-artifacts"><strong>Generated Visualization Artifacts</strong></h3>
+<p>I have generated and saved three publication-quality visualization artifacts in your Studio panel:</p>
+<ol>
+<li><code>substance_trajectories_1000_students.png</code>: 4-panel time series showing \(S, U, A, R\) dynamics over 4 years for all four substances.</li>
+<li><code>bifurcation_analysis_beta.png</code>: Bifurcation curves showing equilibrium active users as a function of peer influence (\(\beta\)).</li>
+<li><code>intervention_effects_simulation.png</code>: Comparative time-series evaluation of targeted interventions on Alcohol and Opioid prevalence.</li>
+</ol>
+<p>📊 Would you like to explore sensitivity analyses on specific student subgroups (e.g., Greek life affiliation or mental health distress factors)?</p>

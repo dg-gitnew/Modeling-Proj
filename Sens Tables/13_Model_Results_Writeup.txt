@@ -1,0 +1,30 @@
+SUAR MODEL: SIMULATION RESULTS
+==============================
+
+Four-year trajectories (students per 1,000)
+
+Alcohol: active use changes from 610 to 389.41 students; year-4 addiction is 101.94 students.
+Nicotine (Vaping): active use changes from 220 to 293.12 students; year-4 addiction is 145.78 students.
+Marijuana: active use changes from 420 to 250.62 students; year-4 addiction is 55.10 students.
+Unprescribed Opioids: active use changes from 45 to 55.80 students; year-4 addiction is 32.44 students.
+
+Reproduction numbers (assuming alpha = 0, including relapse)
+Alcohol: R0 = 0.863.
+Nicotine (Vaping): R0 = 0.823.
+Marijuana: R0 = 0.543.
+Unprescribed Opioids: R0 = 0.221.
+The reproduction number is a peer-transmission threshold for the hypothetical system without independent initiation. The baseline model has positive alpha, so this is not a claim that substance use disappears when R0 < 1.
+
+Peer influence sweep
+Both peer influence parameters are varied proportionally. Outcomes are evaluated at year 30; convergence to equilibrium and the existence of a bifurcation are not established by this sweep.
+
+Intervention scenarios (year 4)
+Peer norming: beta_U and beta_A decrease 30%. Treatment expansion: delta_2 increases 50% and rho decreases 40%. Combined strategy also decreases alpha 50%.
+Alcohol - Peer Norming (-30% beta): 364.19 active users (+6.48% reduction relative to baseline).
+Alcohol - Treatment Expansion: 352.78 active users (+9.41% reduction relative to baseline).
+Alcohol - Combined Strategy: 271.22 active users (+30.35% reduction relative to baseline).
+Unprescribed Opioids - Peer Norming (-30% beta): 53.53 active users (+4.06% reduction relative to baseline).
+Unprescribed Opioids - Treatment Expansion: 52.65 active users (+5.63% reduction relative to baseline).
+Unprescribed Opioids - Combined Strategy: 34.00 active users (+39.06% reduction relative to baseline).
+
+All intervention outcomes are conditional model projections based on assumed rates, not verified treatment effects.

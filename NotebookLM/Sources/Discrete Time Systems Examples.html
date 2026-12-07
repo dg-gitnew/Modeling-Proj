@@ -1,0 +1,17 @@
+<p>Discrete Time Systems Examples import numpy as np import matplotlib.pyplot as plt
+Example
+dt=1 time=np.arange(0,20+dt,dt)
+x=np.zeros(len(time)) y=np.zeros(len(time))
+x[0]=.1 y[0]=.1
+for n in range(len(time)-1): x[n+1]=x[n]+y[n] y[n+1]=x[n]
+plt.plot(time,x,&#39;o-&#39;) plt.plot(time,y,&#39;o-&#39;) plt.show() plt.plot(x,y,&#39;o-&#39;)
+Another Example
+dt=1 time=np.arange(0,20+dt,dt)
+L=np.zeros(len(time)) R=np.zeros(len(time))
+r=.95
+L[0]=.75 R[0]=.1
+for n in range(len(time)-1): L[n+1]=L[n]+r <em>L[n]</em> (1-R[n]-L[n]) R[n+1]=R[n]+r <em>R[n]</em> (1-R[n]-L[n])
+plt.plot(time,L,&#39;blue&#39;) plt.plot(time,R,&#39;red&#39;) plt.plot(time,1-L-R,&#39;green&#39;)
+plt.plot(L,R,&#39;.&#39;)
+x=np.linspace(0,1,100) plt.plot(x,1-x,&#39;k--&#39;)
+plt.xlim(0,1) plt.ylim(0,1)</p>

@@ -1,0 +1,16 @@
+<p>Markov Chains
+Import libraries import random   # for random functions import matplotlib.pyplot as plt  # for plotting import numpy as np         # for matrices import numpy.linalg as la  #    and linear algebra
+Here&#39;s a simple Markov chain given by a <a href="https://drive.google.com/file/d/1zzcfVX-maZVGwxHaKXJlzyVGWNZMY-dA/view?usp=sharing">diagram.</a>
+It is  defined by a  $3 \times 3$  transition matrix  $M$  where M=\left[
+\begin{matrix} 1/2 &amp; 1/4&amp; 1/4\ 1/6 &amp; 1/3&amp; 1/2\ 1/2 &amp; 1/2&amp; 0 \end{matrix} \right].
+If the agent is in the first state  then it will transition to a new state with the probabilities given by the first row.
+<strong>Note:</strong>  Python uses zero-based arrays, so the states are numbered 0,1, and 2.
+M = np.array([[1/2,1/4,1/4],[1/6 , 1/3, 1/2],[1/2,1/2,0]]) #EDIT M
+If the agent is in a state (say, state  $2$ ), then random.choices is the function to use to select a new state with probabilities defined by the transition matrix.
+state = 2 #EDIT newstate = random.choices([0,1,2], M[state,:])[0] newstate
+Let&#39;s repeat this process a large number of times and record the states that the agent visits.
+K = 10 #EDIT statesVisited = [] state = 0 #EDIT for _ in range(K): state = random.choices([0,1,2], M[state,:])[0] statesVisited.append(state)
+Now compute the proportion of visits to each of the states. Should be our stationary vector!
+propVisited = [statesVisited.count(i)/K for i in range(3)] propVisited
+plt.bar([0,1,2], height=propVisited) plt.xlabel(&quot;State index&quot;) plt.ylabel(&quot;Frequency&quot;) plt.show()
+statesVisited #shows the states visited in what order</p>

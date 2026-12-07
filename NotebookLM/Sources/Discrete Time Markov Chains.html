@@ -1,0 +1,30 @@
+<p>Discrete Time Markov Chains
+Import libraries
+import numpy as np import pandas as pd
+Example Build the probability transition matrix and check that the rows sum to 1
+p=.3 p_transition=np.array( [[ 0 , 0 , 1 ],   #EDIT [ 0 , 1-p , p ], #EDIT [ 1-p , p , 0]]) #EDIT print(p_transition)
+for i in range(3):                #put how many rows you want to iterate through if sum(p_transition[i,:])!=1: print(&#39;Check probabilities&#39;) else: print(&#39;Good to go&#39;)
+Calculate  $\phi^{(n)}$  for a given starting distribution
+time_steps=100                    #choose how many timesteps. EDIT.
+phi_0=np.array([0,1,0])           #choose your initial distribution. EDIT. state_tracker=[phi_0]             #we keep track of the states, and start the list with the intial condition
+phi=phi_0 for i in range(time_steps): phi=phi @ p_transition          #matrix multiplication is conducted using @ state_tracker.append(phi)       #append each result to our state tracker
+state_distribution=pd.DataFrame(state_tracker) state_distribution
+Example
+p_transition=np.array( [[ 1 , 0 , 0 , 0 , 0 ], [ .5 , 0 , .5 , 0 , 0 ], [ 0 , .5 , 0 , .5 , 0 ], [ 0 , 0 , .5 , 0 , .5 ], [ 0 , 0 , 0 , 0 , 1 ]]) print(p_transition)
+for i in range(5):                #put how many rows you want to iterate through if sum(p_transition[i,:])!=1: print(&#39;Check probabilities&#39;) else: print(&#39;Good to go&#39;)
+Calculate  $\phi^{(n)}$  for a given we start in state 1: (0 1 0 0 0)
+time_steps=40                    #choose how many timesteps
+phi_0=np.array([0,1,0,0,0])           #choose your initial distribution state_tracker=[phi_0]             #we keep track of the states, and start the list with the intial condition
+phi=phi_0 for i in range(time_steps): phi=phi @ p_transition          #matrix multiplication is conducted using @ state_tracker.append(phi)       #append each result to our state tracker
+state_distribution=pd.DataFrame(state_tracker) state_distribution
+Calculate  $\phi^{(n)}$  for a given we start in state 2: (0 0 1 0 0)
+time_steps=40                    #choose how many timesteps
+phi_0=np.array([0,0,1,0,0])           #choose your initial distribution state_tracker=[phi_0]             #we keep track of the states, and start the list with the intial condition
+phi=phi_0 for i in range(time_steps): phi=phi @ p_transition          #matrix multiplication is conducted using @ state_tracker.append(phi)       #append each result to our state tracker
+state_distribution=pd.DataFrame(state_tracker) state_distribution
+Calculate  $N, B, t$
+Q=np.array( [[ 0 , .5 , 0 ], [ .5 , 0 , .5 ], [ 0 , .5 , 0 ]])
+R=np.array( [[ .5 , 0 ], [ 0 , 0 ], [ 0 , .5 ]])
+N=np.linalg.inv(np.identity(3)-Q) print(N)
+B=N @ R print(B)
+f = np.ones((len(N), 1)) t=N @ f print(t)</p>

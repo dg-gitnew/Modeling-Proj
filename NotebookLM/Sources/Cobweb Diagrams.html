@@ -1,0 +1,24 @@
+<p>Cobweb Diagrams
+import numpy as np import matplotlib.pyplot as plt
+Example
+#Plot x_n+1=f(x_n) and x_n+1=x_n. x=np.linspace(0,1.5,50) plt.plot(x,x**2,&#39;k&#39;) #This is of the form (x,f(x)), representing x_n+1=f(x_n) plt.plot(x,x,&#39;k&#39;)    #This is of the form (x,x), representing x_n+1=x_n plt.ylim(0,1.5)      #This is restricting what yvalues we can see (smallest, biggest) -- you can change these
+#Set the initial condition x0=.9
+#Iterate the cobweb xc, yc = x0, x0 <strong>2 #This is of the form x0, f(x_0) -- so you put the same f(x) but with x0 in place of the x&#39;s</strong>  <strong>for _ in range(10):</strong>  <strong>fy = yc</strong> 2 #This is of the form f(yc) -- so you put the same f(x) but with yc in place of the x&#39;s plt.plot([xc, yc], [yc,  yc], &#39;b&#39;, linewidth=1) plt.plot([yc, yc], [yc, fy], &#39;r&#39;, linewidth=1) xc, yc = yc, fy
+#Go on the otherside of the x=1 fixed point and iterate as well
+#Set the initial condition x0=1.1
+#Iterate the cobweb xc, yc = x0, x0 <strong>2</strong>  <strong>for _ in range(4):</strong>  <strong>fy = yc</strong> 2 plt.plot([xc, yc], [yc,  yc], &#39;b&#39;, linewidth=1) plt.plot([yc, yc], [yc, fy], &#39;r&#39;, linewidth=1) xc, yc = yc, fy
+plt.xlim(0,1.5)
+Another Example
+#Plot x_n+1=f(x_n) and x_n+1=x_n. x=np.linspace(-np.pi,np.pi,50) plt.plot(x,np.cos(x),&#39;k&#39;) plt.plot(x,x,&#39;k&#39;) plt.ylim(-1.3,1.3)
+#Set the initial condition x0=-1
+#Iterate the cobweb xc, yc = x0, np.cos(x0) for _ in range(25): fy = np.cos(yc) plt.plot([xc, yc], [yc,  yc], &#39;b&#39;, linewidth=1) plt.plot([yc, yc], [yc, fy], &#39;r&#39;, linewidth=1) xc, yc = yc, fy
+Another Example
+#Parameters r=.5
+#Plot x_n+1=f(x_n) and x_n+1=x_n. x=np.linspace(-.5,.5,50) plt.plot(x,r <em>x</em> (1-x),&#39;k&#39;) plt.plot(x,x,&#39;k&#39;) plt.ylim(-.25,.25)
+#Set the initial condition x0=.1
+#Iterate the cobweb xc, yc = x0, r <em>x0</em> (1-x0) for _ in range(25): fy = r <em>yc</em> (1-yc) plt.plot([xc, yc], [yc,  yc], &#39;b&#39;, linewidth=1) plt.plot([yc, yc], [yc, fy], &#39;r&#39;, linewidth=1) xc, yc = yc, fy
+Another Example
+#Running a map for different initial conditions
+dt=1 time=np.arange(0,50+1,dt)
+r=3.5
+for i in [.1]: #Here make a list of the different initial conditions you want to start at! .1,.7 x=np.zeros(len(time)) x[0]=i for n in range(len(time)-1): x[n+1]=r <em>x[n]</em> (1-x[n]) #Make sure f(x_n) is on the RHS here plt.plot(time,x,&#39;o-&#39;) plt.show()</p>
