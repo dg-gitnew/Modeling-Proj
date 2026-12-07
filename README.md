@@ -23,7 +23,8 @@ The [supplementary notebook](suard_analysis.ipynb) opens the key generated resul
 
 | Deliverable | Location |
 |---|---|
-| Model, derivations, interpretations, limitations | [Mathematical write-up](MODEL_WRITEUP.md) |
+| Step-by-step algebra, derivations, and worked examples | [Derivations](DERIVATIONS.md) |
+| Model, results, interpretations, limitations | [Mathematical write-up](MODEL_WRITEUP.md) |
 | Four-year predictions and risk breakdown | [Year 4 table](Heterogeneity%20Tables/Year4.csv), [comparison graph](Heterogeneity%20Graphs/Year4Comparison.png) |
 | Consolidated rates and assumptions | [Parameter table](Heterogeneity%20Tables/Parameters.csv) |
 | Individual probabilities by initial state and year | [SUARD table](Heterogeneity%20Tables/IndividualProbabilities.csv) |
