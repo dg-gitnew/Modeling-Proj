@@ -1,0 +1,97 @@
+Substance,Group,Symbol,Meaning,Unit,Baseline,Multiplier,Adjusted,GroupShare,Source,Status
+Alcohol,Low,mu,student turnover,per year,0.25,1,0.25,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,alpha,independent initiation,per year,0.15,0.5,0.075,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,beta_U,casual-user influence,per year,0.35,0.5,0.175,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,beta_A,addicted-user influence,per year,0.15,0.5,0.075,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,gamma,progression to addiction,per year,0.12,0.65,0.078,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,delta_1,early cessation,per year,0.25,1,0.25,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,delta_2,addiction recovery,per year,0.1,1,0.1,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Low,rho,relapse,per year,0.3,1,0.3,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,mu,student turnover,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,alpha,independent initiation,per year,0.15,1,0.15,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,beta_U,casual-user influence,per year,0.35,1,0.35,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,beta_A,addicted-user influence,per year,0.15,1,0.15,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,gamma,progression to addiction,per year,0.12,1,0.12,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,delta_1,early cessation,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,delta_2,addiction recovery,per year,0.1,1,0.1,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,Medium,rho,relapse,per year,0.3,1,0.3,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,mu,student turnover,per year,0.25,1,0.25,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,alpha,independent initiation,per year,0.15,1.75,0.2625,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,beta_U,casual-user influence,per year,0.35,1.75,0.6125,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,beta_A,addicted-user influence,per year,0.15,1.75,0.2625,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,gamma,progression to addiction,per year,0.12,1.525,0.183,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,delta_1,early cessation,per year,0.25,1,0.25,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,delta_2,addiction recovery,per year,0.1,1,0.1,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Alcohol,High,rho,relapse,per year,0.3,1,0.3,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,mu,student turnover,per year,0.25,1,0.25,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,alpha,independent initiation,per year,0.08,0.5,0.04,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,beta_U,casual-user influence,per year,0.3,0.5,0.15,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,beta_A,addicted-user influence,per year,0.2,0.5,0.1,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,gamma,progression to addiction,per year,0.4,0.65,0.26,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,delta_1,early cessation,per year,0.2,1,0.2,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,delta_2,addiction recovery,per year,0.08,1,0.08,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Low,rho,relapse,per year,0.45,1,0.45,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,mu,student turnover,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,alpha,independent initiation,per year,0.08,1,0.08,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,beta_U,casual-user influence,per year,0.3,1,0.3,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,beta_A,addicted-user influence,per year,0.2,1,0.2,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,gamma,progression to addiction,per year,0.4,1,0.4,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,delta_1,early cessation,per year,0.2,1,0.2,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,delta_2,addiction recovery,per year,0.08,1,0.08,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),Medium,rho,relapse,per year,0.45,1,0.45,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,mu,student turnover,per year,0.25,1,0.25,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,alpha,independent initiation,per year,0.08,1.75,0.14,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,beta_U,casual-user influence,per year,0.3,1.75,0.525,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,beta_A,addicted-user influence,per year,0.2,1.75,0.35,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,gamma,progression to addiction,per year,0.4,1.525,0.61,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,delta_1,early cessation,per year,0.2,1,0.2,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,delta_2,addiction recovery,per year,0.08,1,0.08,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Nicotine (Vaping),High,rho,relapse,per year,0.45,1,0.45,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,mu,student turnover,per year,0.25,1,0.25,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,alpha,independent initiation,per year,0.1,0.5,0.05,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,beta_U,casual-user influence,per year,0.25,0.5,0.125,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,beta_A,addicted-user influence,per year,0.1,0.5,0.05,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,gamma,progression to addiction,per year,0.1,0.65,0.065,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,delta_1,early cessation,per year,0.35,1,0.35,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,delta_2,addiction recovery,per year,0.15,1,0.15,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Low,rho,relapse,per year,0.25,1,0.25,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,mu,student turnover,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,alpha,independent initiation,per year,0.1,1,0.1,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,beta_U,casual-user influence,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,beta_A,addicted-user influence,per year,0.1,1,0.1,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,gamma,progression to addiction,per year,0.1,1,0.1,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,delta_1,early cessation,per year,0.35,1,0.35,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,delta_2,addiction recovery,per year,0.15,1,0.15,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,Medium,rho,relapse,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,mu,student turnover,per year,0.25,1,0.25,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,alpha,independent initiation,per year,0.1,1.75,0.175,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,beta_U,casual-user influence,per year,0.25,1.75,0.4375,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,beta_A,addicted-user influence,per year,0.1,1.75,0.175,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,gamma,progression to addiction,per year,0.1,1.525,0.1525,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,delta_1,early cessation,per year,0.35,1,0.35,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,delta_2,addiction recovery,per year,0.15,1,0.15,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Marijuana,High,rho,relapse,per year,0.25,1,0.25,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,mu,student turnover,per year,0.25,1,0.25,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,alpha,independent initiation,per year,0.015,0.5,0.0075,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,beta_U,casual-user influence,per year,0.08,0.5,0.04,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,beta_A,addicted-user influence,per year,0.05,0.5,0.025,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,gamma,progression to addiction,per year,0.5,0.65,0.325,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,delta_1,early cessation,per year,0.15,1,0.15,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,delta_2,addiction recovery,per year,0.05,1,0.05,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Low,rho,relapse,per year,0.55,1,0.55,0.3,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,mu,student turnover,per year,0.25,1,0.25,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,alpha,independent initiation,per year,0.015,1,0.015,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,beta_U,casual-user influence,per year,0.08,1,0.08,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,beta_A,addicted-user influence,per year,0.05,1,0.05,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,gamma,progression to addiction,per year,0.5,1,0.5,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,delta_1,early cessation,per year,0.15,1,0.15,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,delta_2,addiction recovery,per year,0.05,1,0.05,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,Medium,rho,relapse,per year,0.55,1,0.55,0.5,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,mu,student turnover,per year,0.25,1,0.25,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,alpha,independent initiation,per year,0.015,1.75,0.02625,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,beta_U,casual-user influence,per year,0.08,1.75,0.14,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,beta_A,addicted-user influence,per year,0.05,1.75,0.0875,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,gamma,progression to addiction,per year,0.5,1.525,0.7625,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,delta_1,early cessation,per year,0.15,1,0.15,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,delta_2,addiction recovery,per year,0.05,1,0.05,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed
+Unprescribed Opioids,High,rho,relapse,per year,0.55,1,0.55,0.2,SUAR_Model.py; NotebookLM context; illustrative risk factors,Assumed

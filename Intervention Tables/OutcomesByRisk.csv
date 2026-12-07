@@ -1,0 +1,1021 @@
+Substance,Intervention,Coverage,Group,Outcome,Value,Baseline,Change
+Alcohol,Baseline,Baseline,Low,Active4,87.20931742,87.20931742,0
+Alcohol,Baseline,Baseline,Low,Addicted4,19.14523354,19.14523354,0
+Alcohol,Baseline,Baseline,Low,EquilibriumActivePercent,23.93275444,23.93275444,0
+Alcohol,Baseline,Baseline,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Baseline,Baseline,Low,HitA4_from_S,0.03106869719,0.03106869719,0
+Alcohol,Baseline,Baseline,Medium,Active4,193.8429102,193.8429102,0
+Alcohol,Baseline,Baseline,Medium,Addicted4,50.87352564,50.87352564,0
+Alcohol,Baseline,Baseline,Medium,EquilibriumActivePercent,36.33714112,36.33714112,0
+Alcohol,Baseline,Baseline,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Baseline,Baseline,Medium,HitA4_from_S,0.07764330978,0.07764330978,0
+Alcohol,Baseline,Baseline,High,Active4,96.57342845,96.57342845,0
+Alcohol,Baseline,Baseline,High,Addicted4,32.08419617,32.08419617,0
+Alcohol,Baseline,Baseline,High,EquilibriumActivePercent,46.98007447,46.98007447,0
+Alcohol,Baseline,Baseline,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Baseline,Baseline,High,HitA4_from_S,0.1557092237,0.1557092237,0
+Alcohol,Initiation prevention,Universal,Low,Active4,75.70292463,87.20931742,-11.50639279
+Alcohol,Initiation prevention,Universal,Low,Addicted4,17.97184011,19.14523354,-1.173393429
+Alcohol,Initiation prevention,Universal,Low,EquilibriumActivePercent,16.68358288,23.93275444,-7.249171556
+Alcohol,Initiation prevention,Universal,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Initiation prevention,Universal,Low,HitA4_from_S,0.02377842978,0.03106869719,-0.007290267416
+Alcohol,Initiation prevention,Universal,Medium,Active4,165.9669385,193.8429102,-27.87597172
+Alcohol,Initiation prevention,Universal,Medium,Addicted4,46.46144435,50.87352564,-4.412081288
+Alcohol,Initiation prevention,Universal,Medium,EquilibriumActivePercent,27.42056268,36.33714112,-8.916578445
+Alcohol,Initiation prevention,Universal,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Initiation prevention,Universal,Medium,HitA4_from_S,0.06193967832,0.07764330978,-0.01570363146
+Alcohol,Initiation prevention,Universal,High,Active4,83.91457512,96.57342845,-12.65885332
+Alcohol,Initiation prevention,Universal,High,Addicted4,29.04280482,32.08419617,-3.041391351
+Alcohol,Initiation prevention,Universal,High,EquilibriumActivePercent,38.00741487,46.98007447,-8.972659599
+Alcohol,Initiation prevention,Universal,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Initiation prevention,Universal,High,HitA4_from_S,0.1306151183,0.1557092237,-0.0250941054
+Alcohol,Initiation prevention,High only,Low,Active4,86.82269171,87.20931742,-0.3866257122
+Alcohol,Initiation prevention,High only,Low,Addicted4,19.11089339,19.14523354,-0.03434015167
+Alcohol,Initiation prevention,High only,Low,EquilibriumActivePercent,23.64921197,23.93275444,-0.2835424715
+Alcohol,Initiation prevention,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Initiation prevention,High only,Low,HitA4_from_S,0.03090526098,0.03106869719,-0.0001634362106
+Alcohol,Initiation prevention,High only,Medium,Active4,192.9388298,193.8429102,-0.9040804326
+Alcohol,Initiation prevention,High only,Medium,Addicted4,50.74830811,50.87352564,-0.1252175282
+Alcohol,Initiation prevention,High only,Medium,EquilibriumActivePercent,36.0139975,36.33714112,-0.3231436265
+Alcohol,Initiation prevention,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Initiation prevention,High only,Medium,HitA4_from_S,0.07731770049,0.07764330978,-0.0003256092922
+Alcohol,Initiation prevention,High only,High,Active4,85.65337951,96.57342845,-10.92004894
+Alcohol,Initiation prevention,High only,High,Addicted4,29.36269523,32.08419617,-2.721500937
+Alcohol,Initiation prevention,High only,High,EquilibriumActivePercent,40.3267383,46.98007447,-6.653336167
+Alcohol,Initiation prevention,High only,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Initiation prevention,High only,High,HitA4_from_S,0.1323302713,0.1557092237,-0.02337895237
+Alcohol,Peer norming,Universal,Low,Active4,81.91175757,87.20931742,-5.297559846
+Alcohol,Peer norming,Universal,Low,Addicted4,18.53639902,19.14523354,-0.6088345162
+Alcohol,Peer norming,Universal,Low,EquilibriumActivePercent,21.5219775,23.93275444,-2.410776939
+Alcohol,Peer norming,Universal,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Peer norming,Universal,Low,HitA4_from_S,0.02676990559,0.03106869719,-0.004298791598
+Alcohol,Peer norming,Universal,Medium,Active4,181.5622319,193.8429102,-12.28067839
+Alcohol,Peer norming,Universal,Medium,Addicted4,48.64817276,50.87352564,-2.225352873
+Alcohol,Peer norming,Universal,Medium,EquilibriumActivePercent,33.52661647,36.33714112,-2.810524656
+Alcohol,Peer norming,Universal,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Peer norming,Universal,Medium,HitA4_from_S,0.06847192995,0.07764330978,-0.009171379833
+Alcohol,Peer norming,Universal,High,Active4,91.32030264,96.57342845,-5.253125805
+Alcohol,Peer norming,Universal,High,Addicted4,30.61158107,32.08419617,-1.472615105
+Alcohol,Peer norming,Universal,High,EquilibriumActivePercent,44.28491494,46.98007447,-2.695159527
+Alcohol,Peer norming,Universal,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Peer norming,Universal,High,HitA4_from_S,0.1411916338,0.1557092237,-0.01451758987
+Alcohol,Peer norming,High only,Low,Active4,87.01890084,87.20931742,-0.1904165814
+Alcohol,Peer norming,High only,Low,Addicted4,19.12641055,19.14523354,-0.01882298993
+Alcohol,Peer norming,High only,Low,EquilibriumActivePercent,23.8337185,23.93275444,-0.09903593639
+Alcohol,Peer norming,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Peer norming,High only,Low,HitA4_from_S,0.03096969209,0.03106869719,-9.900509881e-05
+Alcohol,Peer norming,High only,Medium,Active4,193.4039893,193.8429102,-0.4389209143
+Alcohol,Peer norming,High only,Medium,Addicted4,50.80540203,50.87352564,-0.06812360126
+Alcohol,Peer norming,High only,Medium,EquilibriumActivePercent,36.22449243,36.33714112,-0.1126486868
+Alcohol,Peer norming,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Peer norming,High only,Medium,HitA4_from_S,0.07744429969,0.07764330978,-0.0001990100945
+Alcohol,Peer norming,High only,High,Active4,91.81157336,96.57342845,-4.761855088
+Alcohol,Peer norming,High only,High,Addicted4,30.71577655,32.08419617,-1.368419617
+Alcohol,Peer norming,High only,High,EquilibriumActivePercent,44.64474063,46.98007447,-2.335333836
+Alcohol,Peer norming,High only,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Peer norming,High only,High,HitA4_from_S,0.1418118784,0.1557092237,-0.01389734525
+Alcohol,Progression prevention,Universal,Low,Active4,86.96174067,87.20931742,-0.2475767476
+Alcohol,Progression prevention,Universal,Low,Addicted4,15.11807279,19.14523354,-4.027160744
+Alcohol,Progression prevention,Universal,Low,EquilibriumActivePercent,23.95184765,23.93275444,0.01909320857
+Alcohol,Progression prevention,Universal,Low,EverA_from_U,0.1305481894,0.1766158913,-0.04606770195
+Alcohol,Progression prevention,Universal,Low,HitA4_from_S,0.02243871124,0.03106869719,-0.008629985947
+Alcohol,Progression prevention,Universal,Medium,Active4,192.959436,193.8429102,-0.8834742779
+Alcohol,Progression prevention,Universal,Medium,Addicted4,39.44212294,50.87352564,-11.43140269
+Alcohol,Progression prevention,Universal,Medium,EquilibriumActivePercent,36.16807615,36.33714112,-0.1690649742
+Alcohol,Progression prevention,Universal,Medium,EverA_from_U,0.1876523152,0.2481203008,-0.06046798556
+Alcohol,Progression prevention,Universal,Medium,HitA4_from_S,0.05677095386,0.07764330978,-0.02087235592
+Alcohol,Progression prevention,Universal,High,Active4,95.81565009,96.57342845,-0.7577783597
+Alcohol,Progression prevention,Universal,High,Addicted4,24.86253678,32.08419617,-7.221659389
+Alcohol,Progression prevention,Universal,High,EquilibriumActivePercent,46.53069982,46.98007447,-0.4493746437
+Alcohol,Progression prevention,Universal,High,EverA_from_U,0.2605054445,0.3347746549,-0.07426921039
+Alcohol,Progression prevention,Universal,High,HitA4_from_S,0.116001049,0.1557092237,-0.03970817469
+Alcohol,Progression prevention,High only,Low,Active4,87.34668856,87.20931742,0.1373711386
+Alcohol,Progression prevention,High only,Low,Addicted4,19.15796374,19.14523354,0.01273020316
+Alcohol,Progression prevention,High only,Low,EquilibriumActivePercent,24.01162622,23.93275444,0.07887178219
+Alcohol,Progression prevention,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Progression prevention,High only,Low,HitA4_from_S,0.03113086292,0.03106869719,6.216572504e-05
+Alcohol,Progression prevention,High only,Medium,Active4,194.1616966,193.8429102,0.3187863739
+Alcohol,Progression prevention,High only,Medium,Addicted4,50.91975669,50.87352564,0.0462310554
+Alcohol,Progression prevention,High only,Medium,EquilibriumActivePercent,36.42668637,36.33714112,0.0895452523
+Alcohol,Progression prevention,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Progression prevention,High only,Medium,HitA4_from_S,0.07776717043,0.07764330978,0.0001238606474
+Alcohol,Progression prevention,High only,High,Active4,95.52308208,96.57342845,-1.050346364
+Alcohol,Progression prevention,High only,High,Addicted4,24.81380748,32.08419617,-7.270388695
+Alcohol,Progression prevention,High only,High,EquilibriumActivePercent,46.36346718,46.98007447,-0.6166072868
+Alcohol,Progression prevention,High only,High,EverA_from_U,0.2605054445,0.3347746549,-0.07426921039
+Alcohol,Progression prevention,High only,High,HitA4_from_S,0.1157139258,0.1557092237,-0.0399952979
+Alcohol,Early cessation,Universal,Low,Active4,74.85024447,87.20931742,-12.35907295
+Alcohol,Early cessation,Universal,Low,Addicted4,17.3221013,19.14523354,-1.823132234
+Alcohol,Early cessation,Universal,Low,EquilibriumActivePercent,20.36329591,23.93275444,-3.569458529
+Alcohol,Early cessation,Universal,Low,EverA_from_U,0.1564836768,0.1766158913,-0.02013221449
+Alcohol,Early cessation,Universal,Low,HitA4_from_S,0.0273585279,0.03106869719,-0.003710169287
+Alcohol,Early cessation,Universal,Medium,Active4,168.3452833,193.8429102,-25.49762697
+Alcohol,Early cessation,Universal,Medium,Addicted4,45.7079027,50.87352564,-5.165622939
+Alcohol,Early cessation,Universal,Medium,EquilibriumActivePercent,31.48537932,36.33714112,-4.851761801
+Alcohol,Early cessation,Universal,Medium,EverA_from_U,0.2220353238,0.2481203008,-0.02608497695
+Alcohol,Early cessation,Universal,Medium,HitA4_from_S,0.06887429586,0.07764330978,-0.008769013922
+Alcohol,Early cessation,Universal,High,Active4,85.08465685,96.57342845,-11.48877159
+Alcohol,Early cessation,Universal,High,Addicted4,28.84581794,32.08419617,-3.238378235
+Alcohol,Early cessation,Universal,High,EquilibriumActivePercent,41.48148751,46.98007447,-5.498586957
+Alcohol,Early cessation,Universal,High,EverA_from_U,0.3032539922,0.3347746549,-0.03152066275
+Alcohol,Early cessation,Universal,High,HitA4_from_S,0.1394405511,0.1557092237,-0.0162686726
+Alcohol,Early cessation,High only,Low,Active4,86.8030259,87.20931742,-0.4062915176
+Alcohol,Early cessation,High only,Low,Addicted4,19.10543207,19.14523354,-0.0398014671
+Alcohol,Early cessation,High only,Low,EquilibriumActivePercent,23.72685212,23.93275444,-0.2059023248
+Alcohol,Early cessation,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Early cessation,High only,Low,HitA4_from_S,0.03086298447,0.03106869719,-0.0002057127212
+Alcohol,Early cessation,High only,Medium,Active4,192.9044051,193.8429102,-0.938505127
+Alcohol,Early cessation,High only,Medium,Addicted4,50.72923843,50.87352564,-0.1442872092
+Alcohol,Early cessation,High only,Medium,EquilibriumActivePercent,36.10267327,36.33714112,-0.2344678524
+Alcohol,Early cessation,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Early cessation,High only,Medium,HitA4_from_S,0.07723029216,0.07764330978,-0.0004130176265
+Alcohol,Early cessation,High only,High,Active4,86.4208897,96.57342845,-10.15253874
+Alcohol,Early cessation,High only,High,Addicted4,29.17410464,32.08419617,-2.910091531
+Alcohol,Early cessation,High only,High,EquilibriumActivePercent,42.13857004,46.98007447,-4.841504428
+Alcohol,Early cessation,High only,High,EverA_from_U,0.3032539922,0.3347746549,-0.03152066275
+Alcohol,Early cessation,High only,High,HitA4_from_S,0.1415480124,0.1557092237,-0.01416121125
+Alcohol,Addiction treatment,Universal,Low,Active4,85.71222479,87.20931742,-1.497092632
+Alcohol,Addiction treatment,Universal,Low,Addicted4,17.14082128,19.14523354,-2.004412261
+Alcohol,Addiction treatment,Universal,Low,EquilibriumActivePercent,23.56607986,23.93275444,-0.3666745793
+Alcohol,Addiction treatment,Universal,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Addiction treatment,Universal,Low,HitA4_from_S,0.03103798431,0.03106869719,-3.071288151e-05
+Alcohol,Addiction treatment,Universal,Medium,Active4,190.217681,193.8429102,-3.625229277
+Alcohol,Addiction treatment,Universal,Medium,Addicted4,46.1499736,50.87352564,-4.723552036
+Alcohol,Addiction treatment,Universal,Medium,EquilibriumActivePercent,35.59113344,36.33714112,-0.7460076799
+Alcohol,Addiction treatment,Universal,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Addiction treatment,Universal,Medium,HitA4_from_S,0.0775823795,0.07764330978,-6.093027866e-05
+Alcohol,Addiction treatment,Universal,High,Active4,94.44031009,96.57342845,-2.133118358
+Alcohol,Addiction treatment,Universal,High,Addicted4,29.34379515,32.08419617,-2.740401019
+Alcohol,Addiction treatment,Universal,High,EquilibriumActivePercent,45.71897229,46.98007447,-1.261102177
+Alcohol,Addiction treatment,Universal,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Addiction treatment,Universal,High,HitA4_from_S,0.1556231463,0.1557092237,-8.607736769e-05
+Alcohol,Addiction treatment,High only,Low,Active4,87.18790827,87.20931742,-0.02140915548
+Alcohol,Addiction treatment,High only,Low,Addicted4,19.14340323,19.14523354,-0.001830308543
+Alcohol,Addiction treatment,High only,Low,EquilibriumActivePercent,23.92072444,23.93275444,-0.01203000328
+Alcohol,Addiction treatment,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Addiction treatment,High only,Low,HitA4_from_S,0.03106063019,0.03106869719,-8.067000211e-06
+Alcohol,Addiction treatment,High only,Medium,Active4,193.7927175,193.8429102,-0.05019277937
+Alcohol,Addiction treatment,High only,Medium,Addicted4,50.86683446,50.87352564,-0.006691174353
+Alcohol,Addiction treatment,High only,Medium,EquilibriumActivePercent,36.32347008,36.33714112,-0.0136710404
+Alcohol,Addiction treatment,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Addiction treatment,High only,Medium,HitA4_from_S,0.07762740599,0.07764330978,-1.590379314e-05
+Alcohol,Addiction treatment,High only,High,Active4,94.49081181,96.57342845,-2.082616632
+Alcohol,Addiction treatment,High only,High,Addicted4,29.35461524,32.08419617,-2.729580933
+Alcohol,Addiction treatment,High only,High,EquilibriumActivePercent,45.73828975,46.98007447,-1.241784718
+Alcohol,Addiction treatment,High only,High,EverA_from_U,0.3347746549,0.3347746549,0
+Alcohol,Addiction treatment,High only,High,HitA4_from_S,0.1556869888,0.1557092237,-2.223486139e-05
+Alcohol,Relapse prevention,Universal,Low,Active4,79.91135126,87.20931742,-7.297966158
+Alcohol,Relapse prevention,Universal,Low,Addicted4,18.34699103,19.14523354,-0.7982425077
+Alcohol,Relapse prevention,Universal,Low,EquilibriumActivePercent,21.61265755,23.93275444,-2.320096892
+Alcohol,Relapse prevention,Universal,Low,EverA_from_U,0.164783335,0.1766158913,-0.01183255634
+Alcohol,Relapse prevention,Universal,Low,HitA4_from_S,0.03008577163,0.03106869719,-0.0009829255597
+Alcohol,Relapse prevention,Universal,Medium,Active4,179.6247795,193.8429102,-14.21813072
+Alcohol,Relapse prevention,Universal,Medium,Addicted4,48.66996609,50.87352564,-2.203559545
+Alcohol,Relapse prevention,Universal,Medium,EquilibriumActivePercent,33.10414159,36.33714112,-3.232999532
+Alcohol,Relapse prevention,Universal,Medium,EverA_from_U,0.2328519856,0.2481203008,-0.01526831519
+Alcohol,Relapse prevention,Universal,Medium,HitA4_from_S,0.07528453701,0.07764330978,-0.002358772773
+Alcohol,Relapse prevention,Universal,High,Active4,90.21509549,96.57342845,-6.358332956
+Alcohol,Relapse prevention,Universal,High,Addicted4,30.69686366,32.08419617,-1.387332507
+Alcohol,Relapse prevention,Universal,High,EquilibriumActivePercent,43.15833369,46.98007447,-3.821740772
+Alcohol,Relapse prevention,Universal,High,EverA_from_U,0.3164180305,0.3347746549,-0.01835662443
+Alcohol,Relapse prevention,Universal,High,HitA4_from_S,0.1512005204,0.1557092237,-0.00450870329
+Alcohol,Relapse prevention,High only,Low,Active4,87.0274506,87.20931742,-0.1818668253
+Alcohol,Relapse prevention,High only,Low,Addicted4,19.13096636,19.14523354,-0.01426717711
+Alcohol,Relapse prevention,High only,Low,EquilibriumActivePercent,23.78923666,23.93275444,-0.1435177758
+Alcohol,Relapse prevention,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Relapse prevention,High only,Low,HitA4_from_S,0.03101135727,0.03106869719,-5.733991701e-05
+Alcohol,Relapse prevention,High only,Medium,Active4,193.4121814,193.8429102,-0.4307288937
+Alcohol,Relapse prevention,High only,Medium,Addicted4,50.82103909,50.87352564,-0.05248654888
+Alcohol,Relapse prevention,High only,Medium,EquilibriumActivePercent,36.17381999,36.33714112,-0.1633211312
+Alcohol,Relapse prevention,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Relapse prevention,High only,Medium,HitA4_from_S,0.07753134353,0.07764330978,-0.0001119662502
+Alcohol,Relapse prevention,High only,High,Active4,90.91226603,96.57342845,-5.66116242
+Alcohol,Relapse prevention,High only,High,Addicted4,30.8293744,32.08419617,-1.254821768
+Alcohol,Relapse prevention,High only,High,EquilibriumActivePercent,43.59984068,46.98007447,-3.380233789
+Alcohol,Relapse prevention,High only,High,EverA_from_U,0.3164180305,0.3347746549,-0.01835662443
+Alcohol,Relapse prevention,High only,High,HitA4_from_S,0.1517867125,0.1557092237,-0.003922511142
+Alcohol,Treatment expansion,Universal,Low,Active4,78.21847816,87.20931742,-8.990839264
+Alcohol,Treatment expansion,Universal,Low,Addicted4,16.36488148,19.14523354,-2.780352056
+Alcohol,Treatment expansion,Universal,Low,EquilibriumActivePercent,21.20241871,23.93275444,-2.730335735
+Alcohol,Treatment expansion,Universal,Low,EverA_from_U,0.164783335,0.1766158913,-0.01183255634
+Alcohol,Treatment expansion,Universal,Low,HitA4_from_S,0.03004878331,0.03106869719,-0.001019913884
+Alcohol,Treatment expansion,Universal,Medium,Active4,175.5655766,193.8429102,-18.27733365
+Alcohol,Treatment expansion,Universal,Medium,Addicted4,43.99546539,50.87352564,-6.878060249
+Alcohol,Treatment expansion,Universal,Medium,EquilibriumActivePercent,32.27816597,36.33714112,-4.058975155
+Alcohol,Treatment expansion,Universal,Medium,EverA_from_U,0.2328519856,0.2481203008,-0.01526831519
+Alcohol,Treatment expansion,Universal,Medium,HitA4_from_S,0.07521130388,0.07764330978,-0.002432005905
+Alcohol,Treatment expansion,Universal,High,Active4,87.84731186,96.57342845,-8.726116584
+Alcohol,Treatment expansion,Universal,High,Addicted4,27.976619,32.08419617,-4.107577172
+Alcohol,Treatment expansion,Universal,High,EquilibriumActivePercent,41.76446175,46.98007447,-5.215612717
+Alcohol,Treatment expansion,Universal,High,EverA_from_U,0.3164180305,0.3347746549,-0.01835662443
+Alcohol,Treatment expansion,Universal,High,HitA4_from_S,0.151097601,0.1557092237,-0.004611622675
+Alcohol,Treatment expansion,High only,Low,Active4,86.99885081,87.20931742,-0.2104666072
+Alcohol,Treatment expansion,High only,Low,Addicted4,19.12864817,19.14523354,-0.01658536817
+Alcohol,Treatment expansion,High only,Low,EquilibriumActivePercent,23.7684222,23.93275444,-0.1643322373
+Alcohol,Treatment expansion,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Treatment expansion,High only,Low,HitA4_from_S,0.03100161952,0.03106869719,-6.707766905e-05
+Alcohol,Treatment expansion,High only,Medium,Active4,193.3446197,193.8429102,-0.4982905711
+Alcohol,Treatment expansion,High only,Medium,Addicted4,50.81252648,50.87352564,-0.06099915273
+Alcohol,Treatment expansion,High only,Medium,EquilibriumActivePercent,36.15009244,36.33714112,-0.1870486787
+Alcohol,Treatment expansion,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Treatment expansion,High only,Medium,HitA4_from_S,0.07751221715,0.07764330978,-0.0001310926294
+Alcohol,Treatment expansion,High only,High,Active4,88.61152892,96.57342845,-7.961899527
+Alcohol,Treatment expansion,High only,High,Addicted4,28.11740418,32.08419617,-3.966791994
+Alcohol,Treatment expansion,High only,High,EquilibriumActivePercent,42.22778662,46.98007447,-4.752287845
+Alcohol,Treatment expansion,High only,High,EverA_from_U,0.3164180305,0.3347746549,-0.01835662443
+Alcohol,Treatment expansion,High only,High,HitA4_from_S,0.1517606942,0.1557092237,-0.003948529487
+Alcohol,Combined strategy,Universal,Low,Active4,61.98714918,87.20931742,-25.22216824
+Alcohol,Combined strategy,Universal,Low,Addicted4,14.71328523,19.14523354,-4.431948305
+Alcohol,Combined strategy,Universal,Low,EquilibriumActivePercent,12.32890368,23.93275444,-11.60385076
+Alcohol,Combined strategy,Universal,Low,EverA_from_U,0.164783335,0.1766158913,-0.01183255634
+Alcohol,Combined strategy,Universal,Low,HitA4_from_S,0.01853281816,0.03106869719,-0.01253587903
+Alcohol,Combined strategy,Universal,Medium,Active4,135.2550564,193.8429102,-58.58785387
+Alcohol,Combined strategy,Universal,Medium,Addicted4,37.65043316,50.87352564,-13.22309248
+Alcohol,Combined strategy,Universal,Medium,EquilibriumActivePercent,20.92893761,36.33714112,-15.40820351
+Alcohol,Combined strategy,Universal,Medium,EverA_from_U,0.2328519856,0.2481203008,-0.01526831519
+Alcohol,Combined strategy,Universal,Medium,HitA4_from_S,0.04952423527,0.07764330978,-0.02811907451
+Alcohol,Combined strategy,Universal,High,Active4,68.98029888,96.57342845,-27.59312956
+Alcohol,Combined strategy,Universal,High,Addicted4,23.47929162,32.08419617,-8.604904547
+Alcohol,Combined strategy,Universal,High,EquilibriumActivePercent,29.92009873,46.98007447,-17.05997574
+Alcohol,Combined strategy,Universal,High,EverA_from_U,0.3164180305,0.3347746549,-0.01835662443
+Alcohol,Combined strategy,Universal,High,HitA4_from_S,0.1079566314,0.1557092237,-0.04775259229
+Alcohol,Combined strategy,High only,Low,Active4,86.37861245,87.20931742,-0.8307049686
+Alcohol,Combined strategy,High only,Low,Addicted4,19.07194638,19.14523354,-0.07328715334
+Alcohol,Combined strategy,High only,Low,EquilibriumActivePercent,23.35874961,23.93275444,-0.5740048262
+Alcohol,Combined strategy,High only,Low,EverA_from_U,0.1766158913,0.1766158913,0
+Alcohol,Combined strategy,High only,Low,HitA4_from_S,0.03072454287,0.03106869719,-0.0003441543206
+Alcohol,Combined strategy,High only,Medium,Active4,191.8951661,193.8429102,-1.947744101
+Alcohol,Combined strategy,High only,Medium,Addicted4,50.60571678,50.87352564,-0.2678088598
+Alcohol,Combined strategy,High only,Medium,EquilibriumActivePercent,35.68095767,36.33714112,-0.6561834501
+Alcohol,Combined strategy,High only,Medium,EverA_from_U,0.2481203008,0.2481203008,0
+Alcohol,Combined strategy,High only,Medium,HitA4_from_S,0.07695769378,0.07764330978,-0.0006856160039
+Alcohol,Combined strategy,High only,High,Active4,71.92087138,96.57342845,-24.65255707
+Alcohol,Combined strategy,High only,High,Addicted4,24.00564738,32.08419617,-8.078548788
+Alcohol,Combined strategy,High only,High,EquilibriumActivePercent,32.92532153,46.98007447,-14.05475294
+Alcohol,Combined strategy,High only,High,EverA_from_U,0.3164180305,0.3347746549,-0.01835662443
+Alcohol,Combined strategy,High only,High,HitA4_from_S,0.1111517691,0.1557092237,-0.04455745464
+Nicotine (Vaping),Baseline,Baseline,Low,Active4,57.69184131,57.69184131,0
+Nicotine (Vaping),Baseline,Baseline,Low,Addicted4,24.48906736,24.48906736,0
+Nicotine (Vaping),Baseline,Baseline,Low,EquilibriumActivePercent,19.58433598,19.58433598,0
+Nicotine (Vaping),Baseline,Baseline,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Baseline,Baseline,Low,HitA4_from_S,0.0478141994,0.0478141994,0
+Nicotine (Vaping),Baseline,Baseline,Medium,Active4,145.6671142,145.6671142,0
+Nicotine (Vaping),Baseline,Baseline,Medium,Addicted4,72.62005525,72.62005525,0
+Nicotine (Vaping),Baseline,Baseline,Medium,EquilibriumActivePercent,32.15271641,32.15271641,0
+Nicotine (Vaping),Baseline,Baseline,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Baseline,Baseline,Medium,HitA4_from_S,0.118501578,0.118501578,0
+Nicotine (Vaping),Baseline,Baseline,High,Active4,81.16139905,81.16139905,0
+Nicotine (Vaping),Baseline,Baseline,High,Addicted4,48.49354085,48.49354085,0
+Nicotine (Vaping),Baseline,Baseline,High,EquilibriumActivePercent,44.35064498,44.35064498,0
+Nicotine (Vaping),Baseline,Baseline,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Baseline,Baseline,High,HitA4_from_S,0.2335097024,0.2335097024,0
+Nicotine (Vaping),Initiation prevention,Universal,Low,Active4,45.96051678,57.69184131,-11.73132452
+Nicotine (Vaping),Initiation prevention,Universal,Low,Addicted4,21.00072133,24.48906736,-3.488346032
+Nicotine (Vaping),Initiation prevention,Universal,Low,EquilibriumActivePercent,13.08451803,19.58433598,-6.499817952
+Nicotine (Vaping),Initiation prevention,Universal,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Initiation prevention,Universal,Low,HitA4_from_S,0.03315357629,0.0478141994,-0.0146606231
+Nicotine (Vaping),Initiation prevention,Universal,Medium,Active4,113.0279065,145.6671142,-32.63920768
+Nicotine (Vaping),Initiation prevention,Universal,Medium,Addicted4,59.05310818,72.62005525,-13.56694707
+Nicotine (Vaping),Initiation prevention,Universal,Medium,EquilibriumActivePercent,22.9403301,32.15271641,-9.212386318
+Nicotine (Vaping),Initiation prevention,Universal,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Initiation prevention,Universal,Medium,HitA4_from_S,0.08456910909,0.118501578,-0.03393246888
+Nicotine (Vaping),Initiation prevention,Universal,High,Active4,63.60322268,81.16139905,-17.55817638
+Nicotine (Vaping),Initiation prevention,Universal,High,Addicted4,38.77957971,48.49354085,-9.713961147
+Nicotine (Vaping),Initiation prevention,Universal,High,EquilibriumActivePercent,33.80556781,44.35064498,-10.54507717
+Nicotine (Vaping),Initiation prevention,Universal,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Initiation prevention,Universal,High,HitA4_from_S,0.1735819723,0.2335097024,-0.05992773003
+Nicotine (Vaping),Initiation prevention,High only,Low,Active4,56.95846111,57.69184131,-0.7333801973
+Nicotine (Vaping),Initiation prevention,High only,Low,Addicted4,24.29526154,24.48906736,-0.1938058231
+Nicotine (Vaping),Initiation prevention,High only,Low,EquilibriumActivePercent,19.16105935,19.58433598,-0.423276627
+Nicotine (Vaping),Initiation prevention,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Initiation prevention,High only,Low,HitA4_from_S,0.04713914884,0.0478141994,-0.0006750505534
+Nicotine (Vaping),Initiation prevention,High only,Medium,Active4,143.6878568,145.6671142,-1.979257329
+Nicotine (Vaping),Initiation prevention,High only,Medium,Addicted4,71.87723577,72.62005525,-0.7428194842
+Nicotine (Vaping),Initiation prevention,High only,Medium,EquilibriumActivePercent,31.58860583,32.15271641,-0.5641105812
+Nicotine (Vaping),Initiation prevention,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Initiation prevention,High only,Medium,HitA4_from_S,0.1169907136,0.118501578,-0.001510864325
+Nicotine (Vaping),Initiation prevention,High only,High,Active4,66.88029241,81.16139905,-14.28110664
+Nicotine (Vaping),Initiation prevention,High only,High,Addicted4,40.31767302,48.49354085,-8.175867837
+Nicotine (Vaping),Initiation prevention,High only,High,EquilibriumActivePercent,37.21881454,44.35064498,-7.131830435
+Nicotine (Vaping),Initiation prevention,High only,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Initiation prevention,High only,High,HitA4_from_S,0.1808403633,0.2335097024,-0.05266933909
+Nicotine (Vaping),Peer norming,Universal,Low,Active4,52.37313113,57.69184131,-5.318710181
+Nicotine (Vaping),Peer norming,Universal,Low,Addicted4,22.90596863,24.48906736,-1.583098739
+Nicotine (Vaping),Peer norming,Universal,Low,EquilibriumActivePercent,16.66057059,19.58433598,-2.923765388
+Nicotine (Vaping),Peer norming,Universal,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Peer norming,Universal,Low,HitA4_from_S,0.04117267864,0.0478141994,-0.006641520751
+Nicotine (Vaping),Peer norming,Universal,Medium,Active4,131.1807787,145.6671142,-14.48633544
+Nicotine (Vaping),Peer norming,Universal,Medium,Addicted4,66.56800659,72.62005525,-6.052048664
+Nicotine (Vaping),Peer norming,Universal,Medium,EquilibriumActivePercent,28.15802001,32.15271641,-3.994696402
+Nicotine (Vaping),Peer norming,Universal,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Peer norming,Universal,Medium,HitA4_from_S,0.1033958585,0.118501578,-0.01510571949
+Nicotine (Vaping),Peer norming,Universal,High,Active4,73.60044277,81.16139905,-7.56095628
+Nicotine (Vaping),Peer norming,Universal,High,Addicted4,44.27088025,48.49354085,-4.222660605
+Nicotine (Vaping),Peer norming,Universal,High,EquilibriumActivePercent,39.94843746,44.35064498,-4.402207515
+Nicotine (Vaping),Peer norming,Universal,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Peer norming,Universal,High,HitA4_from_S,0.207528079,0.2335097024,-0.02598162332
+Nicotine (Vaping),Peer norming,High only,Low,Active4,57.35246643,57.69184131,-0.3393748783
+Nicotine (Vaping),Peer norming,High only,Low,Addicted4,24.39961691,24.48906736,-0.08945045424
+Nicotine (Vaping),Peer norming,High only,Low,EquilibriumActivePercent,19.37213882,19.58433598,-0.2121971541
+Nicotine (Vaping),Peer norming,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Peer norming,High only,Low,HitA4_from_S,0.04750293222,0.0478141994,-0.0003112671776
+Nicotine (Vaping),Peer norming,High only,Medium,Active4,144.7522146,145.6671142,-0.9148995622
+Nicotine (Vaping),Peer norming,High only,Medium,Addicted4,72.27748849,72.62005525,-0.3425667591
+Nicotine (Vaping),Peer norming,High only,Medium,EquilibriumActivePercent,31.87050154,32.15271641,-0.2822148719
+Nicotine (Vaping),Peer norming,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Peer norming,High only,Medium,HitA4_from_S,0.1178055831,0.118501578,-0.0006959948374
+Nicotine (Vaping),Peer norming,High only,High,Active4,74.48780537,81.16139905,-6.673593683
+Nicotine (Vaping),Peer norming,High only,High,Addicted4,44.69728945,48.49354085,-3.7962514
+Nicotine (Vaping),Peer norming,High only,High,EquilibriumActivePercent,40.75824187,44.35064498,-3.592403107
+Nicotine (Vaping),Peer norming,High only,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Peer norming,High only,High,HitA4_from_S,0.2095256921,0.2335097024,-0.02398401024
+Nicotine (Vaping),Progression prevention,Universal,Low,Active4,57.53082734,57.69184131,-0.1610139672
+Nicotine (Vaping),Progression prevention,Universal,Low,Addicted4,19.65784276,24.48906736,-4.831224608
+Nicotine (Vaping),Progression prevention,Universal,Low,EquilibriumActivePercent,19.58302068,19.58433598,-0.001315302906
+Nicotine (Vaping),Progression prevention,Universal,Low,EverA_from_U,0.3615209989,0.4471744472,-0.08565344831
+Nicotine (Vaping),Progression prevention,Universal,Low,HitA4_from_S,0.03637585874,0.0478141994,-0.01143834065
+Nicotine (Vaping),Progression prevention,Universal,Medium,Active4,145.1725899,145.6671142,-0.494524238
+Nicotine (Vaping),Progression prevention,Universal,Medium,Addicted4,59.01698994,72.62005525,-13.60306531
+Nicotine (Vaping),Progression prevention,Universal,Medium,EquilibriumActivePercent,32.05394868,32.15271641,-0.09876772927
+Nicotine (Vaping),Progression prevention,Universal,Medium,EverA_from_U,0.4655581948,0.5544554455,-0.08889725077
+Nicotine (Vaping),Progression prevention,Universal,Medium,HitA4_from_S,0.09315814139,0.118501578,-0.02534343658
+Nicotine (Vaping),Progression prevention,Universal,High,Active4,80.76696709,81.16139905,-0.3944319615
+Nicotine (Vaping),Progression prevention,Universal,High,Addicted4,40.57195722,48.49354085,-7.921583631
+Nicotine (Vaping),Progression prevention,Universal,High,EquilibriumActivePercent,44.13667985,44.35064498,-0.2139651301
+Nicotine (Vaping),Progression prevention,Universal,High,EverA_from_U,0.5705287269,0.6549079755,-0.0843792486
+Nicotine (Vaping),Progression prevention,Universal,High,HitA4_from_S,0.1913691952,0.2335097024,-0.04214050716
+Nicotine (Vaping),Progression prevention,High only,Low,Active4,57.82146567,57.69184131,0.1296243605
+Nicotine (Vaping),Progression prevention,High only,Low,Addicted4,24.52458889,24.48906736,0.0355215224
+Nicotine (Vaping),Progression prevention,High only,Low,EquilibriumActivePercent,19.65099087,19.58433598,0.066654895
+Nicotine (Vaping),Progression prevention,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Progression prevention,High only,Low,HitA4_from_S,0.04794146806,0.0478141994,0.0001272686682
+Nicotine (Vaping),Progression prevention,High only,Medium,Active4,146.0153133,145.6671142,0.3481991105
+Nicotine (Vaping),Progression prevention,High only,Medium,Addicted4,72.75547654,72.62005525,0.1354212857
+Nicotine (Vaping),Progression prevention,High only,Medium,EquilibriumActivePercent,32.24112344,32.15271641,0.08840702509
+Nicotine (Vaping),Progression prevention,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Progression prevention,High only,Medium,HitA4_from_S,0.1187858476,0.118501578,0.0002842696761
+Nicotine (Vaping),Progression prevention,High only,High,Active4,80.36705988,81.16139905,-0.7943391748
+Nicotine (Vaping),Progression prevention,High only,High,Addicted4,40.4024495,48.49354085,-8.091091347
+Nicotine (Vaping),Progression prevention,High only,High,EquilibriumActivePercent,43.90148133,44.35064498,-0.4491636465
+Nicotine (Vaping),Progression prevention,High only,High,EverA_from_U,0.5705287269,0.6549079755,-0.0843792486
+Nicotine (Vaping),Progression prevention,High only,High,HitA4_from_S,0.1905130739,0.2335097024,-0.0429966285
+Nicotine (Vaping),Early cessation,Universal,Low,Active4,53.15000984,57.69184131,-4.541831464
+Nicotine (Vaping),Early cessation,Universal,Low,Addicted4,22.8552362,24.48906736,-1.633831163
+Nicotine (Vaping),Early cessation,Universal,Low,EquilibriumActivePercent,17.88751405,19.58433598,-1.696821926
+Nicotine (Vaping),Early cessation,Universal,Low,EverA_from_U,0.4212962963,0.4471744472,-0.02587815088
+Nicotine (Vaping),Early cessation,Universal,Low,HitA4_from_S,0.04415996183,0.0478141994,-0.003654237562
+Nicotine (Vaping),Early cessation,Universal,Medium,Active4,135.3216825,145.6671142,-10.34543173
+Nicotine (Vaping),Early cessation,Universal,Medium,Addicted4,67.89936549,72.62005525,-4.720689763
+Nicotine (Vaping),Early cessation,Universal,Medium,EquilibriumActivePercent,29.84736303,32.15271641,-2.305353381
+Nicotine (Vaping),Early cessation,Universal,Medium,EverA_from_U,0.5283018868,0.5544554455,-0.02615355875
+Nicotine (Vaping),Early cessation,Universal,Medium,HitA4_from_S,0.1102440683,0.118501578,-0.008257509719
+Nicotine (Vaping),Early cessation,Universal,High,Active4,76.22836694,81.16139905,-4.933032109
+Nicotine (Vaping),Early cessation,Universal,High,Addicted4,45.64474844,48.49354085,-2.848792415
+Nicotine (Vaping),Early cessation,Universal,High,EquilibriumActivePercent,41.82397912,44.35064498,-2.526665862
+Nicotine (Vaping),Early cessation,Universal,High,EverA_from_U,0.6307237814,0.6549079755,-0.02418419407
+Nicotine (Vaping),Early cessation,Universal,High,HitA4_from_S,0.2193804331,0.2335097024,-0.01412926925
+Nicotine (Vaping),Early cessation,High only,Low,Active4,57.47911827,57.69184131,-0.2127230353
+Nicotine (Vaping),Early cessation,High only,Low,Addicted4,24.43129413,24.48906736,-0.05777323856
+Nicotine (Vaping),Early cessation,High only,Low,EquilibriumActivePercent,19.46790218,19.58433598,-0.1164337997
+Nicotine (Vaping),Early cessation,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Early cessation,High only,Low,HitA4_from_S,0.04760808551,0.0478141994,-0.0002061138871
+Nicotine (Vaping),Early cessation,High only,Medium,Active4,145.0947827,145.6671142,-0.5723315004
+Nicotine (Vaping),Early cessation,High only,Medium,Addicted4,72.39947329,72.62005525,-0.2205819626
+Nicotine (Vaping),Early cessation,High only,Medium,EquilibriumActivePercent,31.99800873,32.15271641,-0.1547076835
+Nicotine (Vaping),Early cessation,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Early cessation,High only,Medium,HitA4_from_S,0.1180407856,0.118501578,-0.000460792396
+Nicotine (Vaping),Early cessation,High only,High,Active4,77.18935343,81.16139905,-3.972045623
+Nicotine (Vaping),Early cessation,High only,High,Addicted4,46.15567043,48.49354085,-2.337870424
+Nicotine (Vaping),Early cessation,High only,High,EquilibriumActivePercent,42.37520519,44.35064498,-1.975439785
+Nicotine (Vaping),Early cessation,High only,High,EverA_from_U,0.6307237814,0.6549079755,-0.02418419407
+Nicotine (Vaping),Early cessation,High only,High,HitA4_from_S,0.2220102057,0.2335097024,-0.01149949661
+Nicotine (Vaping),Addiction treatment,Universal,Low,Active4,56.38294751,57.69184131,-1.308893798
+Nicotine (Vaping),Addiction treatment,Universal,Low,Addicted4,22.77202394,24.48906736,-1.717043428
+Nicotine (Vaping),Addiction treatment,Universal,Low,EquilibriumActivePercent,18.96115303,19.58433598,-0.6231829516
+Nicotine (Vaping),Addiction treatment,Universal,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Addiction treatment,Universal,Low,HitA4_from_S,0.04767637189,0.0478141994,-0.0001378275026
+Nicotine (Vaping),Addiction treatment,Universal,Medium,Active4,142.0729737,145.6671142,-3.594140496
+Nicotine (Vaping),Addiction treatment,Universal,Medium,Addicted4,68.1006608,72.62005525,-4.519394449
+Nicotine (Vaping),Addiction treatment,Universal,Medium,EquilibriumActivePercent,31.01582682,32.15271641,-1.136889597
+Nicotine (Vaping),Addiction treatment,Universal,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Addiction treatment,Universal,Medium,HitA4_from_S,0.1181936901,0.118501578,-0.0003078878461
+Nicotine (Vaping),Addiction treatment,Universal,High,Active4,78.89489988,81.16139905,-2.266499173
+Nicotine (Vaping),Addiction treatment,Universal,High,Addicted4,45.68853075,48.49354085,-2.805010098
+Nicotine (Vaping),Addiction treatment,Universal,High,EquilibriumActivePercent,42.63971756,44.35064498,-1.710927414
+Nicotine (Vaping),Addiction treatment,Universal,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Addiction treatment,Universal,High,HitA4_from_S,0.2329970271,0.2335097024,-0.0005126752177
+Nicotine (Vaping),Addiction treatment,High only,Low,Active4,57.63389938,57.69184131,-0.05794192309
+Nicotine (Vaping),Addiction treatment,High only,Low,Addicted4,24.47588373,24.48906736,-0.01318363689
+Nicotine (Vaping),Addiction treatment,High only,Low,EquilibriumActivePercent,19.52140081,19.58433598,-0.06293516544
+Nicotine (Vaping),Addiction treatment,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Addiction treatment,High only,Low,HitA4_from_S,0.04777429702,0.0478141994,-3.990237082e-05
+Nicotine (Vaping),Addiction treatment,High only,Medium,Active4,145.5099336,145.6671142,-0.15718054
+Nicotine (Vaping),Addiction treatment,High only,Medium,Addicted4,72.56887938,72.62005525,-0.05117586793
+Nicotine (Vaping),Addiction treatment,High only,Medium,EquilibriumActivePercent,32.06913712,32.15271641,-0.0835792924
+Nicotine (Vaping),Addiction treatment,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Addiction treatment,High only,Medium,HitA4_from_S,0.1184124796,0.118501578,-8.909835465e-05
+Nicotine (Vaping),Addiction treatment,High only,High,Active4,79.07076062,81.16139905,-2.090638437
+Nicotine (Vaping),Addiction treatment,High only,High,Addicted4,45.76917659,48.49354085,-2.724364263
+Nicotine (Vaping),Addiction treatment,High only,High,EquilibriumActivePercent,42.79940277,44.35064498,-1.551242206
+Nicotine (Vaping),Addiction treatment,High only,High,EverA_from_U,0.6549079755,0.6549079755,0
+Nicotine (Vaping),Addiction treatment,High only,High,HitA4_from_S,0.2333615334,0.2335097024,-0.00014816892
+Nicotine (Vaping),Relapse prevention,Universal,Low,Active4,53.9946906,57.69184131,-3.697150705
+Nicotine (Vaping),Relapse prevention,Universal,Low,Addicted4,23.31774079,24.48906736,-1.171326577
+Nicotine (Vaping),Relapse prevention,Universal,Low,EquilibriumActivePercent,17.96924634,19.58433598,-1.615089635
+Nicotine (Vaping),Relapse prevention,Universal,Low,EverA_from_U,0.4289340102,0.4471744472,-0.01824043702
+Nicotine (Vaping),Relapse prevention,Universal,Low,HitA4_from_S,0.04633244544,0.0478141994,-0.001481753957
+Nicotine (Vaping),Relapse prevention,Universal,Medium,Active4,137.5859179,145.6671142,-8.081196246
+Nicotine (Vaping),Relapse prevention,Universal,Medium,Addicted4,69.34858966,72.62005525,-3.271465593
+Nicotine (Vaping),Relapse prevention,Universal,Medium,EquilibriumActivePercent,29.78028639,32.15271641,-2.37243002
+Nicotine (Vaping),Relapse prevention,Universal,Medium,EverA_from_U,0.5360824742,0.5544554455,-0.01837297132
+Nicotine (Vaping),Relapse prevention,Universal,Medium,HitA4_from_S,0.1150461615,0.118501578,-0.003455416466
+Nicotine (Vaping),Relapse prevention,Universal,High,Active4,77.1715804,81.16139905,-3.989818649
+Nicotine (Vaping),Relapse prevention,Universal,High,Addicted4,46.45988327,48.49354085,-2.033657581
+Nicotine (Vaping),Relapse prevention,Universal,High,EquilibriumActivePercent,41.45081359,44.35064498,-2.899831386
+Nicotine (Vaping),Relapse prevention,Universal,High,EverA_from_U,0.6379726468,0.6549079755,-0.01693532864
+Nicotine (Vaping),Relapse prevention,Universal,High,HitA4_from_S,0.2273210173,0.2335097024,-0.006188685081
+Nicotine (Vaping),Relapse prevention,High only,Low,Active4,57.54769664,57.69184131,-0.1441446662
+Nicotine (Vaping),Relapse prevention,High only,Low,Addicted4,24.45455874,24.48906736,-0.03450862015
+Nicotine (Vaping),Relapse prevention,High only,Low,EquilibriumActivePercent,19.44530833,19.58433598,-0.1390276469
+Nicotine (Vaping),Relapse prevention,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Relapse prevention,High only,Low,HitA4_from_S,0.04770388263,0.0478141994,-0.00011031677
+Nicotine (Vaping),Relapse prevention,High only,Medium,Active4,145.2769008,145.6671142,-0.3902133807
+Nicotine (Vaping),Relapse prevention,High only,Medium,Addicted4,72.48677435,72.62005525,-0.133280898
+Nicotine (Vaping),Relapse prevention,High only,Medium,EquilibriumActivePercent,31.96794699,32.15271641,-0.1847694221
+Nicotine (Vaping),Relapse prevention,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Relapse prevention,High only,Medium,HitA4_from_S,0.1182551274,0.118501578,-0.0002464505458
+Nicotine (Vaping),Relapse prevention,High only,High,Active4,77.85641133,81.16139905,-3.304987724
+Nicotine (Vaping),Relapse prevention,High only,High,Addicted4,46.79175043,48.49354085,-1.701790424
+Nicotine (Vaping),Relapse prevention,High only,High,EquilibriumActivePercent,41.99307676,44.35064498,-2.357568216
+Nicotine (Vaping),Relapse prevention,High only,High,EverA_from_U,0.6379726468,0.6549079755,-0.01693532864
+Nicotine (Vaping),Relapse prevention,High only,High,HitA4_from_S,0.2288189067,0.2335097024,-0.004690795667
+Nicotine (Vaping),Treatment expansion,Universal,Low,Active4,52.47505865,57.69184131,-5.216782658
+Nicotine (Vaping),Treatment expansion,Universal,Low,Addicted4,21.59212178,24.48906736,-2.896945583
+Nicotine (Vaping),Treatment expansion,Universal,Low,EquilibriumActivePercent,17.23025176,19.58433598,-2.354084217
+Nicotine (Vaping),Treatment expansion,Universal,Low,EverA_from_U,0.4289340102,0.4471744472,-0.01824043702
+Nicotine (Vaping),Treatment expansion,Universal,Low,HitA4_from_S,0.04617476734,0.0478141994,-0.001639432057
+Nicotine (Vaping),Treatment expansion,Universal,Medium,Active4,133.4466806,145.6671142,-12.22043359
+Nicotine (Vaping),Treatment expansion,Universal,Medium,Addicted4,64.75813006,72.62005525,-7.861925194
+Nicotine (Vaping),Treatment expansion,Universal,Medium,EquilibriumActivePercent,28.4241423,32.15271641,-3.728574112
+Nicotine (Vaping),Treatment expansion,Universal,Medium,EverA_from_U,0.5360824742,0.5544554455,-0.01837297132
+Nicotine (Vaping),Treatment expansion,Universal,Medium,HitA4_from_S,0.114692823,0.118501578,-0.003808754951
+Nicotine (Vaping),Treatment expansion,Universal,High,Active4,74.56910946,81.16139905,-6.592289596
+Nicotine (Vaping),Treatment expansion,Universal,High,Addicted4,43.57008789,48.49354085,-4.923452959
+Nicotine (Vaping),Treatment expansion,Universal,High,EquilibriumActivePercent,39.39613437,44.35064498,-4.954510608
+Nicotine (Vaping),Treatment expansion,Universal,High,EverA_from_U,0.6379726468,0.6549079755,-0.01693532864
+Nicotine (Vaping),Treatment expansion,Universal,High,HitA4_from_S,0.2267300985,0.2335097024,-0.006779603896
+Nicotine (Vaping),Treatment expansion,High only,Low,Active4,57.47838803,57.69184131,-0.2134532811
+Nicotine (Vaping),Treatment expansion,High only,Low,Addicted4,24.43912699,24.48906736,-0.04994037002
+Nicotine (Vaping),Treatment expansion,High only,Low,EquilibriumActivePercent,19.36134175,19.58433598,-0.2229942304
+Nicotine (Vaping),Treatment expansion,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Treatment expansion,High only,Low,HitA4_from_S,0.04765800878,0.0478141994,-0.0001561906189
+Nicotine (Vaping),Treatment expansion,High only,Medium,Active4,145.0885336,145.6671142,-0.5785805842
+Nicotine (Vaping),Treatment expansion,High only,Medium,Addicted4,72.42671617,72.62005525,-0.1933390838
+Nicotine (Vaping),Treatment expansion,High only,Medium,EquilibriumActivePercent,31.85611041,32.15271641,-0.296606005
+Nicotine (Vaping),Treatment expansion,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Treatment expansion,High only,Medium,HitA4_from_S,0.1181526246,0.118501578,-0.0003489533775
+Nicotine (Vaping),Treatment expansion,High only,High,Active4,75.45621428,81.16139905,-5.705184771
+Nicotine (Vaping),Treatment expansion,High only,High,Addicted4,43.98466706,48.49354085,-4.508873795
+Nicotine (Vaping),Treatment expansion,High only,High,EquilibriumActivePercent,40.12432986,44.35064498,-4.226315114
+Nicotine (Vaping),Treatment expansion,High only,High,EverA_from_U,0.6379726468,0.6549079755,-0.01693532864
+Nicotine (Vaping),Treatment expansion,High only,High,HitA4_from_S,0.2286506965,0.2335097024,-0.004859005843
+Nicotine (Vaping),Combined strategy,Universal,Low,Active4,36.80751529,57.69184131,-20.88432601
+Nicotine (Vaping),Combined strategy,Universal,Low,Addicted4,17.02962954,24.48906736,-7.459437826
+Nicotine (Vaping),Combined strategy,Universal,Low,EquilibriumActivePercent,8.973341771,19.58433598,-10.61099421
+Nicotine (Vaping),Combined strategy,Universal,Low,EverA_from_U,0.4289340102,0.4471744472,-0.01824043702
+Nicotine (Vaping),Combined strategy,Universal,Low,HitA4_from_S,0.02581507446,0.0478141994,-0.02199912493
+Nicotine (Vaping),Combined strategy,Universal,Medium,Active4,89.18480777,145.6671142,-56.48230641
+Nicotine (Vaping),Combined strategy,Universal,Medium,Addicted4,46.77639103,72.62005525,-25.84366422
+Nicotine (Vaping),Combined strategy,Universal,Medium,EquilibriumActivePercent,16.2466373,32.15271641,-15.90607911
+Nicotine (Vaping),Combined strategy,Universal,Medium,EverA_from_U,0.5360824742,0.5544554455,-0.01837297132
+Nicotine (Vaping),Combined strategy,Universal,Medium,HitA4_from_S,0.06677403304,0.118501578,-0.05172754493
+Nicotine (Vaping),Combined strategy,Universal,High,Active4,50.21826957,81.16139905,-30.94312949
+Nicotine (Vaping),Combined strategy,Universal,High,Addicted4,30.43015078,48.49354085,-18.06339007
+Nicotine (Vaping),Combined strategy,Universal,High,EquilibriumActivePercent,24.83316949,44.35064498,-19.51747549
+Nicotine (Vaping),Combined strategy,Universal,High,EverA_from_U,0.6379726468,0.6549079755,-0.01693532864
+Nicotine (Vaping),Combined strategy,Universal,High,HitA4_from_S,0.1398834878,0.2335097024,-0.09362621455
+Nicotine (Vaping),Combined strategy,High only,Low,Active4,56.39052929,57.69184131,-1.301312016
+Nicotine (Vaping),Combined strategy,High only,Low,Addicted4,24.1523592,24.48906736,-0.3367081641
+Nicotine (Vaping),Combined strategy,High only,Low,EquilibriumActivePercent,18.6972947,19.58433598,-0.8870412805
+Nicotine (Vaping),Combined strategy,High only,Low,EverA_from_U,0.4471744472,0.4471744472,0
+Nicotine (Vaping),Combined strategy,High only,Low,HitA4_from_S,0.0466604547,0.0478141994,-0.001153744695
+Nicotine (Vaping),Combined strategy,High only,Medium,Active4,142.1450805,145.6671142,-3.522033635
+Nicotine (Vaping),Combined strategy,High only,Medium,Addicted4,71.32541468,72.62005525,-1.294640574
+Nicotine (Vaping),Combined strategy,High only,Medium,EquilibriumActivePercent,30.96512536,32.15271641,-1.187591051
+Nicotine (Vaping),Combined strategy,High only,Medium,EverA_from_U,0.5544554455,0.5544554455,0
+Nicotine (Vaping),Combined strategy,High only,Medium,HitA4_from_S,0.1159160439,0.118501578,-0.002585534076
+Nicotine (Vaping),Combined strategy,High only,High,Active4,54.41733826,81.16139905,-26.74406079
+Nicotine (Vaping),Combined strategy,High only,High,Addicted4,32.3431844,48.49354085,-16.15035645
+Nicotine (Vaping),Combined strategy,High only,High,EquilibriumActivePercent,29.23086455,44.35064498,-15.11978043
+Nicotine (Vaping),Combined strategy,High only,High,EverA_from_U,0.6379726468,0.6549079755,-0.01693532864
+Nicotine (Vaping),Combined strategy,High only,High,HitA4_from_S,0.1494601484,0.2335097024,-0.08404955396
+Marijuana,Baseline,Baseline,Low,Active4,52.84108666,52.84108666,0
+Marijuana,Baseline,Baseline,Low,Addicted4,10.15438191,10.15438191,0
+Marijuana,Baseline,Baseline,Low,EquilibriumActivePercent,13.90546846,13.90546846,0
+Marijuana,Baseline,Baseline,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Baseline,Baseline,Low,HitA4_from_S,0.014770584,0.014770584,0
+Marijuana,Baseline,Baseline,Medium,Active4,124.8267883,124.8267883,0
+Marijuana,Baseline,Baseline,Medium,Addicted4,27.50272954,27.50272954,0
+Marijuana,Baseline,Baseline,Medium,EquilibriumActivePercent,22.97250301,22.97250301,0
+Marijuana,Baseline,Baseline,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Baseline,Baseline,Medium,HitA4_from_S,0.03969921651,0.03969921651,0
+Marijuana,Baseline,Baseline,High,Active4,66.52809984,66.52809984,0
+Marijuana,Baseline,Baseline,High,Addicted4,18.27025225,18.27025225,0
+Marijuana,Baseline,Baseline,High,EquilibriumActivePercent,32.030639,32.030639,0
+Marijuana,Baseline,Baseline,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Baseline,Baseline,High,HitA4_from_S,0.08733437654,0.08733437654,0
+Marijuana,Initiation prevention,Universal,Low,Active4,43.53463242,52.84108666,-9.306454244
+Marijuana,Initiation prevention,Universal,Low,Addicted4,9.356058938,10.15438191,-0.7983229725
+Marijuana,Initiation prevention,Universal,Low,EquilibriumActivePercent,8.598773464,13.90546846,-5.306694997
+Marijuana,Initiation prevention,Universal,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Initiation prevention,Universal,Low,HitA4_from_S,0.01040092232,0.014770584,-0.004369661677
+Marijuana,Initiation prevention,Universal,Medium,Active4,99.45237738,124.8267883,-25.37441095
+Marijuana,Initiation prevention,Universal,Medium,Addicted4,24.15486834,27.50272954,-3.347861197
+Marijuana,Initiation prevention,Universal,Medium,EquilibriumActivePercent,15.29146529,22.97250301,-7.681037715
+Marijuana,Initiation prevention,Universal,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Initiation prevention,Universal,Medium,HitA4_from_S,0.02885077656,0.03969921651,-0.01084843995
+Marijuana,Initiation prevention,Universal,High,Active4,53.1877689,66.52809984,-13.34033094
+Marijuana,Initiation prevention,Universal,High,Addicted4,15.60466717,18.27025225,-2.665585082
+Marijuana,Initiation prevention,Universal,High,EquilibriumActivePercent,22.99895108,32.030639,-9.031687917
+Marijuana,Initiation prevention,Universal,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Initiation prevention,Universal,High,HitA4_from_S,0.06621561923,0.08733437654,-0.02111875731
+Marijuana,Initiation prevention,High only,Low,Active4,52.47256262,52.84108666,-0.3685240456
+Marijuana,Initiation prevention,High only,Low,Addicted4,10.12697201,10.15438191,-0.02740990191
+Marijuana,Initiation prevention,High only,Low,EquilibriumActivePercent,13.65505219,13.90546846,-0.2504162706
+Marijuana,Initiation prevention,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Initiation prevention,High only,Low,HitA4_from_S,0.0146514376,0.014770584,-0.0001191463964
+Marijuana,Initiation prevention,High only,Medium,Active4,123.8523208,124.8267883,-0.9744675661
+Marijuana,Initiation prevention,High only,Medium,Addicted4,27.39063133,27.50272954,-0.1120982094
+Marijuana,Initiation prevention,High only,Medium,EquilibriumActivePercent,22.63465126,22.97250301,-0.337851741
+Marijuana,Initiation prevention,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Initiation prevention,High only,Medium,HitA4_from_S,0.03941764241,0.03969921651,-0.0002815741032
+Marijuana,Initiation prevention,High only,High,Active4,54.87372,66.52809984,-11.65437984
+Marijuana,Initiation prevention,High only,High,Addicted4,15.86962747,18.27025225,-2.400624778
+Marijuana,Initiation prevention,High only,High,EquilibriumActivePercent,25.08550285,32.030639,-6.945136146
+Marijuana,Initiation prevention,High only,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Initiation prevention,High only,High,HitA4_from_S,0.06773482593,0.08733437654,-0.01959955062
+Marijuana,Peer norming,Universal,Low,Active4,49.77602443,52.84108666,-3.065062233
+Marijuana,Peer norming,Universal,Low,Addicted4,9.857539892,10.15438191,-0.2968420186
+Marijuana,Peer norming,Universal,Low,EquilibriumActivePercent,12.64592019,13.90546846,-1.259548274
+Marijuana,Peer norming,Universal,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Peer norming,Universal,Low,HitA4_from_S,0.01294491822,0.014770584,-0.001825665773
+Marijuana,Peer norming,Universal,Medium,Active4,116.7887106,124.8267883,-8.038077778
+Marijuana,Peer norming,Universal,Medium,Addicted4,26.29014248,27.50272954,-1.212587062
+Marijuana,Peer norming,Universal,Medium,EquilibriumActivePercent,21.24982939,22.97250301,-1.722673618
+Marijuana,Peer norming,Universal,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Peer norming,Universal,Medium,HitA4_from_S,0.03523323712,0.03969921651,-0.004465979391
+Marijuana,Peer norming,Universal,High,Active4,62.53338042,66.52809984,-3.994719422
+Marijuana,Peer norming,Universal,High,Addicted4,17.34169082,18.27025225,-0.9285614269
+Marijuana,Peer norming,Universal,High,EquilibriumActivePercent,30.12159632,32.030639,-1.909042679
+Marijuana,Peer norming,Universal,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Peer norming,Universal,High,HitA4_from_S,0.07881466794,0.08733437654,-0.008519708602
+Marijuana,Peer norming,High only,Low,Active4,52.70958657,52.84108666,-0.1315000913
+Marijuana,Peer norming,High only,Low,Addicted4,10.14351661,10.15438191,-0.01086529633
+Marijuana,Peer norming,High only,Low,EquilibriumActivePercent,13.84511254,13.90546846,-0.0603559171
+Marijuana,Peer norming,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Peer norming,High only,Low,HitA4_from_S,0.01471904539,0.014770584,-5.153860352e-05
+Marijuana,Peer norming,High only,Medium,Active4,124.4822813,124.8267883,-0.3445070556
+Marijuana,Peer norming,High only,Medium,Addicted4,27.45851392,27.50272954,-0.04421562008
+Marijuana,Peer norming,High only,Medium,EquilibriumActivePercent,22.89128045,22.97250301,-0.08122255069
+Marijuana,Peer norming,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Peer norming,High only,Medium,HitA4_from_S,0.03957692205,0.03969921651,-0.000122294457
+Marijuana,Peer norming,High only,High,Active4,62.87801056,66.52809984,-3.650089276
+Marijuana,Peer norming,High only,High,Addicted4,17.404072,18.27025225,-0.8661802521
+Marijuana,Peer norming,High only,High,EquilibriumActivePercent,30.34811659,32.030639,-1.682522413
+Marijuana,Peer norming,High only,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Peer norming,High only,High,HitA4_from_S,0.07920505848,0.08733437654,-0.008129318062
+Marijuana,Progression prevention,Universal,Low,Active4,52.60564055,52.84108666,-0.2354461154
+Marijuana,Progression prevention,Universal,Low,Addicted4,8.162714726,10.15438191,-1.991667184
+Marijuana,Progression prevention,Universal,Low,EquilibriumActivePercent,13.87848525,13.90546846,-0.02698321046
+Marijuana,Progression prevention,Universal,Low,EverA_from_U,0.09670563231,0.1326530612,-0.03594742892
+Marijuana,Progression prevention,Universal,Low,HitA4_from_S,0.01059318973,0.014770584,-0.004177394261
+Marijuana,Progression prevention,Universal,Medium,Active4,124.0695542,124.8267883,-0.7572341505
+Marijuana,Progression prevention,Universal,Medium,Addicted4,21.41660942,27.50272954,-6.086120115
+Marijuana,Progression prevention,Universal,Medium,EquilibriumActivePercent,22.81927977,22.97250301,-0.153223234
+Marijuana,Progression prevention,Universal,Medium,EverA_from_U,0.1414141414,0.1904761905,-0.04906204906
+Marijuana,Progression prevention,Universal,Medium,HitA4_from_S,0.02875161235,0.03969921651,-0.01094760416
+Marijuana,Progression prevention,Universal,High,Active4,65.91547119,66.52809984,-0.6126286525
+Marijuana,Progression prevention,Universal,High,Addicted4,14.05520846,18.27025225,-4.215043788
+Marijuana,Progression prevention,Universal,High,EquilibriumActivePercent,31.6563859,32.030639,-0.3742530963
+Marijuana,Progression prevention,Universal,High,EverA_from_U,0.2007522332,0.2640692641,-0.06331703088
+Marijuana,Progression prevention,Universal,High,HitA4_from_S,0.06418192242,0.08733437654,-0.02315245412
+Marijuana,Progression prevention,High only,Low,Active4,52.90899902,52.84108666,0.06791235462
+Marijuana,Progression prevention,High only,Low,Addicted4,10.15966152,10.15438191,0.005279609472
+Marijuana,Progression prevention,High only,Low,EquilibriumActivePercent,13.94188193,13.90546846,0.03641346392
+Marijuana,Progression prevention,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Progression prevention,High only,Low,HitA4_from_S,0.01479424352,0.014770584,2.365952671e-05
+Marijuana,Progression prevention,High only,Medium,Active4,125.0054204,124.8267883,0.1786320766
+Marijuana,Progression prevention,High only,Medium,Addicted4,27.5242562,27.50272954,0.02152665811
+Marijuana,Progression prevention,High only,Medium,EquilibriumActivePercent,23.02144214,22.97250301,0.04893913562
+Marijuana,Progression prevention,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Progression prevention,High only,Medium,HitA4_from_S,0.03975513789,0.03969921651,5.592138127e-05
+Marijuana,Progression prevention,High only,High,Active4,65.74216193,66.52809984,-0.7859379053
+Marijuana,Progression prevention,High only,High,Addicted4,14.03100543,18.27025225,-4.239246818
+Marijuana,Progression prevention,High only,High,EquilibriumActivePercent,31.56479927,32.030639,-0.4658397273
+Marijuana,Progression prevention,High only,High,EverA_from_U,0.2007522332,0.2640692641,-0.06331703088
+Marijuana,Progression prevention,High only,High,HitA4_from_S,0.06402850136,0.08733437654,-0.02330587518
+Marijuana,Early cessation,Universal,Low,Active4,43.13375716,52.84108666,-9.707329498
+Marijuana,Early cessation,Universal,Low,Addicted4,8.9727253,10.15438191,-1.181656611
+Marijuana,Early cessation,Universal,Low,EquilibriumActivePercent,11.2239714,13.90546846,-2.681497066
+Marijuana,Early cessation,Universal,Low,EverA_from_U,0.1125541126,0.1326530612,-0.02009894867
+Marijuana,Early cessation,Universal,Low,HitA4_from_S,0.01248723433,0.014770584,-0.002283349667
+Marijuana,Early cessation,Universal,Medium,Active4,103.0760389,124.8267883,-21.75074939
+Marijuana,Early cessation,Universal,Medium,Addicted4,23.90980665,27.50272954,-3.59292289
+Marijuana,Early cessation,Universal,Medium,EquilibriumActivePercent,18.8632118,22.97250301,-4.109291209
+Marijuana,Early cessation,Universal,Medium,EverA_from_U,0.1632653061,0.1904761905,-0.02721088435
+Marijuana,Early cessation,Universal,Medium,HitA4_from_S,0.03376882967,0.03969921651,-0.005930386836
+Marijuana,Early cessation,Universal,High,Active4,55.72282851,66.52809984,-10.80527133
+Marijuana,Early cessation,Universal,High,Addicted4,15.79834372,18.27025225,-2.471908528
+Marijuana,Early cessation,Universal,High,EquilibriumActivePercent,26.82203478,32.030639,-5.208604216
+Marijuana,Early cessation,Universal,High,EverA_from_U,0.2293233083,0.2640692641,-0.0347459558
+Marijuana,Early cessation,Universal,High,HitA4_from_S,0.07493098364,0.08733437654,-0.0124033929
+Marijuana,Early cessation,High only,Low,Active4,52.5044481,52.84108666,-0.3366385596
+Marijuana,Early cessation,High only,Low,Addicted4,10.12706236,10.15438191,-0.02731954681
+Marijuana,Early cessation,High only,Low,EquilibriumActivePercent,13.73945654,13.90546846,-0.1660119227
+Marijuana,Early cessation,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Early cessation,High only,Low,HitA4_from_S,0.01464305614,0.014770584,-0.0001275278545
+Marijuana,Early cessation,High only,Medium,Active4,123.9427293,124.8267883,-0.8840590065
+Marijuana,Early cessation,High only,Medium,Addicted4,27.39139245,27.50272954,-0.1113370912
+Marijuana,Early cessation,High only,Medium,EquilibriumActivePercent,22.74877981,22.97250301,-0.2237231918
+Marijuana,Early cessation,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Early cessation,High only,Medium,HitA4_from_S,0.03939666724,0.03969921651,-0.0003025492707
+Marijuana,Early cessation,High only,High,Active4,56.98693234,66.52809984,-9.541167495
+Marijuana,Early cessation,High only,High,Addicted4,16.05916383,18.27025225,-2.21108842
+Marijuana,Early cessation,High only,High,EquilibriumActivePercent,27.41593297,32.030639,-4.614706028
+Marijuana,Early cessation,High only,High,EverA_from_U,0.2293233083,0.2640692641,-0.0347459558
+Marijuana,Early cessation,High only,High,HitA4_from_S,0.07669372338,0.08733437654,-0.01064065316
+Marijuana,Addiction treatment,Universal,Low,Active4,51.57639848,52.84108666,-1.26468818
+Marijuana,Addiction treatment,Universal,Low,Addicted4,8.540588417,10.15438191,-1.613793493
+Marijuana,Addiction treatment,Universal,Low,EquilibriumActivePercent,13.66878396,13.90546846,-0.2366844967
+Marijuana,Addiction treatment,Universal,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Addiction treatment,Universal,Low,HitA4_from_S,0.01475105201,0.014770584,-1.953198583e-05
+Marijuana,Addiction treatment,Universal,Medium,Active4,121.7776977,124.8267883,-3.049090639
+Marijuana,Addiction treatment,Universal,Medium,Addicted4,23.72748233,27.50272954,-3.775247211
+Marijuana,Addiction treatment,Universal,Medium,EquilibriumActivePercent,22.43707397,22.97250301,-0.5354290381
+Marijuana,Addiction treatment,Universal,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Addiction treatment,Universal,Medium,HitA4_from_S,0.03965306099,0.03969921651,-4.615552221e-05
+Marijuana,Addiction treatment,Universal,High,Active4,64.68584043,66.52809984,-1.842259415
+Marijuana,Addiction treatment,Universal,High,Addicted4,16.02454221,18.27025225,-2.245710035
+Marijuana,Addiction treatment,Universal,High,EquilibriumActivePercent,31.02917948,32.030639,-1.001459522
+Marijuana,Addiction treatment,Universal,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Addiction treatment,Universal,High,HitA4_from_S,0.0872509311,0.08733437654,-8.344544787e-05
+Marijuana,Addiction treatment,High only,Low,Active4,52.82482338,52.84108666,-0.01626327664
+Marijuana,Addiction treatment,High only,Low,Addicted4,10.15319274,10.15438191,-0.001189168466
+Marijuana,Addiction treatment,High only,Low,EquilibriumActivePercent,13.89665077,13.90546846,-0.008817690294
+Marijuana,Addiction treatment,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Addiction treatment,High only,Low,HitA4_from_S,0.01476559288,0.014770584,-4.991111824e-06
+Marijuana,Addiction treatment,High only,Medium,Active4,124.7837964,124.8267883,-0.0429919224
+Marijuana,Addiction treatment,High only,Medium,Addicted4,27.49786566,27.50272954,-0.004863881864
+Marijuana,Addiction treatment,High only,Medium,EquilibriumActivePercent,22.96064499,22.97250301,-0.01185801392
+Marijuana,Addiction treatment,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Addiction treatment,High only,Medium,HitA4_from_S,0.03968746252,0.03969921651,-1.175398471e-05
+Marijuana,Addiction treatment,High only,High,Active4,64.73704652,66.52809984,-1.791053316
+Marijuana,Addiction treatment,High only,High,Addicted4,16.03374903,18.27025225,-2.236503219
+Marijuana,Addiction treatment,High only,High,EquilibriumActivePercent,31.04794215,32.030639,-0.9826968526
+Marijuana,Addiction treatment,High only,High,EverA_from_U,0.2640692641,0.2640692641,0
+Marijuana,Addiction treatment,High only,High,HitA4_from_S,0.08731324269,0.08733437654,-2.113385072e-05
+Marijuana,Relapse prevention,Universal,Low,Active4,47.55749874,52.84108666,-5.283587917
+Marijuana,Relapse prevention,Universal,Low,Addicted4,9.688374695,10.15438191,-0.4660072153
+Marijuana,Relapse prevention,Universal,Low,EquilibriumActivePercent,12.32278922,13.90546846,-1.582679237
+Marijuana,Relapse prevention,Universal,Low,EverA_from_U,0.1217798595,0.1326530612,-0.01087320174
+Marijuana,Relapse prevention,Universal,Low,HitA4_from_S,0.01424107771,0.014770584,-0.0005295062854
+Marijuana,Relapse prevention,Universal,Medium,Active4,114.0056691,124.8267883,-10.82111921
+Marijuana,Relapse prevention,Universal,Medium,Addicted4,26.15445098,27.50272954,-1.348278559
+Marijuana,Relapse prevention,Universal,Medium,EquilibriumActivePercent,20.50294879,22.97250301,-2.469554218
+Marijuana,Relapse prevention,Universal,Medium,EverA_from_U,0.1758241758,0.1904761905,-0.01465201465
+Marijuana,Relapse prevention,Universal,Medium,HitA4_from_S,0.03830759429,0.03969921651,-0.001391622218
+Marijuana,Relapse prevention,Universal,High,Active4,61.34964239,66.52809984,-5.178457449
+Marijuana,Relapse prevention,Universal,High,Addicted4,17.36224146,18.27025225,-0.9080107854
+Marijuana,Relapse prevention,Universal,High,EquilibriumActivePercent,28.80350675,32.030639,-3.227132252
+Marijuana,Relapse prevention,Universal,High,EverA_from_U,0.245472837,0.2640692641,-0.01859642705
+Marijuana,Relapse prevention,Universal,High,HitA4_from_S,0.08436406585,0.08733437654,-0.002970310693
+Marijuana,Relapse prevention,High only,Low,Active4,52.71439547,52.84108666,-0.1266911895
+Marijuana,Relapse prevention,High only,Low,Addicted4,10.14625703,10.15438191,-0.008124884966
+Marijuana,Relapse prevention,High only,Low,EquilibriumActivePercent,13.80289998,13.90546846,-0.1025684825
+Marijuana,Relapse prevention,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Relapse prevention,High only,Low,HitA4_from_S,0.01474064641,0.014770584,-2.993758218e-05
+Marijuana,Relapse prevention,High only,Medium,Active4,124.4887167,124.8267883,-0.3380716534
+Marijuana,Relapse prevention,High only,Medium,Addicted4,27.46929608,27.50272954,-0.03343345342
+Marijuana,Relapse prevention,High only,Medium,EquilibriumActivePercent,22.83439582,22.97250301,-0.1381071899
+Marijuana,Relapse prevention,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Relapse prevention,High only,Medium,HitA4_from_S,0.03962925447,0.03969921651,-6.996204158e-05
+Marijuana,Relapse prevention,High only,High,Active4,61.93717618,66.52809984,-4.590923661
+Marijuana,Relapse prevention,High only,High,Addicted4,17.45408639,18.27025225,-0.8161658571
+Marijuana,Relapse prevention,High only,High,EquilibriumActivePercent,29.17462163,32.030639,-2.856017373
+Marijuana,Relapse prevention,High only,High,EverA_from_U,0.245472837,0.2640692641,-0.01859642705
+Marijuana,Relapse prevention,High only,High,HitA4_from_S,0.08481474904,0.08733437654,-0.002519627505
+Marijuana,Treatment expansion,Universal,Low,Active4,46.16165323,52.84108666,-6.679433428
+Marijuana,Treatment expansion,Universal,Low,Addicted4,8.098006953,10.15438191,-2.056374957
+Marijuana,Treatment expansion,Universal,Low,EquilibriumActivePercent,12.07742406,13.90546846,-1.828044406
+Marijuana,Treatment expansion,Universal,Low,EverA_from_U,0.1217798595,0.1326530612,-0.01087320174
+Marijuana,Treatment expansion,Universal,Low,HitA4_from_S,0.01421824288,0.014770584,-0.0005523411141
+Marijuana,Treatment expansion,Universal,Medium,Active4,110.6761711,124.8267883,-14.15061726
+Marijuana,Treatment expansion,Universal,Medium,Addicted4,22.44032846,27.50272954,-5.062401079
+Marijuana,Treatment expansion,Universal,Medium,EquilibriumActivePercent,19.94980089,22.97250301,-3.022702119
+Marijuana,Treatment expansion,Universal,Medium,EverA_from_U,0.1758241758,0.1904761905,-0.01465201465
+Marijuana,Treatment expansion,Universal,Medium,HitA4_from_S,0.03825365905,0.03969921651,-0.001445557462
+Marijuana,Treatment expansion,Universal,High,Active4,59.35750809,66.52809984,-7.170591752
+Marijuana,Treatment expansion,Universal,High,Addicted4,15.15201658,18.27025225,-3.118235674
+Marijuana,Treatment expansion,Universal,High,EquilibriumActivePercent,27.76716691,32.030639,-4.26347209
+Marijuana,Treatment expansion,Universal,High,EverA_from_U,0.245472837,0.2640692641,-0.01859642705
+Marijuana,Treatment expansion,Universal,High,HitA4_from_S,0.0842666887,0.08733437654,-0.003067687848
+Marijuana,Treatment expansion,High only,Low,Active4,52.69362714,52.84108666,-0.1474595248
+Marijuana,Treatment expansion,High only,Low,Addicted4,10.1448019,10.15438191,-0.009580007514
+Marijuana,Treatment expansion,High only,Low,EquilibriumActivePercent,13.79010074,13.90546846,-0.1153677197
+Marijuana,Treatment expansion,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Treatment expansion,High only,Low,HitA4_from_S,0.01473475841,0.014770584,-3.582558658e-05
+Marijuana,Treatment expansion,High only,Medium,Active4,124.4335894,124.8267883,-0.3931989824
+Marijuana,Treatment expansion,High only,Medium,Addicted4,27.46332974,27.50272954,-0.03939980121
+Marijuana,Treatment expansion,High only,Medium,EquilibriumActivePercent,22.81713515,22.97250301,-0.1553678512
+Marijuana,Treatment expansion,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Treatment expansion,High only,Medium,HitA4_from_S,0.03961540786,0.03969921651,-8.380865284e-05
+Marijuana,Treatment expansion,High only,High,Active4,60.00735386,66.52809984,-6.520745984
+Marijuana,Treatment expansion,High only,High,Addicted4,15.2493686,18.27025225,-3.02088365
+Marijuana,Treatment expansion,High only,High,EquilibriumActivePercent,28.15149963,32.030639,-3.879139367
+Marijuana,Treatment expansion,High only,High,EverA_from_U,0.245472837,0.2640692641,-0.01859642705
+Marijuana,Treatment expansion,High only,High,HitA4_from_S,0.08479046017,0.08733437654,-0.002543916374
+Marijuana,Combined strategy,Universal,Low,Active4,34.65077404,52.84108666,-18.19031262
+Marijuana,Combined strategy,Universal,Low,Addicted4,7.137424902,10.15438191,-3.016957009
+Marijuana,Combined strategy,Universal,Low,EquilibriumActivePercent,6.487948098,13.90546846,-7.417520363
+Marijuana,Combined strategy,Universal,Low,EverA_from_U,0.1217798595,0.1326530612,-0.01087320174
+Marijuana,Combined strategy,Universal,Low,HitA4_from_S,0.008228113203,0.014770584,-0.006542470793
+Marijuana,Combined strategy,Universal,Medium,Active4,78.94542229,124.8267883,-45.88136604
+Marijuana,Combined strategy,Universal,Medium,Addicted4,18.3728078,27.50272954,-9.129921733
+Marijuana,Combined strategy,Universal,Medium,EquilibriumActivePercent,11.70036354,22.97250301,-11.27213946
+Marijuana,Combined strategy,Universal,Medium,EverA_from_U,0.1758241758,0.1904761905,-0.01465201465
+Marijuana,Combined strategy,Universal,Medium,HitA4_from_S,0.02312693566,0.03969921651,-0.01657228085
+Marijuana,Combined strategy,Universal,High,Active4,42.43214342,66.52809984,-24.09595642
+Marijuana,Combined strategy,Universal,High,Addicted4,11.86957258,18.27025225,-6.400679674
+Marijuana,Combined strategy,Universal,High,EquilibriumActivePercent,17.86690886,32.030639,-14.16373014
+Marijuana,Combined strategy,Universal,High,EverA_from_U,0.245472837,0.2640692641,-0.01859642705
+Marijuana,Combined strategy,Universal,High,HitA4_from_S,0.05406740952,0.08733437654,-0.03326696702
+Marijuana,Combined strategy,High only,Low,Active4,52.18335129,52.84108666,-0.6577353674
+Marijuana,Combined strategy,High only,Low,Addicted4,10.10569789,10.15438191,-0.04868402292
+Marijuana,Combined strategy,High only,Low,EquilibriumActivePercent,13.48326947,13.90546846,-0.4221989916
+Marijuana,Combined strategy,High only,Low,EverA_from_U,0.1326530612,0.1326530612,0
+Marijuana,Combined strategy,High only,Low,HitA4_from_S,0.01456053682,0.014770584,-0.0002100471782
+Marijuana,Combined strategy,High only,Medium,Active4,123.0847982,124.8267883,-1.741990113
+Marijuana,Combined strategy,High only,Medium,Addicted4,27.30338617,27.50272954,-0.1993433641
+Marijuana,Combined strategy,High only,Medium,EquilibriumActivePercent,22.40157198,22.97250301,-0.5709310295
+Marijuana,Combined strategy,High only,Medium,EverA_from_U,0.1904761905,0.1904761905,0
+Marijuana,Combined strategy,High only,Medium,HitA4_from_S,0.03920260771,0.03969921651,-0.0004966088018
+Marijuana,Combined strategy,High only,High,Active4,44.68832196,66.52809984,-21.83977788
+Marijuana,Combined strategy,High only,High,Addicted4,12.2083471,18.27025225,-6.061905147
+Marijuana,Combined strategy,High only,High,EquilibriumActivePercent,19.90299576,32.030639,-12.12764324
+Marijuana,Combined strategy,High only,High,EverA_from_U,0.245472837,0.2640692641,-0.01859642705
+Marijuana,Combined strategy,High only,High,HitA4_from_S,0.05621386851,0.08733437654,-0.03112050803
+Unprescribed Opioids,Baseline,Baseline,Low,Active4,10.74922922,10.74922922,0
+Unprescribed Opioids,Baseline,Baseline,Low,Addicted4,5.6346175,5.6346175,0
+Unprescribed Opioids,Baseline,Baseline,Low,EquilibriumActivePercent,3.226916502,3.226916502,0
+Unprescribed Opioids,Baseline,Baseline,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Baseline,Baseline,Low,HitA4_from_S,0.007985567702,0.007985567702,0
+Unprescribed Opioids,Baseline,Baseline,Medium,Active4,27.87827284,27.87827284,0
+Unprescribed Opioids,Baseline,Baseline,Medium,Addicted4,16.2108609,16.2108609,0
+Unprescribed Opioids,Baseline,Baseline,Medium,EquilibriumActivePercent,6.301919224,6.301919224,0
+Unprescribed Opioids,Baseline,Baseline,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Baseline,Baseline,Medium,HitA4_from_S,0.02087001929,0.02087001929,0
+Unprescribed Opioids,Baseline,Baseline,High,Active4,16.96182668,16.96182668,0
+Unprescribed Opioids,Baseline,Baseline,High,Addicted4,11.15061213,11.15061213,0
+Unprescribed Opioids,Baseline,Baseline,High,EquilibriumActivePercent,10.58945264,10.58945264,0
+Unprescribed Opioids,Baseline,Baseline,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Baseline,Baseline,High,HitA4_from_S,0.04480495621,0.04480495621,0
+Unprescribed Opioids,Initiation prevention,Universal,Low,Active4,8.072036417,10.74922922,-2.677192804
+Unprescribed Opioids,Initiation prevention,Universal,Low,Addicted4,4.670041546,5.6346175,-0.9645759537
+Unprescribed Opioids,Initiation prevention,Universal,Low,EquilibriumActivePercent,1.660175889,3.226916502,-1.566740612
+Unprescribed Opioids,Initiation prevention,Universal,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Initiation prevention,Universal,Low,HitA4_from_S,0.00451188887,0.007985567702,-0.003473678832
+Unprescribed Opioids,Initiation prevention,Universal,Medium,Active4,19.08161752,27.87827284,-8.796655321
+Unprescribed Opioids,Initiation prevention,Universal,Medium,Addicted4,12.02712632,16.2108609,-4.183734577
+Unprescribed Opioids,Initiation prevention,Universal,Medium,EquilibriumActivePercent,3.298171818,6.301919224,-3.003747407
+Unprescribed Opioids,Initiation prevention,Universal,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Initiation prevention,Universal,Medium,HitA4_from_S,0.01184596055,0.02087001929,-0.009024058734
+Unprescribed Opioids,Initiation prevention,Universal,High,Active4,10.95778091,16.96182668,-6.004045776
+Unprescribed Opioids,Initiation prevention,Universal,High,Addicted4,7.584707959,11.15061213,-3.565904174
+Unprescribed Opioids,Initiation prevention,Universal,High,EquilibriumActivePercent,5.676904149,10.58945264,-4.912548487
+Unprescribed Opioids,Initiation prevention,Universal,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Initiation prevention,Universal,High,HitA4_from_S,0.02562345063,0.04480495621,-0.01918150558
+Unprescribed Opioids,Initiation prevention,High only,Low,Active4,10.66504209,10.74922922,-0.08418712961
+Unprescribed Opioids,Initiation prevention,High only,Low,Addicted4,5.609512274,5.6346175,-0.02510522591
+Unprescribed Opioids,Initiation prevention,High only,Low,EquilibriumActivePercent,3.132995111,3.226916502,-0.09392139048
+Unprescribed Opioids,Initiation prevention,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Initiation prevention,High only,Low,HitA4_from_S,0.007912448905,0.007985567702,-7.311879682e-05
+Unprescribed Opioids,Initiation prevention,High only,Medium,Active4,27.6036884,27.87827284,-0.2745844347
+Unprescribed Opioids,Initiation prevention,High only,Medium,Addicted4,16.1000309,16.2108609,-0.1108300017
+Unprescribed Opioids,Initiation prevention,High only,Medium,EquilibriumActivePercent,6.124729377,6.301919224,-0.1771898474
+Unprescribed Opioids,Initiation prevention,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Initiation prevention,High only,Medium,HitA4_from_S,0.020677775,0.02087001929,-0.0001922442848
+Unprescribed Opioids,Initiation prevention,High only,High,Active4,11.34936962,16.96182668,-5.612457064
+Unprescribed Opioids,Initiation prevention,High only,High,Addicted4,7.785433282,11.15061213,-3.365178851
+Unprescribed Opioids,Initiation prevention,High only,High,EquilibriumActivePercent,6.361075992,10.58945264,-4.228376644
+Unprescribed Opioids,Initiation prevention,High only,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Initiation prevention,High only,High,HitA4_from_S,0.02648118912,0.04480495621,-0.01832376709
+Unprescribed Opioids,Peer norming,Universal,Low,Active4,10.40484058,10.74922922,-0.3443886404
+Unprescribed Opioids,Peer norming,Universal,Low,Addicted4,5.511050421,5.6346175,-0.1235670788
+Unprescribed Opioids,Peer norming,Universal,Low,EquilibriumActivePercent,3.009796147,3.226916502,-0.217120355
+Unprescribed Opioids,Peer norming,Universal,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Peer norming,Universal,Low,HitA4_from_S,0.007540937498,0.007985567702,-0.0004446302037
+Unprescribed Opioids,Peer norming,Universal,Medium,Active4,26.75345619,27.87827284,-1.124816649
+Unprescribed Opioids,Peer norming,Universal,Medium,Addicted4,15.67740223,16.2108609,-0.5334586672
+Unprescribed Opioids,Peer norming,Universal,Medium,EquilibriumActivePercent,5.891757213,6.301919224,-0.4101620117
+Unprescribed Opioids,Peer norming,Universal,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Peer norming,Universal,Medium,HitA4_from_S,0.0197205385,0.02087001929,-0.00114948079
+Unprescribed Opioids,Peer norming,Universal,High,Active4,16.20091016,16.96182668,-0.7609165218
+Unprescribed Opioids,Peer norming,Universal,High,Addicted4,10.69926934,11.15061213,-0.4513427924
+Unprescribed Opioids,Peer norming,Universal,High,EquilibriumActivePercent,9.932442872,10.58945264,-0.6570097645
+Unprescribed Opioids,Peer norming,Universal,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Peer norming,Universal,High,HitA4_from_S,0.04238018169,0.04480495621,-0.002424774523
+Unprescribed Opioids,Peer norming,High only,Low,Active4,10.73838261,10.74922922,-0.01084661399
+Unprescribed Opioids,Peer norming,High only,Low,Addicted4,5.631388157,5.6346175,-0.003229342699
+Unprescribed Opioids,Peer norming,High only,Low,EquilibriumActivePercent,3.213629182,3.226916502,-0.0132873195
+Unprescribed Opioids,Peer norming,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Peer norming,High only,Low,HitA4_from_S,0.007976157391,0.007985567702,-9.410311281e-06
+Unprescribed Opioids,Peer norming,High only,Medium,Active4,27.84290182,27.87827284,-0.03537101662
+Unprescribed Opioids,Peer norming,High only,Medium,Addicted4,16.19660627,16.2108609,-0.01425463631
+Unprescribed Opioids,Peer norming,High only,Medium,EquilibriumActivePercent,6.276873585,6.301919224,-0.02504563985
+Unprescribed Opioids,Peer norming,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Peer norming,High only,Medium,HitA4_from_S,0.02084528201,0.02087001929,-2.473727506e-05
+Unprescribed Opioids,Peer norming,High only,High,Active4,16.23429981,16.96182668,-0.7275268763
+Unprescribed Opioids,Peer norming,High only,High,Addicted4,10.71648503,11.15061213,-0.4341271069
+Unprescribed Opioids,Peer norming,High only,High,EquilibriumActivePercent,9.99055116,10.58945264,-0.5989014759
+Unprescribed Opioids,Peer norming,High only,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Peer norming,High only,High,HitA4_from_S,0.04245368926,0.04480495621,-0.002351266949
+Unprescribed Opioids,Progression prevention,Universal,Low,Active4,10.68795302,10.74922922,-0.06127620121
+Unprescribed Opioids,Progression prevention,Universal,Low,Addicted4,4.64463775,5.6346175,-0.9899797497
+Unprescribed Opioids,Progression prevention,Universal,Low,EquilibriumActivePercent,3.219613606,3.226916502,-0.007302895616
+Unprescribed Opioids,Progression prevention,Universal,Low,EverA_from_U,0.4338498212,0.5226130653,-0.08876324411
+Unprescribed Opioids,Progression prevention,Universal,Low,HitA4_from_S,0.006155540673,0.007985567702,-0.001830027029
+Unprescribed Opioids,Progression prevention,Universal,Medium,Active4,27.73834547,27.87827284,-0.1399273669
+Unprescribed Opioids,Progression prevention,Universal,Medium,Addicted4,13.53517414,16.2108609,-2.67568676
+Unprescribed Opioids,Progression prevention,Universal,Medium,EquilibriumActivePercent,6.286791344,6.301919224,-0.01512788017
+Unprescribed Opioids,Progression prevention,Universal,Medium,EverA_from_U,0.5410628019,0.6274509804,-0.08638817846
+Unprescribed Opioids,Progression prevention,Universal,Medium,HitA4_from_S,0.01669273445,0.02087001929,-0.004177284831
+Unprescribed Opioids,Progression prevention,Universal,High,Active4,16.88795953,16.96182668,-0.07386715096
+Unprescribed Opioids,Progression prevention,Universal,High,Addicted4,9.561250884,11.15061213,-1.589361248
+Unprescribed Opioids,Progression prevention,Universal,High,EquilibriumActivePercent,10.56991309,10.58945264,-0.01953954511
+Unprescribed Opioids,Progression prevention,Universal,High,EverA_from_U,0.6425884123,0.7197640118,-0.07717559946
+Unprescribed Opioids,Progression prevention,Universal,High,HitA4_from_S,0.03741845165,0.04480495621,-0.007386504561
+Unprescribed Opioids,Progression prevention,High only,Low,Active4,10.76037342,10.74922922,0.01114419658
+Unprescribed Opioids,Progression prevention,High only,Low,Addicted4,5.638268416,5.6346175,0.003650916512
+Unprescribed Opioids,Progression prevention,High only,Low,EquilibriumActivePercent,3.234648221,3.226916502,0.007731719372
+Unprescribed Opioids,Progression prevention,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Progression prevention,High only,Low,HitA4_from_S,0.007997016808,0.007985567702,1.144910576e-05
+Unprescribed Opioids,Progression prevention,High only,Medium,Active4,27.91462432,27.87827284,0.03635148338
+Unprescribed Opioids,Progression prevention,High only,Medium,Addicted4,16.22682571,16.2108609,0.01596480781
+Unprescribed Opioids,Progression prevention,High only,Medium,EquilibriumActivePercent,6.31648964,6.301919224,0.01457041588
+Unprescribed Opioids,Progression prevention,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Progression prevention,High only,Medium,HitA4_from_S,0.02089991969,0.02087001929,2.990039917e-05
+Unprescribed Opioids,Progression prevention,High only,High,Active4,16.83130112,16.96182668,-0.1305255659
+Unprescribed Opioids,Progression prevention,High only,High,Addicted4,9.53506907,11.15061213,-1.615543063
+Unprescribed Opioids,Progression prevention,High only,High,EquilibriumActivePercent,10.51991977,10.58945264,-0.06953286602
+Unprescribed Opioids,Progression prevention,High only,High,EverA_from_U,0.6425884123,0.7197640118,-0.07717559946
+Unprescribed Opioids,Progression prevention,High only,High,HitA4_from_S,0.03729613597,0.04480495621,-0.007508820234
+Unprescribed Opioids,Early cessation,Universal,Low,Active4,10.27920889,10.74922922,-0.4700203289
+Unprescribed Opioids,Early cessation,Universal,Low,Addicted4,5.412389567,5.6346175,-0.2222279326
+Unprescribed Opioids,Early cessation,Universal,Low,EquilibriumActivePercent,3.080700298,3.226916502,-0.1462162033
+Unprescribed Opioids,Early cessation,Universal,Low,EverA_from_U,0.5036319613,0.5226130653,-0.01898110407
+Unprescribed Opioids,Early cessation,Universal,Low,HitA4_from_S,0.007626860989,0.007985567702,-0.0003587067135
+Unprescribed Opioids,Early cessation,Universal,Medium,Active4,26.81477095,27.87827284,-1.063501892
+Unprescribed Opioids,Early cessation,Universal,Medium,Addicted4,15.61644889,16.2108609,-0.5944120077
+Unprescribed Opioids,Early cessation,Universal,Medium,EquilibriumActivePercent,6.066842008,6.301919224,-0.2350772166
+Unprescribed Opioids,Early cessation,Universal,Medium,EverA_from_U,0.6095238095,0.6274509804,-0.01792717087
+Unprescribed Opioids,Early cessation,Universal,Medium,HitA4_from_S,0.02003117044,0.02087001929,-0.0008388488473
+Unprescribed Opioids,Early cessation,Universal,High,Active4,16.41425209,16.96182668,-0.5475745882
+Unprescribed Opioids,Early cessation,Universal,High,Addicted4,10.79272234,11.15061213,-0.3578897964
+Unprescribed Opioids,Early cessation,Universal,High,EquilibriumActivePercent,10.27334815,10.58945264,-0.3161044846
+Unprescribed Opioids,Early cessation,Universal,High,EverA_from_U,0.7041847042,0.7197640118,-0.01557930761
+Unprescribed Opioids,Early cessation,Universal,High,HitA4_from_S,0.0432629018,0.04480495621,-0.001542054412
+Unprescribed Opioids,Early cessation,High only,Low,Active4,10.74057227,10.74922922,-0.008656950587
+Unprescribed Opioids,Early cessation,High only,Low,Addicted4,5.631751954,5.6346175,-0.002865546314
+Unprescribed Opioids,Early cessation,High only,Low,EquilibriumActivePercent,3.220999776,3.226916502,-0.005916725442
+Unprescribed Opioids,Early cessation,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Early cessation,High only,Low,HitA4_from_S,0.007976479425,0.007985567702,-9.088277116e-06
+Unprescribed Opioids,Early cessation,High only,Medium,Active4,27.85003202,27.87827284,-0.02824081723
+Unprescribed Opioids,Early cessation,High only,Medium,Addicted4,16.19834601,16.2108609,-0.0125148871
+Unprescribed Opioids,Early cessation,High only,Medium,EquilibriumActivePercent,6.290767514,6.301919224,-0.01115171062
+Unprescribed Opioids,Early cessation,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Early cessation,High only,Medium,HitA4_from_S,0.02084630617,0.02087001929,-2.371311141e-05
+Unprescribed Opioids,Early cessation,High only,High,Active4,16.47812315,16.96182668,-0.4837035366
+Unprescribed Opioids,Early cessation,High only,High,Addicted4,10.82972873,11.15061213,-0.3208834049
+Unprescribed Opioids,Early cessation,High only,High,EquilibriumActivePercent,10.32273855,10.58945264,-0.2667140819
+Unprescribed Opioids,Early cessation,High only,High,EverA_from_U,0.7041847042,0.7197640118,-0.01557930761
+Unprescribed Opioids,Early cessation,High only,High,HitA4_from_S,0.04344236565,0.04480495621,-0.001362590555
+Unprescribed Opioids,Addiction treatment,Universal,Low,Active4,10.58368758,10.74922922,-0.1655416411
+Unprescribed Opioids,Addiction treatment,Universal,Low,Addicted4,5.37900165,5.6346175,-0.2556158498
+Unprescribed Opioids,Addiction treatment,Universal,Low,EquilibriumActivePercent,3.167815945,3.226916502,-0.05910055638
+Unprescribed Opioids,Addiction treatment,Universal,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Addiction treatment,Universal,Low,HitA4_from_S,0.007979216459,0.007985567702,-6.351243082e-06
+Unprescribed Opioids,Addiction treatment,Universal,Medium,Active4,27.43448486,27.87827284,-0.443787977
+Unprescribed Opioids,Addiction treatment,Universal,Medium,Addicted4,15.57755684,16.2108609,-0.6333040616
+Unprescribed Opioids,Addiction treatment,Universal,Medium,EquilibriumActivePercent,6.168462793,6.301919224,-0.1334564313
+Unprescribed Opioids,Addiction treatment,Universal,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Addiction treatment,Universal,Medium,HitA4_from_S,0.02085329212,0.02087001929,-1.672716851e-05
+Unprescribed Opioids,Addiction treatment,Universal,High,Active4,16.6718716,16.96182668,-0.2899550777
+Unprescribed Opioids,Addiction treatment,Universal,High,Addicted4,10.76279354,11.15061213,-0.3878185887
+Unprescribed Opioids,Addiction treatment,Universal,High,EquilibriumActivePercent,10.33973145,10.58945264,-0.2497211853
+Unprescribed Opioids,Addiction treatment,Universal,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Addiction treatment,Universal,High,HitA4_from_S,0.04476891927,0.04480495621,-3.603694054e-05
+Unprescribed Opioids,Addiction treatment,High only,Low,Active4,10.74685341,10.74922922,-0.002375810766
+Unprescribed Opioids,Addiction treatment,High only,Low,Addicted4,5.633951327,5.6346175,-0.0006661725927
+Unprescribed Opioids,Addiction treatment,High only,Low,EquilibriumActivePercent,3.223625434,3.226916502,-0.003291067359
+Unprescribed Opioids,Addiction treatment,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Addiction treatment,High only,Low,HitA4_from_S,0.007983737545,0.007985567702,-1.830157485e-06
+Unprescribed Opioids,Addiction treatment,High only,Medium,Active4,27.87052694,27.87827284,-0.007745893507
+Unprescribed Opioids,Addiction treatment,High only,Medium,Addicted4,16.20790057,16.2108609,-0.002960327544
+Unprescribed Opioids,Addiction treatment,High only,Medium,EquilibriumActivePercent,6.295716471,6.301919224,-0.006202753073
+Unprescribed Opioids,Addiction treatment,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Addiction treatment,High only,Medium,HitA4_from_S,0.02086518164,0.02087001929,-4.83764136e-06
+Unprescribed Opioids,Addiction treatment,High only,High,Active4,16.68318229,16.96182668,-0.2786443941
+Unprescribed Opioids,Addiction treatment,High only,High,Addicted4,10.76863389,11.15061213,-0.3819782423
+Unprescribed Opioids,Addiction treatment,High only,High,EquilibriumActivePercent,10.35345463,10.58945264,-0.2359980095
+Unprescribed Opioids,Addiction treatment,High only,High,EverA_from_U,0.7197640118,0.7197640118,0
+Unprescribed Opioids,Addiction treatment,High only,High,HitA4_from_S,0.04479448762,0.04480495621,-1.046858328e-05
+Unprescribed Opioids,Relapse prevention,Universal,Low,Active4,10.26163225,10.74922922,-0.4875969677
+Unprescribed Opioids,Relapse prevention,Universal,Low,Addicted4,5.430605347,5.6346175,-0.2040121525
+Unprescribed Opioids,Relapse prevention,Universal,Low,EquilibriumActivePercent,3.072534004,3.226916502,-0.1543824973
+Unprescribed Opioids,Relapse prevention,Universal,Low,EverA_from_U,0.5080862534,0.5226130653,-0.01452681196
+Unprescribed Opioids,Relapse prevention,Universal,Low,HitA4_from_S,0.007825638059,0.007985567702,-0.0001599296435
+Unprescribed Opioids,Relapse prevention,Universal,Medium,Active4,26.84214716,27.87827284,-1.036125674
+Unprescribed Opioids,Relapse prevention,Universal,Medium,Addicted4,15.68483444,16.2108609,-0.5260264665
+Unprescribed Opioids,Relapse prevention,Universal,Medium,EquilibriumActivePercent,6.025321358,6.301919224,-0.2765978665
+Unprescribed Opioids,Relapse prevention,Universal,Medium,EverA_from_U,0.6137566138,0.6274509804,-0.01369436664
+Unprescribed Opioids,Relapse prevention,Universal,Medium,HitA4_from_S,0.02047870666,0.02087001929,-0.0003913126233
+Unprescribed Opioids,Relapse prevention,Universal,High,Active4,16.42859184,16.96182668,-0.5332348466
+Unprescribed Opioids,Relapse prevention,Universal,High,Addicted4,10.83202546,11.15061213,-0.3185866693
+Unprescribed Opioids,Relapse prevention,Universal,High,EquilibriumActivePercent,10.16411553,10.58945264,-0.4253371061
+Unprescribed Opioids,Relapse prevention,Universal,High,EverA_from_U,0.7078831533,0.7197640118,-0.01188085854
+Unprescribed Opioids,Relapse prevention,Universal,High,HitA4_from_S,0.04404190664,0.04480495621,-0.0007630495678
+Unprescribed Opioids,Relapse prevention,High only,Low,Active4,10.74198092,10.74922922,-0.007248303449
+Unprescribed Opioids,Relapse prevention,High only,Low,Addicted4,5.632439391,5.6346175,-0.002178108994
+Unprescribed Opioids,Relapse prevention,High only,Low,EquilibriumActivePercent,3.2187078,3.226916502,-0.00820870146
+Unprescribed Opioids,Relapse prevention,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Relapse prevention,High only,Low,HitA4_from_S,0.007979189317,0.007985567702,-6.378385701e-06
+Unprescribed Opioids,Relapse prevention,High only,Medium,Active4,27.85463551,27.87827284,-0.02363733161
+Unprescribed Opioids,Relapse prevention,High only,Medium,Addicted4,16.20125367,16.2108609,-0.009607228645
+Unprescribed Opioids,Relapse prevention,High only,Medium,EquilibriumActivePercent,6.286447265,6.301919224,-0.01547195947
+Unprescribed Opioids,Relapse prevention,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Relapse prevention,High only,Medium,HitA4_from_S,0.02085325989,0.02087001929,-1.675939705e-05
+Unprescribed Opioids,Relapse prevention,High only,High,Active4,16.48437804,16.96182668,-0.47744864
+Unprescribed Opioids,Relapse prevention,High only,High,Addicted4,10.86228978,11.15061213,-0.288322353
+Unprescribed Opioids,Relapse prevention,High only,High,EquilibriumActivePercent,10.21943321,10.58945264,-0.3700194242
+Unprescribed Opioids,Relapse prevention,High only,High,EverA_from_U,0.7078831533,0.7197640118,-0.01188085854
+Unprescribed Opioids,Relapse prevention,High only,High,HitA4_from_S,0.04417658151,0.04480495621,-0.0006283746942
+Unprescribed Opioids,Treatment expansion,Universal,Low,Active4,10.06050068,10.74922922,-0.6887285373
+Unprescribed Opioids,Treatment expansion,Universal,Low,Addicted4,5.168729891,5.6346175,-0.4658876087
+Unprescribed Opioids,Treatment expansion,Universal,Low,EquilibriumActivePercent,2.996827038,3.226916502,-0.2300894634
+Unprescribed Opioids,Treatment expansion,Universal,Low,EverA_from_U,0.5080862534,0.5226130653,-0.01452681196
+Unprescribed Opioids,Treatment expansion,Universal,Low,HitA4_from_S,0.007817931973,0.007985567702,-0.0001676357294
+Unprescribed Opioids,Treatment expansion,Universal,Medium,Active4,26.30822926,27.87827284,-1.57004358
+Unprescribed Opioids,Treatment expansion,Universal,Medium,Addicted4,15.02621983,16.2108609,-1.184641068
+Unprescribed Opioids,Treatment expansion,Universal,Medium,EquilibriumActivePercent,5.853844562,6.301919224,-0.4480746624
+Unprescribed Opioids,Treatment expansion,Universal,Medium,EverA_from_U,0.6137566138,0.6274509804,-0.01369436664
+Unprescribed Opioids,Treatment expansion,Universal,Medium,HitA4_from_S,0.02045834148,0.02087001929,-0.0004116778049
+Unprescribed Opioids,Treatment expansion,Universal,High,Active4,16.08168511,16.96182668,-0.8801415764
+Unprescribed Opioids,Treatment expansion,Universal,High,Addicted4,10.42128226,11.15061213,-0.7293298768
+Unprescribed Opioids,Treatment expansion,Universal,High,EquilibriumActivePercent,9.842084383,10.58945264,-0.747368253
+Unprescribed Opioids,Treatment expansion,Universal,High,EverA_from_U,0.7078831533,0.7197640118,-0.01188085854
+Unprescribed Opioids,Treatment expansion,Universal,High,HitA4_from_S,0.04399784129,0.04480495621,-0.0008071149204
+Unprescribed Opioids,Treatment expansion,High only,Low,Active4,10.73895897,10.74922922,-0.01027025338
+Unprescribed Opioids,Treatment expansion,High only,Low,Addicted4,5.631615984,5.6346175,-0.003001515443
+Unprescribed Opioids,Treatment expansion,High only,Low,EquilibriumActivePercent,3.213845162,3.226916502,-0.01307133964
+Unprescribed Opioids,Treatment expansion,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Treatment expansion,High only,Low,HitA4_from_S,0.007976976092,0.007985567702,-8.591610694e-06
+Unprescribed Opioids,Treatment expansion,High only,Medium,Active4,27.84478347,27.87827284,-0.03348937099
+Unprescribed Opioids,Treatment expansion,High only,Medium,Addicted4,16.19758458,16.2108609,-0.01327631702
+Unprescribed Opioids,Treatment expansion,High only,Medium,EquilibriumActivePercent,6.277280749,6.301919224,-0.02463847572
+Unprescribed Opioids,Treatment expansion,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Treatment expansion,High only,Medium,HitA4_from_S,0.02084739699,0.02087001929,-2.262229838e-05
+Unprescribed Opioids,Treatment expansion,High only,High,Active4,16.15154258,16.96182668,-0.8102841062
+Unprescribed Opioids,Treatment expansion,High only,High,Addicted4,10.45819337,11.15061213,-0.6924187636
+Unprescribed Opioids,Treatment expansion,High only,High,EquilibriumActivePercent,9.916346492,10.58945264,-0.6731061446
+Unprescribed Opioids,Treatment expansion,High only,High,EverA_from_U,0.7078831533,0.7197640118,-0.01188085854
+Unprescribed Opioids,Treatment expansion,High only,High,HitA4_from_S,0.04416398333,0.04480495621,-0.0006409728782
+Unprescribed Opioids,Combined strategy,Universal,Low,Active4,7.225760095,10.74922922,-3.523469127
+Unprescribed Opioids,Combined strategy,Universal,Low,Addicted4,4.157516906,5.6346175,-1.477100594
+Unprescribed Opioids,Combined strategy,Universal,Low,EquilibriumActivePercent,1.43572499,3.226916502,-1.791191511
+Unprescribed Opioids,Combined strategy,Universal,Low,EverA_from_U,0.5080862534,0.5226130653,-0.01452681196
+Unprescribed Opioids,Combined strategy,Universal,Low,HitA4_from_S,0.004039406579,0.007985567702,-0.003946161123
+Unprescribed Opioids,Combined strategy,Universal,Medium,Active4,16.99813489,27.87827284,-10.88013794
+Unprescribed Opioids,Combined strategy,Universal,Medium,Addicted4,10.63835186,16.2108609,-5.572509037
+Unprescribed Opioids,Combined strategy,Universal,Medium,EquilibriumActivePercent,2.855861412,6.301919224,-3.446057813
+Unprescribed Opioids,Combined strategy,Universal,Medium,EverA_from_U,0.6137566138,0.6274509804,-0.01369436664
+Unprescribed Opioids,Combined strategy,Universal,Medium,HitA4_from_S,0.01062682713,0.02087001929,-0.01024319216
+Unprescribed Opioids,Combined strategy,Universal,High,Active4,9.728282992,16.96182668,-7.23354369
+Unprescribed Opioids,Combined strategy,Universal,High,Addicted4,6.678253879,11.15061213,-4.472358254
+Unprescribed Opioids,Combined strategy,Universal,High,EquilibriumActivePercent,4.925848552,10.58945264,-5.663604085
+Unprescribed Opioids,Combined strategy,Universal,High,EverA_from_U,0.7078831533,0.7197640118,-0.01188085854
+Unprescribed Opioids,Combined strategy,Universal,High,HitA4_from_S,0.02305113162,0.04480495621,-0.02175382459
+Unprescribed Opioids,Combined strategy,High only,Low,Active4,10.6463715,10.74922922,-0.1028577246
+Unprescribed Opioids,Combined strategy,High only,Low,Addicted4,5.603856651,5.6346175,-0.03076084869
+Unprescribed Opioids,Combined strategy,High only,Low,EquilibriumActivePercent,3.113312629,3.226916502,-0.1136038725
+Unprescribed Opioids,Combined strategy,High only,Low,EverA_from_U,0.5226130653,0.5226130653,0
+Unprescribed Opioids,Combined strategy,High only,Low,HitA4_from_S,0.007895807199,0.007985567702,-8.97605037e-05
+Unprescribed Opioids,Combined strategy,High only,Medium,Active4,27.54277451,27.87827284,-0.3354983284
+Unprescribed Opioids,Combined strategy,High only,Medium,Addicted4,16.07509358,16.2108609,-0.1357673244
+Unprescribed Opioids,Combined strategy,High only,Medium,EquilibriumActivePercent,6.087551125,6.301919224,-0.2143680995
+Unprescribed Opioids,Combined strategy,High only,Medium,EverA_from_U,0.6274509804,0.6274509804,0
+Unprescribed Opioids,Combined strategy,High only,Medium,HitA4_from_S,0.02063405364,0.02087001929,-0.0002359656429
+Unprescribed Opioids,Combined strategy,High only,High,Active4,10.06664135,16.96182668,-6.895185332
+Unprescribed Opioids,Combined strategy,High only,High,Addicted4,6.851800639,11.15061213,-4.298811493
+Unprescribed Opioids,Combined strategy,High only,High,EquilibriumActivePercent,5.430458802,10.58945264,-5.158993834
+Unprescribed Opioids,Combined strategy,High only,High,EverA_from_U,0.7078831533,0.7197640118,-0.01188085854
+Unprescribed Opioids,Combined strategy,High only,High,HitA4_from_S,0.02382111137,0.04480495621,-0.02098384484

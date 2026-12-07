@@ -1,0 +1,97 @@
+Substance,Scenario,Structure,Group,Year,HitU_from_S,HitA_from_S,HitA_from_U,YearsA_from_S
+Alcohol,Open,Heterogeneous,Low,1,0.1336359538,0.004726242325,0.0598823754,0.001578431982
+Alcohol,Open,Heterogeneous,Low,2,0.2133358065,0.01360764175,0.09593143251,0.008960982443
+Alcohol,Open,Heterogeneous,Low,3,0.2639626847,0.02281109259,0.1191193092,0.02195416329
+Alcohol,Open,Heterogeneous,Low,4,0.2972677502,0.03106869719,0.1348336891,0.03851846208
+Alcohol,Open,Heterogeneous,Medium,1,0.2480478289,0.01361164486,0.09039910903,0.004618090989
+Alcohol,Open,Heterogeneous,Medium,2,0.3747315786,0.03707708536,0.1426534935,0.02509612881
+Alcohol,Open,Heterogeneous,Medium,3,0.4445731769,0.05930956614,0.1750521806,0.05916556965
+Alcohol,Open,Heterogeneous,Medium,4,0.4847231643,0.07764330978,0.1963177286,0.1003353917
+Alcohol,Open,Heterogeneous,High,1,0.3896782867,0.03296942157,0.1340351283,0.01144640756
+Alcohol,Open,Heterogeneous,High,2,0.5472660181,0.08311668092,0.2069392981,0.05849863739
+Alcohol,Open,Heterogeneous,High,3,0.6174855832,0.1249615942,0.2497374528,0.1309613622
+Alcohol,Open,Heterogeneous,High,4,0.6504550546,0.1557092237,0.2765465681,0.2125838302
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Low,1,0.1581370705,0.005764956806,0.06727108218,0.001954676939
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Low,2,0.2867905321,0.01973215536,0.1193469664,0.01352180915
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Low,3,0.3929841223,0.03858257115,0.1624106693,0.03985154504
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Low,4,0.4817464874,0.06041363786,0.199918104,0.08322373052
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Medium,1,0.291266808,0.01653696101,0.1014659511,0.005705715347
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Medium,2,0.4913322549,0.05303695897,0.1768912698,0.0375745147
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Medium,3,0.6315317243,0.09766280546,0.2370183589,0.1057716962
+Alcohol,"Fixed, pre-graduation",Heterogeneous,Medium,4,0.7314132967,0.1447095869,0.287744377,0.2116388639
+Alcohol,"Fixed, pre-graduation",Heterogeneous,High,1,0.4525495062,0.03982631532,0.150250665,0.01409592077
+Alcohol,"Fixed, pre-graduation",Heterogeneous,High,2,0.6936203968,0.1166778938,0.2553566422,0.08666089094
+Alcohol,"Fixed, pre-graduation",Heterogeneous,High,3,0.8257390093,0.1985280988,0.3347007925,0.2294994332
+Alcohol,"Fixed, pre-graduation",Heterogeneous,High,4,0.8997930392,0.2746806095,0.3985938159,0.4350041451
+Nicotine (Vaping),Open,Heterogeneous,Low,1,0.06117754703,0.006690936811,0.188486289,0.002220288509
+Nicotine (Vaping),Open,Heterogeneous,Low,2,0.1062966144,0.01999691177,0.289115426,0.01306771846
+Nicotine (Vaping),Open,Heterogeneous,Low,3,0.1394855651,0.03444202801,0.347051083,0.03298618017
+Nicotine (Vaping),Open,Heterogeneous,Low,4,0.1637907408,0.0478141994,0.3823326577,0.05932566571
+Nicotine (Vaping),Open,Heterogeneous,Medium,1,0.1183056853,0.01927395203,0.27280147,0.006498360603
+Nicotine (Vaping),Open,Heterogeneous,Medium,2,0.1994834483,0.05438323593,0.4001119846,0.03656975759
+Nicotine (Vaping),Open,Heterogeneous,Medium,3,0.2549710134,0.08911127858,0.4651687718,0.08868346446
+Nicotine (Vaping),Open,Heterogeneous,Medium,4,0.2926895095,0.118501578,0.5009801644,0.1538933771
+Nicotine (Vaping),Open,Heterogeneous,High,1,0.1969988721,0.04666431232,0.3807254608,0.01610818758
+Nicotine (Vaping),Open,Heterogeneous,High,2,0.3183105779,0.1213083091,0.5260664303,0.08503201156
+Nicotine (Vaping),Open,Heterogeneous,High,3,0.3925886843,0.1856928337,0.5885889216,0.1951321711
+Nicotine (Vaping),Open,Heterogeneous,High,4,0.4377440435,0.2335097024,0.6186570169,0.3229190129
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Low,1,0.07250780419,0.008139810418,0.2111970508,0.002740709718
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Low,2,0.1467291252,0.02919864912,0.3562229473,0.01974853997
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Low,3,0.2207318842,0.05959419565,0.4635794429,0.060542455
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Low,4,0.2928171326,0.09684160208,0.5476051596,0.1311990279
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Medium,1,0.1397582267,0.0233957216,0.3048062318,0.008012150225
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Medium,2,0.2719288142,0.07869082012,0.4878068081,0.05500531477
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Medium,3,0.3927412036,0.1510451636,0.6080881833,0.1610473705
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,Medium,4,0.4998923921,0.2314164802,0.693213966,0.3340179018
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,High,1,0.2316025338,0.05645399339,0.423609289,0.01982593264
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,High,2,0.4261422826,0.1731372411,0.6317327958,0.127010452
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,High,3,0.5822618152,0.3051939725,0.7469704277,0.3489391944
+Nicotine (Vaping),"Fixed, pre-graduation",Heterogeneous,High,4,0.7025862401,0.4321464071,0.8182737845,0.68248986
+Marijuana,Open,Heterogeneous,Low,1,0.07811845998,0.002216789471,0.04808406306,0.0007307831403
+Marijuana,Open,Heterogeneous,Low,2,0.1285673507,0.00640284981,0.07507755279,0.004106819026
+Marijuana,Open,Heterogeneous,Low,3,0.1629259667,0.01078329111,0.09166374941,0.009974554295
+Marijuana,Open,Heterogeneous,Low,4,0.1869923251,0.014770584,0.1026511454,0.01737518077
+Marijuana,Open,Heterogeneous,Medium,1,0.1496568643,0.006544255972,0.07283480055,0.002178789732
+Marijuana,Open,Heterogeneous,Medium,2,0.2381588735,0.01823678284,0.1123743878,0.01190342576
+Marijuana,Open,Heterogeneous,Medium,3,0.2937189795,0.02977333199,0.1359695139,0.02818383106
+Marijuana,Open,Heterogeneous,Medium,4,0.3297093351,0.03969921651,0.151231825,0.04797794803
+Marijuana,Open,Heterogeneous,High,1,0.2458509614,0.01642502805,0.108534096,0.005549138582
+Marijuana,Open,Heterogeneous,High,2,0.3732205369,0.04346146768,0.1645663732,0.02910237305
+Marijuana,Open,Heterogeneous,High,3,0.4439774033,0.0679290469,0.1965826374,0.06647124212
+Marijuana,Open,Heterogeneous,High,4,0.4847381143,0.08733437654,0.2165862733,0.109630935
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Low,1,0.09218844478,0.002694647246,0.0539285641,0.0009021578618
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Low,2,0.1735628418,0.009261368295,0.09287667386,0.006174069922
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Low,3,0.2465620019,0.01825838336,0.1236590686,0.01805259894
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Low,4,0.3126988291,0.02890586912,0.1498771789,0.03748571081
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Medium,1,0.1758781802,0.007937368915,0.08162952826,0.00268635492
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Medium,2,0.3170016236,0.02616828064,0.1386429306,0.01781450955
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Medium,3,0.432331183,0.04958741678,0.1824093936,0.05053606697
+Marijuana,"Fixed, pre-graduation",Heterogeneous,Medium,4,0.5276171005,0.07560990616,0.2188123646,0.1019316117
+Marijuana,"Fixed, pre-graduation",Heterogeneous,High,1,0.2871716357,0.01985680637,0.1215098949,0.006829303991
+Marijuana,"Fixed, pre-graduation",Heterogeneous,High,2,0.4868617074,0.06164631454,0.202226324,0.04327399723
+Marijuana,"Fixed, pre-graduation",Heterogeneous,High,3,0.6287501241,0.1105093209,0.2615656401,0.1176465983
+Marijuana,"Fixed, pre-graduation",Heterogeneous,High,4,0.7308373514,0.1601289503,0.3092475137,0.2280623519
+Unprescribed Opioids,Open,Heterogeneous,Low,1,0.008040518391,0.001086991932,0.2337493225,0.0003626239031
+Unprescribed Opioids,Open,Heterogeneous,Low,2,0.01424859959,0.003278323153,0.3554495089,0.002164577243
+Unprescribed Opioids,Open,Heterogeneous,Low,3,0.01905857793,0.005699269011,0.4229237063,0.005541555621
+Unprescribed Opioids,Open,Heterogeneous,Low,4,0.02278675362,0.007985567702,0.4620520411,0.0101056892
+Unprescribed Opioids,Open,Heterogeneous,Medium,1,0.01601102859,0.00316499255,0.333340509,0.001069674172
+Unprescribed Opioids,Open,Heterogeneous,Medium,2,0.02826079344,0.009132491767,0.4799005089,0.006163727563
+Unprescribed Opioids,Open,Heterogeneous,Medium,3,0.03766538135,0.01532436725,0.5496509415,0.01532057197
+Unprescribed Opioids,Open,Heterogeneous,Medium,4,0.04488813103,0.02087001929,0.5850536497,0.02725472664
+Unprescribed Opioids,Open,Heterogeneous,High,1,0.02783688881,0.007796430111,0.4557406218,0.002684563898
+Unprescribed Opioids,Open,Heterogeneous,High,2,0.04884475732,0.02119296545,0.6114352709,0.01473874373
+Unprescribed Opioids,Open,Heterogeneous,High,3,0.0647534131,0.03401632567,0.6709195059,0.03526125955
+Unprescribed Opioids,Open,Heterogeneous,High,4,0.07680406787,0.04480495621,0.6962346082,0.06084795529
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Low,1,0.009278784148,0.001296859058,0.261808815,0.0004410382396
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Low,2,0.01884339872,0.004624252557,0.4370877302,0.003184351124
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Low,3,0.02871636222,0.009430727005,0.5620056712,0.009811574697
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Low,4,0.03890509324,0.01539197733,0.6550893022,0.02143318293
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Medium,1,0.01847147246,0.003771961827,0.3720362276,0.001300337062
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Medium,2,0.03733172377,0.01282860087,0.5824245989,0.009050385032
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Medium,3,0.05660809499,0.02513510236,0.7111807341,0.02701568723
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,Medium,4,0.07629658021,0.03963651583,0.7951877137,0.05740855207
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,High,1,0.03210082073,0.009276808155,0.5059970709,0.003261099351
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,High,2,0.06441304977,0.02959513591,0.7284308318,0.02158327631
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,High,3,0.0969511282,0.05511956001,0.8377997927,0.06183169842
+Unprescribed Opioids,"Fixed, pre-graduation",Heterogeneous,High,4,0.1296739853,0.08342706939,0.8976823801,0.1269945493
