@@ -1,0 +1,1646 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Modeling Substance Use Among College Students},
+  pdfauthor={Final group project for Professor Slyman},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Modeling Substance Use Among College Students}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{MATH 4470 Mathematical Modeling · Boston College}
+\author{Final group project for Professor Slyman}
+\date{December 14, 2026}
+
+\begin{document}
+\maketitle
+
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\section{Research question and model
+design}\label{research-question-and-model-design}
+
+How do peer influence, substance-specific rates, and recovery access
+shape use in a college of 1,000 students? How do these mechanisms affect
+an individual's chance of becoming addicted or the time they spend
+addicted? We apply two models to alcohol, nicotine vaping, marijuana,
+and unprescribed opioid use. A homogeneous SUAR ordinary differential
+equation (ODE) tracks an open campus. A four-state discrete-time Markov
+chain (DTMC) tracks a fixed student cohort through 48 monthly
+transitions. Each substance has its own analysis. Outcomes across
+substances cannot be added to count unique students.
+
+The December 11 office-hours revision keeps the individual transition
+probabilities constant within a substance and income group. An ODE
+describes campus counts and supplies a representative peer environment.
+The individual output is a path of categorical states, simulated by
+repeated random draws. Earlier SUARD probability ODEs remain an appendix
+and an audit, with random departure rather than fixed graduation.
+
+\section{Evidence and parameters}\label{evidence-and-parameters}
+
+Arria and colleagues followed 1,253 initially enrolled students at a
+mid-Atlantic university for eight years. Their measures include annual
+prevalence, cumulative prevalence and incidence, and marijuana was the
+most commonly used of the drugs they assessed. The paper helps establish
+that exposure and patterns differ across substances and over time. Its
+measures do not identify a progression or recovery hazard for this
+model. Welsh and colleagues review campus peer pressures and treatment
+barriers including confidentiality and finances. The PTTC resource
+describes campus intervention approaches including screening and
+referral. Neither source identifies a treatment multiplier or
+income-specific hazard for this cohort (Arria et al. 2017; Welsh,
+Shentu, and Sarvey 2019; Prevention Technology Transfer Center Network,
+n.d.).
+
+We retained the historical rates and initial states as hypothetical
+scenarios. Here initiation means first entry to casual use, current
+active use means \(U+A\), and addiction is the model's \(A\)
+classification. A survey measure of recent use and a clinical substance
+use disorder diagnosis have different definitions. Cessation from \(U\),
+recovery from \(A\), and relapse from \(R\) are separate transitions.
+
+If a constant hazard \(\lambda\) for a single first event produces
+cumulative probability \(p\) over \(T\) years with adequate follow-up,
+the event-free probability obeys \(s'=-\lambda s\). Thus
+\(1-p=e^{-\lambda T}\) and \(\lambda=-\log(1-p)/T\). Competing events,
+changing exposure and repeated episodes require additional assumptions.
+We do not apply this conversion to prevalence or estimate hazards from
+the cited studies.
+
+We split the modeled cohort equally between lower- and higher-income
+students as a controlled design. It is not an estimate of the college's
+income distribution. Both groups use the same initial distribution and
+rates other than addiction recovery, scaled by 0.75 and 1.25,
+respectively. These modifiers represent a hypothesized treatment-access
+gap and are varied in the sensitivity analysis. Income does not change
+baseline initiation or progression. Group differences here follow from
+this design and establish no real-world causal relationship.
+
+\section{Population dynamics and
+stability}\label{population-dynamics-and-stability}
+
+We write \(s=S/N,\ u=U/N,\ a=A/N,\ r=R/N\) and
+\(\lambda=\alpha+\beta_U u+\beta_A a\). The normalized balances are
+
+\[
+\begin{aligned}
+s'&=\mu-(\mu+\lambda)s, & u'&=\lambda s+\rho r-(\mu+\gamma+\delta_1)u,\\
+a'&=\gamma u-(\mu+\delta_2)a, & r'&=\delta_1u+\delta_2a-(\mu+\rho)r.
+\end{aligned}
+\]
+
+Multiplication by \(N\) gives the count equations. Internal inflows and
+outflows cancel, so the total fraction satisfies \(m'=\mu(1-m)\) and
+stays one when initialized at one. At each coordinate face the outward
+loss terms vanish and remaining inflows are nonnegative. The nonnegative
+simplex is invariant and bounded. Turnover \(\mu=0.25\) per year implies
+mean residence four years with exponentially distributed departure, so
+about 63.2\% of original students depart by year four. The closed
+comparison sets \(\mu=0\) until the four-year observation. We also run
+an open campus starting entirely susceptible to distinguish initial
+conditions from persistent equilibrium.
+
+Let \(k=\gamma/(\mu+\delta_2)\),
+\(\ell=(\delta_1+\delta_2k)/(\mu+\rho)\), \(H=1+k+\ell\), and
+\(B=\beta_U+k\beta_A\). At equilibrium, \(a^*=ku^*\), \(r^*=\ell u^*\),
+and \(s^*=1-Hu^*\). The active and recovered balances together give
+\(\lambda^*s^*=\mu H u^*\). Substituting gives \[
+HB(u^*)^2+(\mu H+H\alpha-B)u^*-\alpha=0.
+\] For positive independent initiation, the physical root lies in
+\((0,1/H)\) and varies smoothly. With \(\alpha=0\) the zero branch
+persists and the second branch is \((B-\mu H)/(HB)\). Scaling both peer
+coefficients by \(b\) gives critical \(b^*=\mu H/B\) at baseline \(B\).
+The return-to-use geometric-series derivation in the appendix gives
+\(R_0=B/(\mu H)\). This is the peer-only reproduction number.
+
+The reduced Jacobian uses \((U,A,R)\) with \(S=N-U-A-R\). The
+all-susceptible branch has one simple eigenvalue crossing zero with
+positive slope as \(b\) increases through \(b^*\). The positive-use
+branch emerges to the right with the opposite stability locally. The
+appendix derives the characteristic polynomial and transcritical normal
+form. A positive \(\alpha\) removes the all-susceptible equilibrium, so
+its response curve is a separate sensitivity experiment.
+
+\section{A monthly individual model}\label{a-monthly-individual-model}
+
+\subsection{From SIR to conditional
+transitions}\label{from-sir-to-conditional-transitions}
+
+In closed SIR, a uniformly selected person's susceptible probability is
+\(S(t)/N\). With no returns to \(S\), conditioning on being susceptible
+at \(x\) gives the probability of remaining susceptible by \(x+t\) as
+\(S(x+t)/S(x)\). Its short-interval derivative yields the infection
+hazard. The appendix shows the expansion with little-\(o\) remainders
+and explains why entry into \(S\) through replacement invalidates the
+simple ratio for one original campus student.
+
+\subsection{Constant transition matrices from yearly
+rates}\label{constant-transition-matrices-from-yearly-rates}
+
+We average the open-campus fractions over four years, then freeze
+\(\bar\lambda=\alpha+\beta_U\bar u+\beta_A\bar a\). This connects the
+models in one direction. Student draws do not update the campus
+trajectory. Initial and equilibrium prevalence are alternative
+environments. Each group uses monthly \(\Delta=1/12\) year and a rate
+matrix with no departure: \[
+Q=\begin{pmatrix}
+-\bar\lambda&\bar\lambda&0&0\\
+0&-(\gamma+\delta_1)&\gamma&\delta_1\\
+0&0&-\delta_2&\delta_2\\
+0&\rho&0&-\rho
+\end{pmatrix}.
+\] For a short interval, direct transitions have probability
+\(q_{ij}\Delta+o(\Delta)\). The first-order matrix expanded is \[
+I+\Delta Q=\begin{pmatrix}
+1-\Delta\bar\lambda&\Delta\bar\lambda&0&0\\
+0&1-\Delta(\gamma+\delta_1)&\Delta\gamma&\Delta\delta_1\\
+0&0&1-\Delta\delta_2&\Delta\delta_2\\
+0&\Delta\rho&0&1-\Delta\rho
+\end{pmatrix}.
+\] Its rows sum to one, and its entries are nonnegative if \(\Delta\)
+times the maximum exit rate is at most one. Its one-step error is order
+\(\Delta^2\) for fixed \(Q\). Differentiating the convergent series
+\(e^{tQ}=\sum_{k\ge0}(tQ)^k/k!\) termwise shows it solves
+\(P'=PQ,\ P(0)=I\). We use \(P=e^{\Delta Q}\) from SciPy, treating \(P\)
+as the constant monthly DTMC matrix. To see stochasticity, pick \(\nu\)
+at least the maximum exit rate. Then \(L=I+Q/\nu\) is stochastic and
+\(e^{\Delta Q}=e^{-\Delta\nu}\sum_k(\Delta\nu)^k L^k/k!\) is a mixture
+of stochastic matrices. Within-month paths with several jumps can give
+positive entries where \(Q\) has zeros.
+
+For total exit hazard \(r_i=\sum_{j\ne i}q_{ij}\), survival in the
+original state without a jump is \(e^{-r_i t}\). The first jump to \(j\)
+by \(\Delta\) has probability
+\(\int_0^\Delta q_{ij} e^{-r_i t}dt=(q_{ij}/r_i)(1-e^{-r_i\Delta})\) if
+\(r_i>0\). Later jumps within the interval can change the endpoint. For
+a single outgoing edge this reduces to \(1-e^{-r_i\Delta}\).
+
+\subsection{Chapman--Kolmogorov and
+simulation}\label{chapmankolmogorov-and-simulation}
+
+Conditioning on \(X_m=k\) gives
+\(p_{ij}^{(m+n)}=\sum_k p_{ik}^{(m)}p_{kj}^{(n)}\). Time homogeneity
+gives the second factor independent of \(m\). Starting with
+\(P^{(0)}=I\), multiplying by \(P\) inductively gives \(P^{(n)}=P^n\)
+and \(\mathbf p_n=\mathbf p_0P^n\). For the professor's illustrative
+three-state row \((.8,.2,0)\) and second column
+\((.2,.7,.1)^{\mathsf T}\), the two-step probability is
+\(.8(.2)+.2(.7)=.30\). These are classroom example numbers.
+
+For each of 500 students per group, draw the initial state from that
+substance's initial mix. At each month, form cumulative sums of the row
+for the current state. Draw an independent uniform value and take the
+first cumulative sum strictly above it. For the illustrative row
+\((.8,.2,0)\), a draw of .83 selects the second state. Save the
+month-zero state and the 48 subsequent states. We use a fixed seed and
+generate 150 independent 1,000-person cohorts per substance. The first
+cohort is the stored path demonstration. Conditional summaries from
+\(S\) and \(U\) select paths with those initial states. Cohort-count
+distributions quantify repeated-cohort variation.
+
+For a binary path event with independent indicators \(I_k\), averaging
+over \(M\) paths gives \(\widehat p=M^{-1}\sum I_k\) and
+\(\operatorname{Var}(\widehat p)=p(1-p)/M\) by independence. We provide
+plug-in Monte Carlo standard errors and 95\% Wilson intervals for binary
+estimates. The Wilson interval inverts the binomial score inequality
+\(|\widehat p-p|\le 1.96\sqrt{p(1-p)/M}\). For time durations we use the
+sample standard deviation divided by \(\sqrt M\), and a normal interval.
+These reflect finite simulation noise conditional on the inputs. They do
+not measure uncertainty in the model or the chosen rates.
+
+\section{Individual outputs and
+interventions}\label{individual-outputs-and-interventions}
+
+The graduation endpoint is \((P^{48})_{iA}\). To calculate first
+addiction observed by month 48, replace row \(A\) with its identity row.
+The altered and original chains have identical prefix probabilities up
+to the first visit to \(A\). The modified chain stays there afterwards,
+so its endpoint \(A\) is exactly the event of any observed visit. The
+definition includes month zero for an initial \(A\) student. The
+initiation probability from \(S\) is \(1-(P^{48})_{SS}\), because all
+exits from \(S\) pass through initiation and no state returns there. The
+companion table also reports observed visits to \(U\). First observed
+recovery from \(A\) uses target \(R\), and first observed relapse from
+\(R\) uses target \(U\). Continuous first addiction is computed
+separately by zeroing the \(A\) exit rates before exponentiation. An
+episode beginning and ending between observations can be missed when
+absorption is applied after sampling.
+
+Define the months spent in state \(j\) by
+\(\sum_{k=0}^{47}\mathbf 1_{\{X_k=j\}}\). Its expectation is
+\(\sum_{k=0}^{47}(P^k)_{ij}\) and the four states total 48 months. The
+convention credits the state at the start of each interval, with no
+additional time credited to the graduation endpoint. Active months sum
+the \(U\) and \(A\) durations. Occupation includes zero for paths that
+never enter the state. The expected number of sampled transitions
+\(j\to k\) equals \(\sum_{m=0}^{47}(P^m)_{ij}P_{jk}\) by conditioning at
+month \(m\). We sum entries into \(A\) from other states to estimate
+addiction episodes at monthly resolution.
+
+The help-center scenario applies recovery multiplier \(1+c\) and relapse
+multiplier \(1-0.4c\) to covered students, with \(c=0.25,0.5,1\). The
+universal comparison covers both income groups. The targeted comparison
+covers only the lower-income group, with identical initial assumptions
+and baseline peer environment. At \(c=0.5\) this is 50\% faster
+addiction recovery and 20\% lower relapse hazard among those covered.
+These are controlled mathematical comparisons, and coverage scenarios
+use different resources. Improved recovery alone leaves continuous first
+addiction unchanged at fixed force, because it changes exits only after
+addiction. A monthly observed hit can change if episodes become shorter.
+Relapse support can change first addiction through the pre-addiction
+cessation and return loop. In the campus intervention, rates change at
+the population level, allowing additional feedback through changing use
+prevalence.
+
+\section{Sensitivity and assessment}\label{sensitivity-and-assessment}
+
+For a nonzero outcome, a symmetric rate perturbation approximates
+\(\theta Y'(\theta)/Y(\theta)\) by
+\([Y(1.2\theta)-Y(0.8\theta)]/[0.4Y(\theta)]\). At zero rates or tiny
+outcomes, relative changes are ill-defined or unstable. Report an
+absolute change in that case. The population and individual sensitivity
+tables use separate outcomes. The perturbation of individual recovery
+also tests each income group's applicable recovery modifier. Changes in
+the baseline gap can be obtained by differencing the two groups'
+outcomes. We also compare three frozen peer environments,
+weekly/monthly/quarterly/annual observations, different starting mixes,
+and month-specific peers, holding other assumptions fixed.
+
+Peer mixing is homogeneous, with no friendship or polysubstance model.
+Income categories are broad and only proxy an illustrative
+recovery-access mechanism. \(A\) is not epidemiological diagnosis. The
+open and closed populations answer different questions. Our results are
+conditional scenarios, with the direction and magnitude depending on
+rates, measurement intervals and initial states. Screening and support
+are plausible interventions, but these simulations do not estimate their
+real-world effect.
+
+\section{Numerical results and
+verification}\label{numerical-results-and-verification}
+
+\subsection{Four-year population and
+equilibrium}\label{four-year-population-and-equilibrium}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.2222}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1111}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+U
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+A
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+R
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Eq. active
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Peer-only \(R_0\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Critical multiplier
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & 458.3 & 287.5 & 101.9 & 152.3 & 368.1 & 0.863 & 1.16 \\
+Nicotine (Vaping) & 651.2 & 147.3 & 145.8 & 55.7 & 328.0 & 0.823 &
+1.22 \\
+Marijuana & 596.1 & 195.5 & 55.1 & 153.3 & 232.6 & 0.543 & 1.84 \\
+Unprescribed Opioids & 937.9 & 23.4 & 32.4 & 6.3 & 63.3 & 0.221 &
+4.53 \\
+\end{longtable}
+
+Equilibrium counts refer to the positive-initiation open model.
+Thresholds use zero independent initiation.
+
+\begin{figure}
+\centering
+\includegraphics[width=1\textwidth,height=\textheight]{outputs/figures/population.png}
+\caption{Open-campus compartment trajectories}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=1\textwidth,height=\textheight]{outputs/figures/bifurcations.png}
+\caption{Peer multipliers. Solid colored branches are stable; dashed
+colored branches are unstable. Gray curves show positive initiation.}
+\end{figure}
+
+\subsection{Individual results}\label{individual-results}
+
+\begin{longtable}[]{@{}llllll@{}}
+\toprule\noalign{}
+Substance & Income & Start & Ever A (\%) & End A (\%) & A months \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & Lower income & S & 13.18 & 11.79 & 2.27 \\
+Alcohol & Lower income & U & 28.69 & 24.43 & 7.08 \\
+Alcohol & Higher income & S & 13.15 & 10.97 & 2.16 \\
+Alcohol & Higher income & U & 28.63 & 22.00 & 6.63 \\
+Nicotine (Vaping) & Lower income & S & 21.15 & 19.45 & 3.75 \\
+Nicotine (Vaping) & Lower income & U & 69.19 & 60.90 & 19.32 \\
+Nicotine (Vaping) & Higher income & S & 21.12 & 18.41 & 3.60 \\
+Nicotine (Vaping) & Higher income & U & 69.11 & 56.03 & 18.35 \\
+Marijuana & Lower income & S & 6.82 & 5.80 & 1.11 \\
+Marijuana & Lower income & U & 21.78 & 17.02 & 5.23 \\
+Marijuana & Higher income & S & 6.80 & 5.23 & 1.03 \\
+Marijuana & Higher income & U & 21.72 & 14.54 & 4.75 \\
+Unprescribed Opioids & Lower income & S & 3.74 & 3.56 & 0.65 \\
+Unprescribed Opioids & Lower income & U & 79.44 & 73.50 & 23.59 \\
+Unprescribed Opioids & Higher income & S & 3.73 & 3.44 & 0.64 \\
+Unprescribed Opioids & Higher income & U & 79.39 & 69.83 & 22.85 \\
+\end{longtable}
+
+In the lower-income recovery scenario, opioids yield 3.7\% first
+observed addiction from \(S\) versus 79.4\% from \(U\). Starting state
+changes the outcome because someone in \(S\) must first initiate.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Event
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Expected count
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Demo count
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Repeated mean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cohort SD
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & EverA & 269.1 & 260 & 269.1 & 14.7 \\
+Alcohol & EndA & 213.6 & 207 & 213.5 & 13.2 \\
+Nicotine (Vaping) & EverA & 336.3 & 346 & 336.1 & 15.7 \\
+Nicotine (Vaping) & EndA & 290.2 & 308 & 290.5 & 15.8 \\
+Marijuana & EverA & 170.7 & 155 & 173.3 & 11.5 \\
+Marijuana & EndA & 119.5 & 117 & 121.0 & 10.1 \\
+Unprescribed Opioids & EverA & 76.1 & 77 & 75.3 & 9.2 \\
+Unprescribed Opioids & EndA & 69.6 & 68 & 68.9 & 8.9 \\
+\end{longtable}
+
+EverA includes students already in A at entry. The example count comes
+from the stored first cohort; the last column measures repetition
+variability.
+
+\subsection{Help-center comparison}\label{help-center-comparison}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Coverage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Income
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Change A months
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Change endpoint A (pp)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & Universal & Lower income & -0.45 & -2.30 \\
+Alcohol & Targeted & Lower income & -0.45 & -2.30 \\
+Alcohol & Universal & Higher income & -0.62 & -2.99 \\
+Alcohol & Targeted & Higher income & +0.00 & +0.00 \\
+Nicotine (Vaping) & Universal & Lower income & -0.41 & -2.20 \\
+Nicotine (Vaping) & Targeted & Lower income & -0.41 & -2.20 \\
+Nicotine (Vaping) & Universal & Higher income & -0.57 & -2.96 \\
+Nicotine (Vaping) & Targeted & Higher income & +0.00 & +0.00 \\
+Marijuana & Universal & Lower income & -0.39 & -1.86 \\
+Marijuana & Targeted & Lower income & -0.39 & -1.86 \\
+Marijuana & Universal & Higher income & -0.52 & -2.24 \\
+Marijuana & Targeted & Higher income & +0.00 & +0.00 \\
+Unprescribed Opioids & Universal & Lower income & -0.07 & -0.34 \\
+Unprescribed Opioids & Targeted & Lower income & -0.07 & -0.34 \\
+Unprescribed Opioids & Universal & Higher income & -0.09 & -0.47 \\
+Unprescribed Opioids & Targeted & Higher income & +0.00 & +0.00 \\
+\end{longtable}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.93\textwidth,height=\textheight]{outputs/figures/help_center.png}
+\caption{Reduction relative to baseline at moderate help-center
+strength}
+\end{figure}
+
+\subsubsection{Sensitivity findings}\label{sensitivity-findings}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Largest absolute A-month elasticity from S
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Signed elasticity
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & gamma & +0.90 \\
+Marijuana & gamma & +0.92 \\
+Nicotine (Vaping) & gamma & +0.71 \\
+Unprescribed Opioids & alpha & +0.80 \\
+\end{longtable}
+
+\begin{figure}
+\centering
+\includegraphics[width=1\textwidth,height=\textheight]{outputs/figures/sensitivity.png}
+\caption{Selected normalized elasticities under 20 percent
+perturbations}
+\end{figure}
+
+\subsubsection{Observation interval and peer
+environment}\label{observation-interval-and-peer-environment}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Alcohol scenario
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Ever A from S (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+End A from S (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+A months from S
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Average & 13.18 & 11.79 & 2.27 \\
+Initial & 14.85 & 13.26 & 2.61 \\
+Equilibrium & 12.23 & 10.96 & 2.09 \\
+0.0192308 year steps & 13.21 & 11.79 & 2.32 \\
+0.25 year steps & 13.10 & 11.79 & 2.16 \\
+1 year steps & 12.78 & 11.79 & 1.66 \\
+Month-specific peers & 13.56 & 12.10 & 2.40 \\
+Initially all S & 13.18 & 11.79 & 2.27 \\
+\end{longtable}
+
+At a fixed force, the graduation distribution is unchanged by the
+interval if the last observation is at year four. The visit and
+occupation metrics depend on the intervening observation grid. The same
+scenario comparisons are exported for both incomes and all substances.
+
+\subsubsection{Example of stability
+exchange}\label{example-of-stability-exchange}
+
+For alcohol, the dominant real eigenvalue of the substance-free branch
+changes from -0.0031 at 1.147 times baseline peer rates to +0.0031 at
+1.170 times baseline. The full spectral table gives all eigenvalues for
+every evaluated branch.
+
+\subsection{Legacy result audit and numerical
+checks}\label{legacy-result-audit-and-numerical-checks}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Legacy 4y from S
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Legacy lifetime S
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Legacy lifetime U
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Active yrs
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+A yrs
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & 7.78\% & 13.53\% & 24.81\% & 1.574 & 0.402 \\
+Nicotine (Vaping) & 11.89\% & 20.65\% & 55.45\% & 1.250 & 0.685 \\
+Marijuana & 3.98\% & 7.66\% & 19.05\% & 0.993 & 0.199 \\
+Unprescribed Opioids & 2.09\% & 4.31\% & 62.75\% & 0.248 & 0.155 \\
+\end{longtable}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Quoted threshold
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Relapse-adjusted
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Notebook without relapse
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & 0.75 & 0.863 & 0.647 \\
+Nicotine (Vaping) & 0.70 & 0.823 & 0.638 \\
+Marijuana & 0.43 & 0.543 & 0.393 \\
+Unprescribed Opioids & 0.21 & 0.221 & 0.181 \\
+\end{longtable}
+
+The old first-passage and occupation results reproduce at their stated
+precision. The quoted threshold series does not match either the current
+relapse-adjusted model or the archived notebook's no-relapse formula.
+Its exact provenance is unavailable. We use the threshold derived from
+the original rates and current equations. The largest absolute one-step
+Euler/exponential difference is 0.002231. Tests verify conservation and
+positivity, normalized/count agreement, equilibrium and threshold
+checks, transition stochasticity and absorption, reproducibility, and
+agreement between stochastic and analytical outputs.
+
+\subsection{Baseline transition
+matrices}\label{baseline-transition-matrices}
+
+\subsubsection{Alcohol, lower income}\label{alcohol-lower-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.976062 & 0.023573 & 0.000119 & 0.000246 \\
+U & 0.000000 & 0.969890 & 0.009817 & 0.020292 \\
+A & 0.000000 & 0.000077 & 0.993770 & 0.006154 \\
+R & 0.000000 & 0.024314 & 0.000122 & 0.975564 \\
+\end{longtable}
+
+\subsubsection{Alcohol, higher income}\label{alcohol-higher-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.976062 & 0.023573 & 0.000119 & 0.000246 \\
+U & 0.000000 & 0.969891 & 0.009797 & 0.020313 \\
+A & 0.000000 & 0.000127 & 0.989638 & 0.010235 \\
+R & 0.000000 & 0.024314 & 0.000122 & 0.975564 \\
+\end{longtable}
+
+\subsubsection{Nicotine (Vaping), lower
+income}\label{nicotine-vaping-lower-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.987752 & 0.011947 & 0.000201 & 0.000100 \\
+U & 0.000000 & 0.951529 & 0.032435 & 0.016036 \\
+A & 0.000000 & 0.000091 & 0.995013 & 0.004896 \\
+R & 0.000000 & 0.035899 & 0.000606 & 0.963495 \\
+\end{longtable}
+
+\subsubsection{Nicotine (Vaping), higher
+income}\label{nicotine-vaping-higher-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.987752 & 0.011947 & 0.000201 & 0.000100 \\
+U & 0.000000 & 0.951530 & 0.032381 & 0.016090 \\
+A & 0.000000 & 0.000151 & 0.991703 & 0.008146 \\
+R & 0.000000 & 0.035899 & 0.000605 & 0.963496 \\
+\end{longtable}
+
+\subsubsection{Marijuana, lower income}\label{marijuana-lower-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.986210 & 0.013536 & 0.000057 & 0.000198 \\
+U & 0.000000 & 0.963489 & 0.008141 & 0.028370 \\
+A & 0.000000 & 0.000095 & 0.990669 & 0.009235 \\
+R & 0.000000 & 0.020237 & 0.000085 & 0.979678 \\
+\end{longtable}
+
+\subsubsection{Marijuana, higher income}\label{marijuana-higher-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.986210 & 0.013536 & 0.000057 & 0.000198 \\
+U & 0.000000 & 0.963489 & 0.008116 & 0.028395 \\
+A & 0.000000 & 0.000159 & 0.984497 & 0.015344 \\
+R & 0.000000 & 0.020237 & 0.000085 & 0.979679 \\
+\end{longtable}
+
+\subsubsection{Unprescribed Opioids, lower
+income}\label{unprescribed-opioids-lower-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.998473 & 0.001486 & 0.000031 & 0.000009 \\
+U & 0.000000 & 0.947547 & 0.040498 & 0.011954 \\
+A & 0.000000 & 0.000069 & 0.996881 & 0.003050 \\
+R & 0.000000 & 0.043602 & 0.000923 & 0.955475 \\
+\end{longtable}
+
+\subsubsection{Unprescribed Opioids, higher
+income}\label{unprescribed-opioids-higher-income}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+From & S & U & A & R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+S & 0.998473 & 0.001486 & 0.000031 & 0.000009 \\
+U & 0.000000 & 0.947548 & 0.040456 & 0.011996 \\
+A & 0.000000 & 0.000115 & 0.994807 & 0.005078 \\
+R & 0.000000 & 0.043602 & 0.000922 & 0.955476 \\
+\end{longtable}
+
+\subsection{Baseline rates and initial
+conditions}\label{baseline-rates-and-initial-conditions}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Drug
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\mu\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\alpha\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\beta_U\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\beta_A\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\gamma\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\delta_1\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\delta_2\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\rho\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & 0.25 & 0.15 & 0.35 & 0.15 & 0.12 & 0.25 & 0.1 & 0.3 \\
+Marijuana & 0.25 & 0.1 & 0.25 & 0.1 & 0.1 & 0.35 & 0.15 & 0.25 \\
+Vaping & 0.25 & 0.08 & 0.3 & 0.2 & 0.4 & 0.2 & 0.08 & 0.45 \\
+Opioids & 0.25 & 0.015 & 0.08 & 0.05 & 0.5 & 0.15 & 0.05 & 0.55 \\
+\end{longtable}
+
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+Substance & Initial S & Initial U & Initial A & Initial R \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & 350.0 & 550.0 & 60.0 & 40.0 \\
+Nicotine (Vaping) & 750.0 & 180.0 & 40.0 & 30.0 \\
+Marijuana & 550.0 & 370.0 & 50.0 & 30.0 \\
+Unprescribed Opioids & 950.0 & 35.0 & 10.0 & 5.0 \\
+\end{longtable}
+
+Rates are per year. Provenance and definitions are recorded row by row
+in the accompanying CSV.
+
+\section{Reproducibility}\label{reproducibility}
+
+The analysis uses NumPy, SciPy's adaptive ODE solver and matrix
+exponential, pandas, and Matplotlib. Run the model and tests from the
+repository root. CSVs give every population trajectory and scenario, all
+matrix rows, results by starting state and group, and the Monte Carlo
+summaries and paths. The report and presentation use those same tables.
+The previous heterogeneous risk model, NotebookLM material and its
+historical outputs remain available as context and alternatives.
+
+\appendix
+
+\section{Full derivations and earlier SUARD
+work}\label{full-derivations-and-earlier-suard-work}
+
+\subsection{1. Start with the SIR population
+model}\label{start-with-the-sir-population-model}
+
+Consider a closed population of size \(N\). Each susceptible person
+experiences infection at rate \(\beta I(t)/N\). Multiplying by \(S(t)\)
+gives the total flow out of \(S\). Each infected person recovers at rate
+\(\gamma_{\mathrm{SIR}}\).
+
+\[
+\begin{aligned}
+S'&=-\beta SI/N,\\
+I'&=\beta SI/N-\gamma_{\mathrm{SIR}}I,\\
+R'&=\gamma_{\mathrm{SIR}}I.
+\end{aligned}
+\]
+
+Adding gives \((S+I+R)'=0\), so \(S+I+R=N\). For a uniformly chosen
+person, \(s(t)=\Pr(X(t)=S)=S(t)/N\) is a marginal probability. To track
+someone whose starting state is known, define
+
+\[
+{}_tP_x^{ij}=\Pr\bigl(X(x+t)=j\mid X(x)=i\bigr).
+\]
+
+Here \(x\) is the starting time on the population clock and \(t\) is
+elapsed time. In particular, \({}_tP_0^{SI}=\Pr(X(t)=I\mid X(0)=S)\).
+For a student who enrolls at calendar time \(x\), the rate at tenure
+\(t\) uses the population at \(x+t\).
+
+In closed SIR, anyone susceptible at \(x+t\) must also have been
+susceptible at \(x\). For \(s(x)>0\) this gives
+
+\[
+{}_tP_x^{SS}
+=\frac{\Pr(X(x+t)=S,\ X(x)=S)}{\Pr(X(x)=S)}
+=\frac{s(x+t)}{s(x)}.
+\]
+
+This argument works for a fixed cohort with no return to \(S\). In the
+open college model, replacement adds new individuals to \(S(t)\), so the
+population ratio can no longer give the stay probability of an original
+student.
+
+\subsection{2. From short-time probabilities to
+intensities}\label{from-short-time-probabilities-to-intensities}
+
+A remainder \(r(h)=o(h)\) satisfies \(r(h)/h\to0\) as \(h\to0^+\). The
+definition of the derivative gives
+
+\[
+\frac{f(y+h)-f(y)}h\longrightarrow f'(y)
+\quad\Longrightarrow\quad
+f(y+h)=f(y)+f'(y)h+o(h).
+\]
+
+In other words, \(f'(y)h\) approximates the increment to first order.
+Put \(y=x+t\). For fixed \(s(y)>0\) dividing an \(o(h)\) term by
+\(s(y)\) leaves an \(o(h)\) term since \(r(h)/(h\,s(y))\to0\). Applying
+the expansion gives
+
+\[
+\begin{aligned}
+{}_hP_y^{SS}
+&=\frac{s(y+h)}{s(y)}
+ =1+\frac{s'(y)}{s(y)}h+o(h)
+ =1-\lambda_{SI}(y)h+o(h),\\
+\lambda_{SI}(y)&=-\frac{s'(y)}{s(y)}=\frac{\beta I(y)}{N}.
+\end{aligned}
+\]
+
+Assume finite, continuous hazards near \(y\) and that two or more jumps
+in time \(h\) have probability \(o(h)\). In SIR only \(S\to I\) is a
+direct exit. A path \(S\to I\to R\) takes two jumps, so
+\({}_hP_y^{SR}=o(h)\) and
+
+\[
+{}_hP_y^{SI}=1-{}_hP_y^{SS}-{}_hP_y^{SR}
+=\lambda_{SI}(y)h+o(h).
+\]
+
+The stay probability starts at one with a negative first-order term. The
+jump probability starts at zero with a positive first-order term. We
+assume the Markov property given the current state and time and, in the
+college model, fixed risk group.
+
+\subsection{3. Build the SUAR population
+equations}\label{build-the-suar-population-equations}
+
+Use \(S\) for never used, \(U\) for casual use, \(A\) for addiction, and
+\(R\) for cessation or recovery. The homogeneous initiation intensity is
+\(\lambda=\alpha+\beta_U U/N+\beta_A A/N\). Multiplying by \(S\) gives
+total initiation. Independent initiation \(\alpha\) is present even at
+zero use, while the other terms depend on peer prevalence. The remaining
+per-person rates govern progression \(U\to A\) at \(\gamma\), cessation
+\(U\to R\) at \(\delta_1\), recovery \(A\to R\) at \(\delta_2\), and
+relapse \(R\to U\) at \(\rho\). Each state loses enrolled people at rate
+\(\mu\) per person. Replacement brings susceptible people in at total
+rate \(\mu N\).
+
+\[
+\begin{aligned}
+S'&=\mu N-\mu S-\lambda S,\\
+U'&=\lambda S+\rho R-\mu U-\gamma U-\delta_1 U,\\
+A'&=\gamma U-\mu A-\delta_2 A,\\
+R'&=\delta_1 U+\delta_2 A-\mu R-\rho R.
+\end{aligned}
+\]
+
+Internal flows cancel on addition. With \(M=S+U+A+R\) we obtain
+\(M'=\mu(N-M)\) and hence \(M(t)=N+(M(0)-N)e^{-\mu t}\). A college
+starting with \(N\) stays at \(N\).
+
+For risk groups of sizes \(n_g=300,500,200\), let
+\(U_\Sigma=\sum_g U_g\), \(A_\Sigma=\sum_g A_g\). Group multipliers
+rescale \(\alpha,\gamma\) and both peer coefficients. Applying the same
+multiplier to both peer coefficients keeps their ratio fixed. The
+coupled equations are
+
+\[
+\begin{aligned}
+\lambda_g&=\alpha_g+\beta_{U,g}U_\Sigma/N+\beta_{A,g}A_\Sigma/N,\\
+S'_g&=\mu n_g-(\mu+\lambda_g)S_g,\\
+U'_g&=\lambda_gS_g+\rho R_g-(\mu+\gamma_g+\delta_1)U_g,\\
+A'_g&=\gamma_gU_g-(\mu+\delta_2)A_g,\\
+R'_g&=\delta_1U_g+\delta_2A_g-(\mu+\rho)R_g .
+\end{aligned}
+\]
+
+The same cancellation gives \(M'_g=\mu(n_g-M_g)\). Allocate each initial
+compartment \(J\) by \(J_g(0)=n_gJ(0)/N\), preserving its aggregate
+count. If all multipliers are one, substituting \(J_g(t)=n_gJ(t)/N\)
+satisfies the group equations and initial condition, so the aggregate
+equals the homogeneous solution. For the fixed cohort set \(\mu=0\)
+through the observation just before graduation.
+\href{Heterogeneity\%20Tables/Parameters.csv}{Rates and group
+multipliers}
+
+\subsection{4. Reparameterize for an
+individual}\label{reparameterize-for-an-individual}
+
+A tracked student can depart to \(D\). Replacement belongs to the
+population equations because it describes a different person. For a
+tracked susceptible student the direct competing hazards are
+\(\lambda_g(t)\) and \(\mu\), giving
+
+\[
+{}_hP_t^{SU}=\lambda_g(t)h+o(h),\qquad
+{}_hP_t^{SD}=\mu h+o(h),\qquad
+{}_hP_t^{SS}=1-(\lambda_g(t)+\mu)h+o(h).
+\]
+
+List the direct hazards off the diagonal and use the negative sum of
+outgoing hazards on the diagonal. In state order \((S,U,A,R,D)\),
+
+\[
+Q_g(t)=\begin{pmatrix}
+-(\lambda_g(t)+\mu)&\lambda_g(t)&0&0&\mu\\
+0&-(\gamma_g+\delta_1+\mu)&\gamma_g&\delta_1&\mu\\
+0&0&-(\delta_2+\mu)&\delta_2&\mu\\
+0&\rho&0&-(\rho+\mu)&\mu\\
+0&0&0&0&0
+\end{pmatrix}.
+\]
+
+\subsubsection{A small example worked by
+hand}\label{a-small-example-worked-by-hand}
+
+Start in \(A\) and stop at the first exit from \(A\). The only possible
+first exits are recovery and departure.
+
+\(A\) exits to \(R\) on first recovery or to \(D\) on departure.
+
+Write \(a(t),r(t),d(t)\) for the probabilities of still being in \(A\),
+having first recovered, and having departed before recovery in this
+stopped model. They start at \((1,0,0)\), and
+
+\[
+\begin{aligned}
+a'&=-(\delta_2+\mu)a,& a(t)&=e^{-(\delta_2+\mu)t},\\
+r'&=\delta_2 a,& r(t)&=\int_0^t\delta_2 e^{-(\delta_2+\mu)v}\,dv
+=\frac{\delta_2}{\delta_2+\mu}(1-e^{-(\delta_2+\mu)t}),\\
+d'&=\mu a,& d(t)&=\frac{\mu}{\delta_2+\mu}(1-e^{-(\delta_2+\mu)t}).
+\end{aligned}
+\]
+
+For alcohol, \(\delta_2=0.10\) and \(\mu=0.25\) per year. The
+probability of first recovery before departure and by year four is
+\((0.10/0.35)(1-e^{-1.4})\approx0.2153\). Over an unrestricted horizon
+this reaches \(0.10/0.35\approx0.2857\). In the full model a recovered
+person can relapse.
+
+\subsection{5. Derive the forward
+equations}\label{derive-the-forward-equations}
+
+Return briefly to SIR. For a person initially in \(S\), write
+\(p_j(t)={}_tP_0^{Sj}\). Conditioning on the state at time \(t\) gives
+
+\[
+p_I(t+h)=p_S(t)\lambda_{SI}(t)h+p_I(t)(1-\gamma_{\mathrm{SIR}}h)+o(h).
+\]
+
+Subtract \(p_I(t)\), divide by \(h\), and let \(h\to0\) to obtain
+\(p'_I=p_S\lambda_{SI}-\gamma_{\mathrm{SIR}}p_I\). For all starting and
+ending states the same conditioning gives
+
+\[
+\begin{aligned}
+{}_{t+h}P_x^{ij}&=\sum_k {}_tP_x^{ik}\,{}_hP_{x+t}^{kj},\\
+{}_hP_{x+t}^{kj}&=\mathbf 1_{\{k=j\}}+h q_{kj}(x+t)+o(h),\\
+\frac{{}_{t+h}P_x^{ij}-{}_tP_x^{ij}}h
+&=\sum_k {}_tP_x^{ik}q_{kj}(x+t)+o(1).
+\end{aligned}
+\]
+
+The finite sum of remainders tends to zero. With initial states as rows
+this proves
+
+\[
+P_x'(t)=P_x(t)Q_g(x+t),\qquad P_x(0)=I.
+\]
+
+Writing out a row with \(\lambda_g\) evaluated at \(x+t\) gives
+
+\[
+\begin{aligned}
+p'_S&=-(\lambda_g+\mu)p_S,\\
+p'_U&=\lambda_g p_S+\rho p_R-(\gamma_g+\delta_1+\mu)p_U,\\
+p'_A&=\gamma_g p_U-(\delta_2+\mu)p_A,\\
+p'_R&=\delta_1p_U+\delta_2p_A-(\rho+\mu)p_R,\\
+p'_D&=\mu(p_S+p_U+p_A+p_R).
+\end{aligned}
+\]
+
+The first equation separates to give
+\(p_S(t)=p_S(0)\exp[-\mu t-\int_0^t\lambda_g(x+v)\,dv]\). Multiplying
+the addiction equation by \(e^{(\delta_2+\mu)t}\) gives the
+integrating-factor result
+
+\[
+p_A(t)=p_A(0)e^{-(\delta_2+\mu)t}
++\int_0^t\gamma_g p_U(v)e^{-(\delta_2+\mu)(t-v)}\,dv.
+\]
+
+The integral adds arrivals into \(A\) at time \(v\) that are still in
+\(A\) at time \(t\). The equation for \(p_U\) in turn depends on
+\(p_R\), so we solve the coupled matrix system with the population
+trajectory supplying the time-dependent force.
+
+Since \(p_D'=\mu(1-p_D)\) and \(p_D(0)=0\) for enrolled students,
+\(p_D(t)=1-e^{-\mu t}\). Conditional enrollment probabilities for
+enrolled states are obtained by dividing their row entries by
+\(e^{-\mu t}\). To track a college \textbf{position}, redirect
+departures to \(S\) in the four-state generator and ignore \(S\to S\)
+resets. This inserts \(\mu(p_U+p_A+p_R)=\mu(1-p_S)\) into the
+susceptible equation. Multiplying by \(n_g\) gives the population
+replacement term \(\mu n_g-\mu S_g\).
+\href{Heterogeneity\%20Tables/IndividualProbabilities.csv}{Individual
+transition probabilities}
+
+\subsection{6. Derive absorption and occupation
+formulas}\label{derive-absorption-and-occupation-formulas}
+
+For a finite homogeneous discrete-time absorbing chain, order transient
+states first so
+\(P_{\mathrm{can}}=\begin{pmatrix}T&R_d\\0&I\end{pmatrix}\). The entry
+\((T^k)_{ij}\) counts the probability of being in transient state \(j\)
+at step \(k\) from \(i\). Sum over \(k\) for expected visits. The
+geometric sum telescopes on multiplication by \(I-T\) and \(T^k\to0\) by
+transience. Summing visits over states gives the expected time to
+absorption, and summing one-step absorbing fluxes over visits gives the
+eventual absorption probabilities.
+
+\[
+N_d=\sum_{k=0}^\infty T^k=(I-T)^{-1},\qquad
+\mathbf t=N_d\mathbf1,\qquad B=N_d R_d.
+\]
+
+\subsubsection{What the original chain
+absorbs}\label{what-the-original-chain-absorbs}
+
+In the unmodified SUARD process, no one can return to \(S\) and \(D\)
+has no exits. In state order \((S,U,A,R,D)\), the original transition
+matrix therefore has the form
+
+\[
+P_x(t)=\left(\begin{array}{cccc|c}
+p_{SS}&p_{SU}&p_{SA}&p_{SR}&p_{SD}\\
+0&p_{UU}&p_{UA}&p_{UR}&p_{UD}\\
+0&p_{AU}&p_{AA}&p_{AR}&p_{AD}\\
+0&p_{RU}&p_{RA}&p_{RR}&p_{RD}\\ \hline
+0&0&0&0&1
+\end{array}\right).
+\]
+
+The entries are evaluated at elapsed time \(t\) from start \(x\).
+Eventual absorption in this original chain only tells us that everyone
+departs under the open model's hazard. To ask whether someone reaches a
+particular state first, stop at the target.
+
+\subsubsection{First addiction in SUARD}\label{first-addiction-in-suard}
+
+Stop at first addiction or departure by making \(A,D\) absorbing. In
+order \((S,U,R\mid A,D)\) the generator is
+
+\[
+\widetilde Q_g(t)=
+\left(\begin{array}{ccc|cc}
+-(\lambda_g(t)+\mu)&\lambda_g(t)&0&0&\mu\\
+0&-(\gamma_g+\delta_1+\mu)&\delta_1&\gamma_g&\mu\\
+0&\rho&-(\rho+\mu)&0&\mu\\ \hline
+0&0&0&0&0\\
+0&0&0&0&0
+\end{array}\right)
+=\begin{pmatrix}H(t)&K(t)\\0&0\end{pmatrix}.
+\]
+
+Let \(T_c(t)\) be the transient block and \(B(t)\) the absorbing block
+for a start among the transient states. Multiply the blocks in
+\(P'=P\widetilde Q\) to obtain
+
+\[
+\begin{aligned}
+\begin{pmatrix}T_c&B\\0&I\end{pmatrix}'
+&=\begin{pmatrix}T_cH&T_cK\\0&0\end{pmatrix},\\
+T_c'(t)&=T_c(t)H(t),& T_c(0)&=I,\\
+B'(t)&=T_c(t)K(t),& B(0)&=0 .
+\end{aligned}
+\]
+
+Integrate the transient probabilities and absorbing fluxes:
+
+\[
+F_\tau=\int_0^\tau T_c(t)\,dt,\qquad
+\mathbf t_\tau=F_\tau\mathbf1,\qquad
+B(\tau)=\int_0^\tau T_c(t)K(t)\,dt.
+\]
+
+The first integral gives expected time by transient state, and
+\(\mathbf t_\tau\) sums over transient states, truncating the time at
+\(\tau\). The addiction-versus-departure exit block \(K\) is constant,
+so \(B(\tau)=F_\tau K\) even though \(\lambda_g(t)\) varies. For first
+use change the target to \(U\). Then the exit block contains the
+time-varying \(\lambda_g(t)\). For first recovery or first relapse, use
+target \(R\) from \(A\) or target \(U\) from \(R\), respectively.
+
+\subsubsection{Constant rates and expected time in each
+state}\label{constant-rates-and-expected-time-in-each-state}
+
+At equilibrium the hazards are constant and \(T_c(t)=e^{tH}\). In the
+open model, departure guarantees transient rows decay at least as fast
+as \(e^{-\mu t}\). Thus
+
+\[
+F_\infty H=\int_0^\infty T'_c(t)\,dt=-I,\qquad
+F_\infty=(-H)^{-1},\qquad
+\mathbf t=F_\infty\mathbf1,\qquad B=F_\infty K.
+\]
+
+With only \(D\) absorbing, departure is certain and
+\(\mathbb E[\tau_D]=\int_0^\infty e^{-\mu t}\,dt=1/\mu=4\) years. An
+entry of \(F_\infty\) gives expected cumulative time in its column's
+state from its row's start. For time-dependent rates we integrate the
+original SUARD row instead. For instance, the expected active years from
+\(S\) are \(\int_0^\infty(p_U+p_A)\,dt\). At year 100 the omitted
+probability is at most \(e^{-100\mu}\) and omitted occupation time at
+most \(e^{-100\mu}/\mu\), in addition to integration error. An annual
+chain at constant rates is obtained by exponentiating the already
+stopped generator. Using annual endpoints from the original generator
+can miss addiction episodes between observations.
+
+\subsubsection{A hand calculation starting in casual
+use}\label{a-hand-calculation-starting-in-casual-use}
+
+Before first addiction or departure, someone in \(U\) can go to \(R\)
+and return, but cannot reach \(S\). Let \(z_U,z_R\) be the probabilities
+of hitting \(A\) before \(D\). Condition on the next jump and
+substitute:
+
+\[
+\begin{aligned}
+z_U&=\frac{\gamma_g+\delta_1 z_R}{\mu+\gamma_g+\delta_1},&
+z_R&=\frac{\rho}{\mu+\rho}z_U,\\
+z_U&=\frac{\gamma_g}{\mu+\gamma_g+\delta_1-\delta_1\rho/(\mu+\rho)} .
+\end{aligned}
+\]
+
+For alcohol this is
+\(0.12/[0.25+0.12+0.25-0.25(0.30/0.55)]\approx24.81\%\). No initiation
+rate appears because \(S\) cannot be revisited.
+
+\subsubsection{Baseline numerical check}\label{baseline-numerical-check}
+
+These are the open-population results with the original homogeneous
+rates and initial counts. The first three results come from the stopped
+process. Occupation times use the original process with only departure
+absorbing.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1304}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1739}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Substance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+From \(S\), first addiction by year 4 before departure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+From \(S\), first addiction before departure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+From \(U\), first addiction before departure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+From \(S\), expected active years
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+From \(S\), expected addicted years
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Alcohol & 7.78\% & 13.53\% & 24.81\% & 1.574 & 0.402 \\
+Vaping & 11.89\% & 20.65\% & 55.45\% & 1.250 & 0.685 \\
+Marijuana & 3.98\% & 7.66\% & 19.05\% & 0.993 & 0.199 \\
+Opioids & 2.09\% & 4.31\% & 62.75\% & 0.248 & 0.155 \\
+\end{longtable}
+
+Opioids have the lowest first-addiction probability from \(S\) and the
+highest from \(U\) in this comparison. Entering casual use is a separate
+step from progressing to addiction. Alcohol leads expected active time
+and vaping leads expected addicted time.
+\href{Absorption\%20Tables/FirstPassage.csv}{Heterogeneous first
+passages} ·
+\href{Absorption\%20Tables/EquilibriumFundamentals.csv}{Lifetime and
+equilibrium calculations}
+
+\subsection{7. Solve for homogeneous
+equilibria}\label{solve-for-homogeneous-equilibria}
+
+In the open model put \(a=\mu+\gamma+\delta_1\), \(b=\mu+\delta_2\), and
+\(c=\mu+\rho\). Setting \(A'=R'=0\) gives
+
+\[
+A^*=\frac{\gamma}{b}U^*=kU^*,\qquad
+R^*=\frac{\delta_1+\delta_2k}{c}U^*=\ell U^*,\qquad
+S^*=N-(1+k+\ell)U^*.
+\]
+
+Write \(H=1+k+\ell\), \(B=\beta_U+k\beta_A\), and \(d=a-\rho\ell\). The
+identity \(d=\mu H\) follows from \(\lambda S=\mu(U+A+R)\) at
+equilibrium, which follows by adding the \(U,A,R\) equations.
+Substitution into the \(U'\) equation then gives
+
+\[
+\begin{aligned}
+0&=(\alpha+BU^*/N)(N-HU^*)-dU^*,\\
+0&=(\alpha+Bu)(1-Hu)-du,\qquad u=U^*/N,\\
+0&=HBu^2+(d+H\alpha-B)u-\alpha .
+\end{aligned}
+\]
+
+For \(\alpha,B>0\), put \(C=d+H\alpha-B\). The roots are
+\(u=(-C\pm\sqrt{C^2+4HB\alpha})/(2HB)\). The product of the roots is
+negative. The polynomial is negative at zero and positive at \(1/H\), so
+only the positive root gives physical counts. At \(B=0\) the linear
+equation gives \(u=\alpha/(d+H\alpha)\). At \(\alpha=0\) factor out
+\(u\) to get \(u=0\) and, if \(B>0\), \(u=(B-d)/(HB)\). The latter is
+positive exactly when \(B>d\). The equilibrium fraction actively using
+is \((1+k)u\).
+
+\subsubsection{Relapse-adjusted reproduction
+number}\label{relapse-adjusted-reproduction-number}
+
+Set \(\alpha=0\) and insert one newly casual user into an otherwise
+susceptible college. One \(U\) visit has mean duration \(1/a\). To
+return to \(U\) the user must reach \(R\) directly or via \(A\) and then
+relapse. The probability of this is
+
+\[
+r_{\mathrm{return}}
+=\frac{\rho}{c}\left(\frac{\delta_1}{a}+\frac{\gamma}{a}\frac{\delta_2}{b}\right)
+=\frac{\rho\ell}{a}.
+\]
+
+The geometric series for visits gives expected total \(U\) time
+\((1/a)/(1-r_{\mathrm{return}})=1/d\). Each visit leads to \(A\) with
+probability \(\gamma/a\) and then gives mean \(A\) time \(1/b\),
+yielding total mean \(k/d\) in \(A\). Multiply by the respective peer
+rates:
+
+\[
+R_0=\beta_U/d+\beta_A k/d=B/d.
+\]
+
+The peer-only positive equilibrium exists if \(R_0>1\). With
+\(\alpha>0\), the flow \(\alpha N\) at zero use prevents the
+all-susceptible equilibrium.
+
+\subsection{8. Differentiate and find the
+bifurcation}\label{differentiate-and-find-the-bifurcation}
+
+Eliminate \(S=N-U-A-R\). As an example, the product rule gives
+\(\partial(\lambda S)/\partial U=\beta_US/N-\lambda\), where the second
+term comes from \(\partial S/\partial U=-1\). Do the same for \(A\) and
+\(R\) to obtain
+
+\[
+J=\begin{pmatrix}
+\beta_US/N-\lambda-a&\beta_AS/N-\lambda&\rho-\lambda\\
+\gamma&-b&0\\
+\delta_1&\delta_2&-c
+\end{pmatrix}.
+\]
+
+For groups, differentiating the initiation flow into group \(g\) with
+respect to \(U_j\) gives \(\beta_{U,g}S_g/N\) plus a local
+\(-\lambda_g\) when \(j=g\). For \(A_j\) replace \(\beta_{U,g}\) by
+\(\beta_{A,g}\). There is no peer effect from \(R_j\), so only the local
+derivative of \(S_g\) contributes. The block Jacobian is
+
+\[
+J_{gj}=\mathbf1_{\{g=j\}}\begin{pmatrix}
+-a_g-\lambda_g&-\lambda_g&\rho-\lambda_g\\
+\gamma_g&-b&0\\
+\delta_1&\delta_2&-c
+\end{pmatrix}
++\frac{S_g}N\begin{pmatrix}
+\beta_{U,g}&\beta_{A,g}&0\\0&0&0\\0&0&0
+\end{pmatrix}.
+\]
+
+At the homogeneous zero-use state, set \(\alpha=0\) and multiply both
+baseline peer rates by \(m\). Expanding \(\det(\xi I-J)\) along its
+first row gives
+
+\[
+(\xi+a-m\beta_{U,0})(\xi+b)(\xi+c)
+-m\beta_{A,0}\gamma(\xi+c)
+-\rho[\gamma\delta_2+(\xi+b)\delta_1].
+\]
+
+The constant term is \(bc(d-mB_0)\) with
+\(B_0=\beta_{U,0}+k\beta_{A,0}\). At \(m^*=d/B_0\),
+\(J(1,k,\ell)^{\mathsf T}=0\). The irreducible matrix has nonnegative
+off-diagonal entries there. Adding a sufficiently large multiple of
+\(I\) gives a nonnegative irreducible matrix with positive diagonal. Its
+positive eigenvector belongs to a simple dominant eigenvalue, so
+shifting back shows that zero is simple and all other eigenvalues have
+negative real part. Differentiate \(Jv=\xi v\) and multiply by the left
+eigenvector \(w^{\mathsf T}\):
+
+\[
+\xi'(m^*)=\frac{w^{\mathsf T}J'(m^*)v}{w^{\mathsf T}v}>0.
+\]
+
+Both eigenvectors can be chosen positive, and increasing \(m\) increases
+the peer terms. Meanwhile the signed nonzero branch
+\(u(m)=(mB_0-d)/(HmB_0)\) has slope \(1/(Hm^*)\) at the crossing. Along
+the remaining direction, with \(z\) scaled like \(u\), the local
+equation starts with \(z[c_1(m-m^*)+c_2z]\). The zero branch gives the
+factor \(z\). We have \(c_1=\xi'(m^*)>0\), and the slope
+\(-c_1/c_2=1/(Hm^*)\) gives \(c_2=-c_1Hm^*<0\). This establishes a
+transcritical exchange. Just above the crossing the physical positive
+branch is stable and the zero branch is unstable. Below the crossing the
+signed continuation has negative counts.
+
+Positive \(\alpha\) gives a simple positive equilibrium root through the
+former crossing. The numerical results evaluate the reduced Jacobian
+along these branches and compare its analytic entries to centered finite
+differences. \href{Bifurcation\%20Tables/Branches.csv}{Branch data and
+spectra} · \href{Bifurcation\%20Tables/Thresholds.csv}{Thresholds} ·
+\href{Bifurcation\%20Graphs/PeerThresholds.png}{Figure}
+
+\subsection{9. Extend the threshold to heterogeneous
+groups}\label{extend-the-threshold-to-heterogeneous-groups}
+
+The ratio \(r=\beta_{A,g}/\beta_{U,g}\) is common across receiving
+groups. Write \(x=(U_\Sigma+rA_\Sigma)/N\). At equilibrium the local
+relations from the homogeneous algebra give \(A_g=k_gU_g\),
+\(R_g=\ell_gU_g\), \(S_g=n_g-H_gU_g\), and \(d_g=\mu H_g\). Substitute
+into \(\lambda_g S_g=d_gU_g\) and divide by \(n_g\):
+
+\[
+\frac{U_g}{n_g}=\frac{\alpha_g+\beta_{U,g}x}{d_g+H_g(\alpha_g+\beta_{U,g}x)},\qquad
+x=\sum_g\frac{n_g}{N}(1+rk_g)\frac{U_g}{n_g}.
+\]
+
+For positive \(\alpha_g\), the right side of the resulting scalar
+equation is bounded, concave, and positive at zero. Subtracting \(x\)
+gives exactly one positive root. For \(\alpha_g=0\), zero is a solution.
+For \(x>0\), divide by \(x\) to get
+
+\[
+1=\sum_g\frac{n_g}{N}(1+rk_g)\frac{\beta_{U,g}}{d_g+H_g\beta_{U,g}x}.
+\]
+
+The right side decreases to zero when peer rates are positive. A
+positive root exists exactly when its value at zero exceeds one. To see
+this as a next-generation calculation, one casual entrant from group
+\(j\) spends expected times \(1/d_j\) in \(U\) and \(k_j/d_j\) in \(A\).
+At the all-susceptible state the expected number they initiate in group
+\(g\) is
+
+\[
+K_{gj}=\frac{n_g}{N}\frac{\beta_{U,g}+k_j\beta_{A,g}}{d_j}
+=\left(\frac{n_g}{N}\beta_{U,g}\right)\left(\frac{1+rk_j}{d_j}\right).
+\]
+
+Writing \(K=vw^{\mathsf T}\) gives \(Kv=(w^{\mathsf T}v)v\), and all
+vectors orthogonal to \(w\) map to zero. Therefore its sole possibly
+nonzero eigenvalue is
+
+\[
+R_{0,\mathrm{het}}=\sum_g\frac{n_g}{N}\frac{\beta_{U,g}+k_g\beta_{A,g}}{d_g}.
+\]
+
+It equals the right side of the positive-root equation at zero. Scaling
+the peer rates by \(m\) scales this eigenvalue by \(m\), so the critical
+multiplier is the reciprocal of the baseline value. The coupled branch
+stability is evaluated with the block Jacobian above.
+
+\subsection{10. Translate the model into study
+outcomes}\label{translate-the-model-into-study-outcomes}
+
+For \(n_{g,i}\) initial students in group \(g\) and compartment \(i\),
+the expected number of original students actively using at \(t\) comes
+from summing indicator expectations:
+
+\[
+\mathbb E[\#\text{ active original students at }t]
+=\sum_{g,i}n_{g,i}\bigl({}_tP_{0,g}^{iU}+{}_tP_{0,g}^{iA}\bigr).
+\]
+
+Here the subscript \(g\) on \(P\) denotes the group. This agrees with
+the fixed-cohort population count through the observation point.
+Open-population counts include entrants, so their individual analogue
+instead tracks replacement positions. The four substance models run
+separately and give no joint-use probabilities.
+
+For input \(p>0\) and outcome \(Y(p)\ne0\), local elasticity is
+\(pY'(p)/Y(p)\). Approximate \(Y'\) with a centered difference of step
+\(hp\) and cancel \(p\):
+
+\[
+\frac{pY'(p)}{Y(p)}
+\approx\frac{p}{Y(p)}\frac{Y(p(1+h))-Y(p(1-h))}{2hp}
+=\frac{Y(p(1+h))-Y(p(1-h))}{2hY(p)}.
+\]
+
+We evaluate \(h=0.20\) and \(h=0.02\). Interventions replace selected
+rates and rerun the same equations. For example, subtract baseline
+\(B_{S,A}(4)\) from its intervention value to get the change in
+four-year first addiction from \(S\). Lowering \(\gamma_g\) changes the
+direct absorbing flux into \(A\). Increasing \(\delta_2\) changes time
+in \(A\) but has no direct effect on a stopped first-addiction
+calculation. For someone initially in \(S\), treatment can still affect
+first addiction indirectly through changes in the population force.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model change
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Individual outcome to evaluate
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Lower \(\alpha\), \(\beta_U\), or \(\beta_A\) & First use from \(S\)
+with \(U,D\) absorbing \\
+Lower \(\gamma\) & First addiction from \(S\) or \(U\) with \(A,D\)
+absorbing \\
+Raise \(\delta_1\) & Cessation from \(U\), or first addiction allowing
+for possible relapse \\
+Raise \(\delta_2\) & Recovery from \(A\) and cumulative time in \(A\) \\
+Lower \(\rho\) & First relapse from \(R\) with \(U,D\) absorbing \\
+\end{longtable}
+
+\subsection{Extensions}\label{extensions}
+
+Under changing peers, let \(P_n=\exp(Q(t_n)\Delta)\) with the generator
+held constant over each step. Repeated conditioning gives
+\(\mathbf{p}_n=\mathbf p_0P_0\cdots P_{n-1}\). The scenario table
+evaluates the population-driven version at month midpoints. The shortcut
+\(\exp(\int Q)\) generally does not solve the variable-rate forward
+equation unless the generators commute appropriately. A fixed constant
+generator instead has the semigroup property.
+
+One possible treatment compartment \(H_{\mathrm{trt}}\) would add entry
+\(A\to H_{\mathrm{trt}}\) at a service-uptake rate, successful
+completion \(H_{\mathrm{trt}}\to R\) and dropout
+\(H_{\mathrm{trt}}\to A\) at separate rates, plus a decision about
+whether students in care contribute to peer exposure. The available
+inputs do not identify these rates. We retain the controlled two-rate
+help-center scenario for the main comparison.
+
+\section*{References}\label{references}
+\addcontentsline{toc}{section}{References}
+
+\phantomsection\label{refs}
+\begin{CSLReferences}{1}{0}
+\bibitem[\citeproctext]{ref-arria2017}
+Arria, Amelia M., Kimberly M. Caldeira, Hannah K. Allen, Kathryn B.
+Vincent, Brittany A. Bugbee, and Kevin E. O'Grady. 2017. {``Prevalence
+and Incidence of Drug Use Among College Students: An 8-Year Longitudinal
+Analysis.''} \emph{American Journal of Drug and Alcohol Abuse} 43 (6):
+711--18. \url{https://doi.org/10.1080/00952990.2017.1310219}.
+
+\bibitem[\citeproctext]{ref-pttc}
+Prevention Technology Transfer Center Network. n.d. {``Opioid and Other
+Drug Use Among College Students: Predictors and Effective Intervention
+Approaches.''}
+
+\bibitem[\citeproctext]{ref-welsh2019}
+Welsh, Justine W., Yao Shentu, and Devika B. Sarvey. 2019. {``Substance
+Use Among College Students.''} \emph{Focus}.
+\url{https://doi.org/10.1176/appi.focus.20180037}.
+
+\end{CSLReferences}
+
+\end{document}

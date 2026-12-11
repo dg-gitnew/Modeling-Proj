@@ -1,0 +1,8 @@
+test_generated_results_and_mc (test_revision.RevisionChecks.test_generated_results_and_mc) ... ok
+test_markov_and_income_assignment (test_revision.RevisionChecks.test_markov_and_income_assignment) ... ok
+test_population (test_revision.RevisionChecks.test_population) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.296s
+
+OK

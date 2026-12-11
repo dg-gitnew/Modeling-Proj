@@ -1,0 +1,3 @@
+Reproduced all tables, transition matrices and figures byte-for-byte with a fresh output directory.
+Verified exactly 10 slides in the PowerPoint and 10 pages in the presentation PDF.
+Verified speaker notes are embedded in all 10 editable slides and the proposed timings total 600 seconds.

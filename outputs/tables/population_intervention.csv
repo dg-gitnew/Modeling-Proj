@@ -1,0 +1,25 @@
+Substance,Strength,Scenario,Year4Active,Year4Addicted
+Alcohol,0.25,Baseline,389.4140784,101.9444975
+Alcohol,0.25,Help center,379.0457634,96.03557698
+Alcohol,0.5,Baseline,389.4140784,101.9444975
+Alcohol,0.5,Help center,368.3491335,90.43890502
+Alcohol,1,Baseline,389.4140784,101.9444975
+Alcohol,1,Help center,345.7757972,80.0734273
+Nicotine (Vaping),0.25,Baseline,293.1200018,145.7848884
+Nicotine (Vaping),0.25,Help center,285.7344768,139.6600174
+Nicotine (Vaping),0.5,Baseline,293.1200018,145.7848884
+Nicotine (Vaping),0.5,Help center,277.971378,133.6223389
+Nicotine (Vaping),1,Baseline,293.1200018,145.7848884
+Nicotine (Vaping),1,Help center,261.1117938,121.7319413
+Marijuana,0.25,Baseline,250.6232861,55.09625297
+Marijuana,0.25,Help center,242.2768353,50.4893903
+Marijuana,0.5,Baseline,250.6232861,55.09625297
+Marijuana,0.5,Help center,233.9105078,46.30217069
+Marijuana,1,Baseline,250.6232861,55.09625297
+Marijuana,1,Help center,216.9420744,38.99515683
+Unprescribed Opioids,0.25,Baseline,55.79536277,32.43534802
+Unprescribed Opioids,0.25,Help center,54.88758698,31.55931799
+Unprescribed Opioids,0.5,Baseline,55.79536277,32.43534802
+Unprescribed Opioids,0.5,Help center,53.9029597,30.66948315
+Unprescribed Opioids,1,Baseline,55.79536277,32.43534802
+Unprescribed Opioids,1,Help center,51.65738817,28.8328514

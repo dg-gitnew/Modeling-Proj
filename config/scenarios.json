@@ -1,0 +1,9 @@
+{
+  "seed": 4470,
+  "months": 48,
+  "group_size": 500,
+  "replicates": 150,
+  "recovery_access": {"Lower income": 0.75, "Higher income": 1.25},
+  "help_strengths": [0.25, 0.5, 1.0],
+  "relapse_reduction_per_strength": 0.4
+}

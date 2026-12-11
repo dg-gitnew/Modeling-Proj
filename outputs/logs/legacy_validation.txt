@@ -1,0 +1,4 @@
+Alcohol: population, legacy agreement, generator, Markov, first passage, equilibria, Jacobian, threshold and tolerance checks passed.
+Nicotine (Vaping): population, legacy agreement, generator, Markov, first passage, equilibria, Jacobian, threshold and tolerance checks passed.
+Marijuana: population, legacy agreement, generator, Markov, first passage, equilibria, Jacobian, threshold and tolerance checks passed.
+Unprescribed Opioids: population, legacy agreement, generator, Markov, first passage, equilibria, Jacobian, threshold and tolerance checks passed.

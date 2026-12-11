@@ -1,0 +1,13 @@
+Substance,Scenario,U,A,Lambda
+Alcohol,Average,0.3618065883,0.09408761774,0.2907454486
+Alcohol,Initial,0.55,0.06,0.3515
+Alcohol,Equilibrium,0.274153909,0.09399562596,0.2600532121
+Nicotine (Vaping),Average,0.1546910226,0.1073642028,0.1478801474
+Nicotine (Vaping),Initial,0.18,0.04,0.142
+Nicotine (Vaping),Equilibrium,0.1482601905,0.1797093218,0.1604199215
+Marijuana,Average,0.2434645414,0.05768097722,0.1666342331
+Marijuana,Initial,0.37,0.05,0.1975
+Marijuana,Equilibrium,0.1860886994,0.04652217485,0.1511743923
+Unprescribed Opioids,Average,0.02613424751,0.02486095583,0.01833378759
+Unprescribed Opioids,Initial,0.035,0.01,0.0183
+Unprescribed Opioids,Equilibrium,0.02373073921,0.03955123202,0.01887602074

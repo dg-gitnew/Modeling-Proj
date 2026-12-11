@@ -1,37 +1,53 @@
-# SUAR/SUARD college substance-use model
+# Modeling substance use among college students
 
-This project models alcohol, nicotine vaping, marijuana, and unprescribed opioids in a college of 1,000 students. The population model tracks susceptible, casual-use, addicted, and recovered compartments. The individual model includes departure and uses the same time-varying peer influence as the population. Three assigned risk groups let initiation, exposure, and addiction progression differ across students.
+MATH 4470 final project for Professor Slyman. The December 11 office-hours revision uses two complementary models for alcohol, nicotine vaping, marijuana and unprescribed opioids.
 
-The open scenario models continuously replaced college positions. The fixed-cohort scenario follows the initial students through the observation just before four-year graduation. Results are illustrative expected counts and probabilities under the specified rates.
+- An open SUAR population ODE estimates campus counts, equilibrium and the peer-only threshold.
+- An individual four-state monthly Markov chain follows a fixed cohort to graduation. Eight transition matrices combine four substances with two hypothetical recovery-access scenarios. The cohort draws use reproducible random seeds.
 
-## Run the analysis
+## Submission files
 
-Clone this branch and install dependencies with Python 3.10 or newer. The commands work in a standard Windows or Linux terminal, including MobaXterm when using the Python executable on the target machine. Use the launcher for your installation (for example, py on Windows if python is unavailable).
+| Deliverable | File |
+|---|---|
+| Mathematical report | [PDF](report/report.pdf) · [LaTeX](report/main.tex) · [bibliography](report/references.bib) |
+| Ten-slide presentation | [Editable PowerPoint](presentation/slides.pptx) · [PDF](presentation/slides.pdf) · [speaker notes](presentation/speaker_notes.md) |
+| Rates and assumptions | [Parameter provenance](outputs/tables/parameters.csv) · [scenario configuration](config/scenarios.json) |
+| Population results | [Trajectories](outputs/tables/population.csv) · [equilibria and thresholds](outputs/tables/equilibria.csv) · [branch spectra](outputs/tables/threshold_branches.csv) |
+| Individual results | [Matrices](outputs/matrices/monthly.csv) · [first passage and occupation](outputs/tables/individual.csv) · [monthly paths](outputs/tables/trajectories.csv) |
+| Monte Carlo | [Estimates and intervals](outputs/tables/simulation.csv) · [cohort summary](outputs/tables/cohort_summary.csv) |
+| Intervention and sensitivity | [Help-center outcomes](outputs/tables/interventions.csv) · [sensitivity scenarios](outputs/tables/scenarios.csv) · [figures](outputs/figures) |
+| Verification | [Revised tests](outputs/logs/revision_tests.txt) · [legacy checks](outputs/logs/legacy_validation.txt) · [legacy numerical audit](outputs/tables/legacy_audit.csv) |
+| Changes and limitations | [Changelog](CHANGELOG.md) · [Limitations and source audit](LIMITATIONS.md) |
+
+## Reproduce the analysis
+
+Use Python 3.10 or later from the repository root.
 
 ~~~sh
-git clone --branch complete-suar-suard-model https://github.com/dg-gitnew/Modeling-Proj.git
+git clone --branch office-hours-final-revision https://github.com/dg-gitnew/Modeling-Proj.git
 cd Modeling-Proj
 python -m pip install -r requirements.txt
-python run_full_analysis.py
+python run_all.py
+python -m unittest discover -s tests -v
 ~~~
 
-The master script validates the model, then generates the extension CSVs and 300-DPI figures. By default it writes to its own repository directory. Use --output results to write a fresh set elsewhere. Use python validate_analysis.py to rerun the numerical checks alone. The verification environment used Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3, and Matplotlib 3.10.8.
+The model command writes the current outputs under **outputs/**. Use **--output** with a directory path to generate a separate copy. The input substance rates are defined in **SUAR_Model.py**. Scenario assumptions are in **config/scenarios.json**. Tests that audit committed outputs read the default output directory.
 
-The [supplementary notebook](suard_analysis.ipynb) opens the key generated results and describes how to run from Colab. To reproduce the original homogeneous outputs independently, run python SUAR_Model.py, which regenerates the historical Sens Tables and Sens Graphs directories. The [original top-level notebook](suar_substance_model_colab.ipynb) presents the homogeneous analysis.
+To rebuild the submission files from the numerical outputs:
 
-## Results and documentation
+~~~sh
+python report/build_report.py
+python presentation/build_slides.py
+~~~
 
-| Deliverable | Location |
-|---|---|
-| Step-by-step algebra, derivations, and worked examples | [Derivations](DERIVATIONS.md) |
-| Model, results, interpretations, limitations | [Mathematical write-up](MODEL_WRITEUP.md) |
-| Four-year predictions and risk breakdown | [Year 4 table](Heterogeneity%20Tables/Year4.csv), [comparison graph](Heterogeneity%20Graphs/Year4Comparison.png) |
-| Consolidated rates and assumptions | [Parameter table](Heterogeneity%20Tables/Parameters.csv) |
-| Individual probabilities by initial state and year | [SUARD table](Heterogeneity%20Tables/IndividualProbabilities.csv) |
-| Bifurcation and equilibrium sensitivity | [Thresholds](Bifurcation%20Tables/Thresholds.csv), [branch diagram](Bifurcation%20Graphs/PeerThresholds.png) |
-| First passage and expected time in A | [Yearly outcomes](Absorption%20Tables/FirstPassage.csv), [lifetime outcomes](Absorption%20Tables/EquilibriumFundamentals.csv) |
-| Sensitivity and interventions | [Rankings](Heterogeneity%20Tables/SensitivityRankings.csv), [interventions](Intervention%20Tables/Outcomes.csv), [interventions by risk](Intervention%20Tables/OutcomesByRisk.csv) |
-| Ten-minute presentation | [Slide outline](PRESENTATION.md) |
-| Assignment audit and checks | [Completion report](PROJECT_COMPLETION_REPORT.md), [validation results](VALIDATION_RESULTS.txt) |
+The report builder expects Pandoc and pdfLaTeX on the system path. The presentation builder uses python-pptx and ReportLab. It generates the editable deck and the PDF from a shared layout. Each deck slide includes its speaker notes.
 
-The original research and NotebookLM artifacts remain in [NotebookLM](NotebookLM). The original figures and tables remain in [Sens Graphs](Sens%20Graphs) and [Sens Tables](Sens%20Tables).
+## Reading the tables
+
+The state order is S, U, A, R. The matrices table includes baseline, targeted and universal scenarios at each tested strength. The individual table's **EverA** metric includes the start state, and **ContinuousEverA** uses a stopped continuous-time generator for comparison. **LeftS** gives initiation probability for a start in S. **HitU** and **HitR** are sampled visits by graduation, respectively first relapse from R and first recovery from A. **MonthsA** credits the state at each interval start. **EntriesA** counts transitions from a different *observed* state into A. The trajectory table contains 49 observations for each of 1,000 students per substance, including month zero.
+
+The cohort summary compares the stored first draw with the analytic expected count and variability across 150 cohorts. The lower/higher group allocation is 500/500 by design. Monte Carlo intervals concern numerical sampling under that design.
+
+## Earlier work
+
+The prior [derivations](DERIVATIONS.md), [write-up](MODEL_WRITEUP.md), [notebook](suard_analysis.ipynb), and [NotebookLM sources](NotebookLM) remain available. The earlier companion notebook and **run_full_analysis.py** reproduce the previous risk-group and continuous-time models. Use **run_all.py** for the December 11 revision.
