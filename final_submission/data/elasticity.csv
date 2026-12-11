@@ -1,0 +1,801 @@
+Substance,Group,Parameter,Outcome,Baseline,RawDifference,Elasticity
+Alcohol,Low peer / Low access,mu,NewUse,0.2258067909,-0.005132426625,-0.0568232094
+Alcohol,Low peer / Low access,mu,EndActive,0.5888250731,-0.00371557407,-0.01577537303
+Alcohol,Low peer / Low access,mu,NewA,0.2077697463,-0.0009498454451,-0.01142906344
+Alcohol,Low peer / Low access,mu,EndA,0.2240543141,-0.000858769993,-0.009582163105
+Alcohol,Low peer / Low access,mu,MonthsA,7.279231211,-0.01483288764,-0.005094249383
+Alcohol,Low peer / Low access,alpha,NewUse,0.2258067909,0.03354367477,0.3713758412
+Alcohol,Low peer / Low access,alpha,EndActive,0.5888250731,0.02329128361,0.09888880702
+Alcohol,Low peer / Low access,alpha,NewA,0.2077697463,0.007303185273,0.08787594683
+Alcohol,Low peer / Low access,alpha,EndA,0.2240543141,0.006479647478,0.07229996333
+Alcohol,Low peer / Low access,alpha,MonthsA,7.279231211,0.134775074,0.04628753714
+Alcohol,Low peer / Low access,beta_U,NewUse,0.2258067909,0.02203866569,0.2439991464
+Alcohol,Low peer / Low access,beta_U,EndActive,0.5888250731,0.01481998745,0.06292185968
+Alcohol,Low peer / Low access,beta_U,NewA,0.2077697463,0.005289335505,0.06364419746
+Alcohol,Low peer / Low access,beta_U,EndA,0.2240543141,0.004653792833,0.0519270612
+Alcohol,Low peer / Low access,beta_U,MonthsA,7.279231211,0.1041612549,0.03577343949
+Alcohol,Low peer / Low access,beta_A,NewUse,0.2258067909,0.002412812838,0.02671324485
+Alcohol,Low peer / Low access,beta_A,EndActive,0.5888250731,0.001708613293,0.007254333124
+Alcohol,Low peer / Low access,beta_A,NewA,0.2077697463,0.0004898060671,0.00589361632
+Alcohol,Low peer / Low access,beta_A,EndA,0.2240543141,0.0004377404007,0.004884311226
+Alcohol,Low peer / Low access,beta_A,MonthsA,7.279231211,0.008507419891,0.002921812635
+Alcohol,Low peer / Low access,gamma,NewUse,0.2258067909,-0.001474694902,-0.01632695475
+Alcohol,Low peer / Low access,gamma,EndActive,0.5888250731,0.01164443979,0.04943930007
+Alcohol,Low peer / Low access,gamma,NewA,0.2077697463,0.06839665901,0.822986265
+Alcohol,Low peer / Low access,gamma,EndA,0.2240543141,0.05888746837,0.657066888
+Alcohol,Low peer / Low access,gamma,MonthsA,7.279231211,1.678557296,0.5764885218
+Alcohol,Low peer / Low access,delta_1,NewUse,0.2258067909,-0.004660077098,-0.05159363321
+Alcohol,Low peer / Low access,delta_1,EndActive,0.5888250731,-0.07292491125,-0.3096204398
+Alcohol,Low peer / Low access,delta_1,NewA,0.2077697463,-0.0212126845,-0.255242701
+Alcohol,Low peer / Low access,delta_1,EndA,0.2240543141,-0.01898147504,-0.2117954648
+Alcohol,Low peer / Low access,delta_1,MonthsA,7.279231211,-0.3826616286,-0.1314224049
+Alcohol,Low peer / Low access,delta_2,NewUse,0.2258067909,-0.000155078672,-0.00171693986
+Alcohol,Low peer / Low access,delta_2,EndActive,0.5888250731,-0.0115272814,-0.04894187563
+Alcohol,Low peer / Low access,delta_2,NewA,0.2077697463,-2.672507144e-05,-0.0003215707762
+Alcohol,Low peer / Low access,delta_2,EndA,0.2240543141,-0.01559583054,-0.1740184138
+Alcohol,Low peer / Low access,delta_2,MonthsA,7.279231211,-0.3152525819,-0.108271249
+Alcohol,Low peer / Low access,rho,NewUse,0.2258067909,0.001796879206,0.0198939899
+Alcohol,Low peer / Low access,rho,EndActive,0.5888250731,0.04859396398,0.206317488
+Alcohol,Low peer / Low access,rho,NewA,0.2077697463,0.009066544514,0.1090936562
+Alcohol,Low peer / Low access,rho,EndA,0.2240543141,0.008809802917,0.09829985813
+Alcohol,Low peer / Low access,rho,MonthsA,7.279231211,0.1345710975,0.04621748286
+Alcohol,Low peer / Low access,susceptibility,NewUse,0.2258067909,0.02160136977,0.2391576632
+Alcohol,Low peer / Low access,susceptibility,EndActive,0.5888250731,0.01444613386,0.06133457339
+Alcohol,Low peer / Low access,susceptibility,NewA,0.2077697463,0.005268185417,0.06338970796
+Alcohol,Low peer / Low access,susceptibility,EndA,0.2240543141,0.004628584623,0.05164578778
+Alcohol,Low peer / Low access,susceptibility,MonthsA,7.279231211,0.1048527329,0.03601092268
+Alcohol,Low peer / Low access,access,NewUse,0.2258067909,0,0
+Alcohol,Low peer / Low access,access,EndActive,0.5888250731,-0.01141287302,-0.04845612705
+Alcohol,Low peer / Low access,access,NewA,0.2077697463,0,0
+Alcohol,Low peer / Low access,access,EndA,0.2240543141,-0.01557150683,-0.1737470097
+Alcohol,Low peer / Low access,access,MonthsA,7.279231211,-0.3148599545,-0.1081364039
+Alcohol,Low peer / High access,mu,NewUse,0.2258067909,-0.005132426625,-0.0568232094
+Alcohol,Low peer / High access,mu,EndActive,0.5712658195,-0.003672002782,-0.01606958905
+Alcohol,Low peer / High access,mu,NewA,0.2077697463,-0.0009498454451,-0.01142906344
+Alcohol,Low peer / High access,mu,EndA,0.1999701588,-0.0008046983709,-0.01006023068
+Alcohol,Low peer / High access,mu,MonthsA,6.781414969,-0.01418748993,-0.005230283797
+Alcohol,Low peer / High access,alpha,NewUse,0.2258067909,0.03354367477,0.3713758412
+Alcohol,Low peer / High access,alpha,EndActive,0.5712658195,0.02291449081,0.1002794585
+Alcohol,Low peer / High access,alpha,NewA,0.2077697463,0.007303185273,0.08787594683
+Alcohol,Low peer / High access,alpha,EndA,0.1999701588,0.005999504967,0.07500500329
+Alcohol,Low peer / High access,alpha,MonthsA,6.781414969,0.1280657398,0.04721202743
+Alcohol,Low peer / High access,beta_U,NewUse,0.2258067909,0.02203866569,0.2439991464
+Alcohol,Low peer / High access,beta_U,EndActive,0.5712658195,0.01453341684,0.06360181348
+Alcohol,Low peer / High access,beta_U,NewA,0.2077697463,0.005289335505,0.06364419746
+Alcohol,Low peer / High access,beta_U,EndA,0.1999701588,0.004285372846,0.05357515431
+Alcohol,Low peer / High access,beta_U,MonthsA,6.781414969,0.098773627,0.03641335453
+Alcohol,Low peer / High access,beta_A,NewUse,0.2258067909,0.002412812838,0.02671324485
+Alcohol,Low peer / High access,beta_A,EndActive,0.5712658195,0.00168443176,0.007371488468
+Alcohol,Low peer / High access,beta_A,NewA,0.2077697463,0.0004898060671,0.00589361632
+Alcohol,Low peer / High access,beta_A,EndA,0.1999701588,0.0004072022847,0.005090788135
+Alcohol,Low peer / High access,beta_A,MonthsA,6.781414969,0.008101360654,0.002986604083
+Alcohol,Low peer / High access,gamma,NewUse,0.2258067909,-0.001474694902,-0.01632695475
+Alcohol,Low peer / High access,gamma,EndActive,0.5712658195,0.007395402979,0.03236410585
+Alcohol,Low peer / High access,gamma,NewA,0.2077697463,0.06839665901,0.822986265
+Alcohol,Low peer / High access,gamma,EndA,0.1999701588,0.05350943268,0.6689677226
+Alcohol,Low peer / High access,gamma,MonthsA,6.781414969,1.579795905,0.5823990687
+Alcohol,Low peer / High access,delta_1,NewUse,0.2258067909,-0.004660077098,-0.05159363321
+Alcohol,Low peer / High access,delta_1,EndActive,0.5712658195,-0.07241191618,-0.3168923893
+Alcohol,Low peer / High access,delta_1,NewA,0.2077697463,-0.0212126845,-0.255242701
+Alcohol,Low peer / High access,delta_1,EndA,0.1999701588,-0.01767420013,-0.2209604703
+Alcohol,Low peer / High access,delta_1,MonthsA,6.781414969,-0.3644743406,-0.1343651518
+Alcohol,Low peer / High access,delta_2,NewUse,0.2258067909,-0.000155078672,-0.00171693986
+Alcohol,Low peer / High access,delta_2,EndActive,0.5712658195,-0.0163176801,-0.07141018918
+Alcohol,Low peer / High access,delta_2,NewA,0.2077697463,-2.672507144e-05,-0.0003215707762
+Alcohol,Low peer / High access,delta_2,EndA,0.1999701588,-0.02236993777,-0.2796659499
+Alcohol,Low peer / High access,delta_2,MonthsA,6.781414969,-0.4726896846,-0.174259239
+Alcohol,Low peer / High access,rho,NewUse,0.2258067909,0.001796879206,0.0198939899
+Alcohol,Low peer / High access,rho,EndActive,0.5712658195,0.05043032246,0.2206955184
+Alcohol,Low peer / High access,rho,NewA,0.2077697463,0.009066544514,0.1090936562
+Alcohol,Low peer / High access,rho,EndA,0.1999701588,0.00861559689,0.1077110323
+Alcohol,Low peer / High access,rho,MonthsA,6.781414969,0.1327318166,0.04893219823
+Alcohol,Low peer / High access,susceptibility,NewUse,0.2258067909,0.02160136977,0.2391576632
+Alcohol,Low peer / High access,susceptibility,EndActive,0.5712658195,0.01415844059,0.06196082501
+Alcohol,Low peer / High access,susceptibility,NewA,0.2077697463,0.005268185417,0.06338970796
+Alcohol,Low peer / High access,susceptibility,EndA,0.1999701588,0.004258171842,0.05323509102
+Alcohol,Low peer / High access,susceptibility,MonthsA,6.781414969,0.099394997,0.03664242546
+Alcohol,Low peer / High access,access,NewUse,0.2258067909,0,0
+Alcohol,Low peer / High access,access,EndActive,0.5712658195,-0.01620443167,-0.07091458618
+Alcohol,Low peer / High access,access,NewA,0.2077697463,0,0
+Alcohol,Low peer / High access,access,EndA,0.1999701588,-0.0223470421,-0.2793797114
+Alcohol,Low peer / High access,access,MonthsA,6.781414969,-0.4723133031,-0.1741204842
+Alcohol,High peer / Low access,mu,NewUse,0.2571126136,-0.006432434666,-0.06254491541
+Alcohol,High peer / Low access,mu,EndActive,0.6094104169,-0.004550672383,-0.01866834016
+Alcohol,High peer / Low access,mu,NewA,0.2157569968,-0.001282460171,-0.01486000675
+Alcohol,High peer / Low access,mu,EndA,0.2310476969,-0.001153841356,-0.01248488269
+Alcohol,High peer / Low access,mu,MonthsA,7.442247159,-0.0209638145,-0.007042165507
+Alcohol,High peer / Low access,alpha,NewUse,0.2571126136,0.02675539121,0.2601524565
+Alcohol,High peer / Low access,alpha,EndActive,0.6094104169,0.01811924648,0.07433105005
+Alcohol,High peer / Low access,alpha,NewA,0.2157569968,0.006264113222,0.07258296736
+Alcohol,High peer / Low access,alpha,EndA,0.2310476969,0.005528327513,0.05981803311
+Alcohol,High peer / Low access,alpha,MonthsA,7.442247159,0.1205141817,0.04048312934
+Alcohol,High peer / Low access,beta_U,NewUse,0.2571126136,0.02766938112,0.2690395148
+Alcohol,High peer / Low access,beta_U,EndActive,0.6094104169,0.01796878573,0.07371381106
+Alcohol,High peer / Low access,beta_U,NewA,0.2157569968,0.00728129873,0.08436920748
+Alcohol,High peer / Low access,beta_U,EndA,0.2310476969,0.0063616891,0.06883523603
+Alcohol,High peer / Low access,beta_U,MonthsA,7.442247159,0.1508800735,0.05068364107
+Alcohol,High peer / Low access,beta_A,NewUse,0.2571126136,0.003025482229,0.02941787051
+Alcohol,High peer / Low access,beta_A,EndActive,0.6094104169,0.002085932136,0.008557172957
+Alcohol,High peer / Low access,beta_A,NewA,0.2157569968,0.0006668941785,0.007727376036
+Alcohol,High peer / Low access,beta_A,EndA,0.2310476969,0.0005924352459,0.006410313258
+Alcohol,High peer / Low access,beta_A,MonthsA,7.442247159,0.01217849768,0.004091001488
+Alcohol,High peer / Low access,gamma,NewUse,0.2571126136,-0.001848616118,-0.01797477078
+Alcohol,High peer / Low access,gamma,EndActive,0.6094104169,0.01187639933,0.04872085789
+Alcohol,High peer / Low access,gamma,NewA,0.2157569968,0.07099243614,0.8225971487
+Alcohol,High peer / Low access,gamma,EndA,0.2310476969,0.06114889636,0.6616479755
+Alcohol,High peer / Low access,gamma,MonthsA,7.442247159,1.734979338,0.5828143371
+Alcohol,High peer / Low access,delta_1,NewUse,0.2571126136,-0.005840068498,-0.05678512245
+Alcohol,High peer / Low access,delta_1,EndActive,0.6094104169,-0.07656439734,-0.314092093
+Alcohol,High peer / Low access,delta_1,NewA,0.2157569968,-0.02227019462,-0.2580471892
+Alcohol,High peer / Low access,delta_1,EndA,0.2310476969,-0.01993338695,-0.2156847614
+Alcohol,High peer / Low access,delta_1,MonthsA,7.442247159,-0.4000799099,-0.1343948613
+Alcohol,High peer / Low access,delta_2,NewUse,0.2571126136,-0.0001944008723,-0.001890230798
+Alcohol,High peer / Low access,delta_2,EndActive,0.6094104169,-0.01183651733,-0.04855724894
+Alcohol,High peer / Low access,delta_2,NewA,0.2157569968,-3.594015739e-05,-0.000416442548
+Alcohol,High peer / Low access,delta_2,EndA,0.2310476969,-0.01596862097,-0.1727848966
+Alcohol,High peer / Low access,delta_2,MonthsA,7.442247159,-0.3207868101,-0.1077587197
+Alcohol,High peer / Low access,rho,NewUse,0.2571126136,0.002252766153,0.02190446943
+Alcohol,High peer / Low access,rho,EndActive,0.6094104169,0.05048562973,0.2071084951
+Alcohol,High peer / Low access,rho,NewA,0.2157569968,0.009399903957,0.1089177188
+Alcohol,High peer / Low access,rho,EndA,0.2310476969,0.009125217149,0.09873737405
+Alcohol,High peer / Low access,rho,MonthsA,7.442247159,0.1388391006,0.0466388369
+Alcohol,High peer / Low access,susceptibility,NewUse,0.2571126136,0.02715312744,0.2640197915
+Alcohol,High peer / Low access,susceptibility,EndActive,0.6094104169,0.01752416379,0.07188982705
+Alcohol,High peer / Low access,susceptibility,NewA,0.2157569968,0.007263955975,0.08416825508
+Alcohol,High peer / Low access,susceptibility,EndA,0.2310476969,0.006337205973,0.06857032182
+Alcohol,High peer / Low access,susceptibility,MonthsA,7.442247159,0.1520898966,0.05109004491
+Alcohol,High peer / Low access,access,NewUse,0.2571126136,0,0
+Alcohol,High peer / Low access,access,EndActive,0.6094104169,-0.01169599659,-0.0479807871
+Alcohol,High peer / Low access,access,NewA,0.2157569968,0,0
+Alcohol,High peer / Low access,access,EndA,0.2310476969,-0.01593605521,-0.1724325261
+Alcohol,High peer / Low access,access,MonthsA,7.442247159,-0.3202346793,-0.1075732479
+Alcohol,High peer / High access,mu,NewUse,0.2571126136,-0.006432434666,-0.06254491541
+Alcohol,High peer / High access,mu,EndActive,0.5914065118,-0.004489680483,-0.01897882587
+Alcohol,High peer / High access,mu,NewA,0.2157569968,-0.001282460171,-0.01486000675
+Alcohol,High peer / High access,mu,EndA,0.2063891648,-0.001077736297,-0.01305466179
+Alcohol,High peer / High access,mu,MonthsA,6.935830921,-0.02002714595,-0.007218726271
+Alcohol,High peer / High access,alpha,NewUse,0.2571126136,0.02675539121,0.2601524565
+Alcohol,High peer / High access,alpha,EndActive,0.5914065118,0.01778548382,0.07518298945
+Alcohol,High peer / High access,alpha,NewA,0.2157569968,0.006264113222,0.07258296736
+Alcohol,High peer / High access,alpha,EndA,0.2063891648,0.005100774016,0.06178587452
+Alcohol,High peer / High access,alpha,MonthsA,6.935830921,0.1143784509,0.0412273786
+Alcohol,High peer / High access,beta_U,NewUse,0.2571126136,0.02766938112,0.2690395148
+Alcohol,High peer / High access,beta_U,EndActive,0.5914065118,0.01755860538,0.07422392645
+Alcohol,High peer / High access,beta_U,NewA,0.2157569968,0.00728129873,0.08436920748
+Alcohol,High peer / High access,beta_U,EndA,0.2063891648,0.005830849709,0.07062930986
+Alcohol,High peer / High access,beta_U,MonthsA,6.935830921,0.1428610107,0.05149383411
+Alcohol,High peer / High access,beta_A,NewUse,0.2571126136,0.003025482229,0.02941787051
+Alcohol,High peer / High access,beta_A,EndActive,0.5914065118,0.00205170636,0.008672995304
+Alcohol,High peer / High access,beta_A,NewA,0.2157569968,0.0006668941785,0.007727376036
+Alcohol,High peer / High access,beta_A,EndA,0.2063891648,0.0005489376987,0.006649303747
+Alcohol,High peer / High access,beta_A,MonthsA,6.935830921,0.01158049565,0.004174155837
+Alcohol,High peer / High access,gamma,NewUse,0.2571126136,-0.001848616118,-0.01797477078
+Alcohol,High peer / High access,gamma,EndActive,0.5914065118,0.007475914993,0.03160226867
+Alcohol,High peer / High access,gamma,NewA,0.2157569968,0.07099243614,0.8225971487
+Alcohol,High peer / High access,gamma,EndA,0.2063891648,0.05557841173,0.6732234682
+Alcohol,High peer / High access,gamma,MonthsA,6.935830921,1.63319656,0.5886809305
+Alcohol,High peer / High access,delta_1,NewUse,0.2571126136,-0.005840068498,-0.05678512245
+Alcohol,High peer / High access,delta_1,EndActive,0.5914065118,-0.07600971861,-0.3213091042
+Alcohol,High peer / High access,delta_1,NewA,0.2157569968,-0.02227019462,-0.2580471892
+Alcohol,High peer / High access,delta_1,EndA,0.2063891648,-0.01856361511,-0.2248617936
+Alcohol,High peer / High access,delta_1,MonthsA,6.935830921,-0.3811190724,-0.1373732566
+Alcohol,High peer / High access,delta_2,NewUse,0.2571126136,-0.0001944008723,-0.001890230798
+Alcohol,High peer / High access,delta_2,EndActive,0.5914065118,-0.01676229537,-0.07085775621
+Alcohol,High peer / High access,delta_2,NewA,0.2157569968,-3.594015739e-05,-0.000416442548
+Alcohol,High peer / High access,delta_2,EndA,0.2063891648,-0.02292058092,-0.2776378903
+Alcohol,High peer / High access,delta_2,MonthsA,6.935830921,-0.4810992701,-0.1734108269
+Alcohol,High peer / High access,rho,NewUse,0.2571126136,0.002252766153,0.02190446943
+Alcohol,High peer / High access,rho,EndActive,0.5914065118,0.05235465437,0.2213141609
+Alcohol,High peer / High access,rho,NewA,0.2157569968,0.009399903957,0.1089177188
+Alcohol,High peer / High access,rho,EndA,0.2063891648,0.00891976634,0.1080454775
+Alcohol,High peer / High access,rho,MonthsA,6.935830921,0.136883927,0.04933941175
+Alcohol,High peer / High access,susceptibility,NewUse,0.2571126136,0.02715312744,0.2640197915
+Alcohol,High peer / High access,susceptibility,EndActive,0.5914065118,0.01711180169,0.0723351931
+Alcohol,High peer / High access,susceptibility,NewA,0.2157569968,0.007263955975,0.08416825508
+Alcohol,High peer / High access,susceptibility,EndA,0.2063891648,0.005802759555,0.07028905274
+Alcohol,High peer / High access,susceptibility,MonthsA,6.935830921,0.1439574226,0.05188903257
+Alcohol,High peer / High access,access,NewUse,0.2571126136,0,0
+Alcohol,High peer / High access,access,EndActive,0.5914065118,-0.01662339067,-0.07027057676
+Alcohol,High peer / High access,access,NewA,0.2157569968,0,0
+Alcohol,High peer / High access,access,EndA,0.2063891648,-0.0228900152,-0.2772676466
+Alcohol,High peer / High access,access,MonthsA,6.935830921,-0.4805706006,-0.1732202695
+Nicotine (Vaping),Low peer / Low access,mu,NewUse,0.3068478477,-0.01132831103,-0.09229583256
+Nicotine (Vaping),Low peer / Low access,mu,EndActive,0.4627028742,-0.009737656001,-0.0526128999
+Nicotine (Vaping),Low peer / Low access,mu,NewA,0.2815737713,-0.004421273441,-0.0392550185
+Nicotine (Vaping),Low peer / Low access,mu,EndA,0.2869249639,-0.004138131028,-0.03605586433
+Nicotine (Vaping),Low peer / Low access,mu,MonthsA,7.98456911,-0.06042214289,-0.01891841064
+Nicotine (Vaping),Low peer / Low access,alpha,NewUse,0.3068478477,0.06806688608,0.5545654515
+Nicotine (Vaping),Low peer / Low access,alpha,EndActive,0.4627028742,0.05712340857,0.3086397976
+Nicotine (Vaping),Low peer / Low access,alpha,NewA,0.2815737713,0.0334097881,0.2966344126
+Nicotine (Vaping),Low peer / Low access,alpha,EndA,0.2869249639,0.03066595018,0.2671948597
+Nicotine (Vaping),Low peer / Low access,alpha,MonthsA,7.98456911,0.6005867428,0.1880460719
+Nicotine (Vaping),Low peer / Low access,beta_U,NewUse,0.3068478477,0.03129931615,0.2550068086
+Nicotine (Vaping),Low peer / Low access,beta_U,EndActive,0.4627028742,0.02623085604,0.1417262433
+Nicotine (Vaping),Low peer / Low access,beta_U,NewA,0.2815737713,0.01556712366,0.1382153208
+Nicotine (Vaping),Low peer / Low access,beta_U,EndA,0.2869249639,0.01427108279,0.1243450778
+Nicotine (Vaping),Low peer / Low access,beta_U,MonthsA,7.98456911,0.2840904486,0.08894983707
+Nicotine (Vaping),Low peer / Low access,beta_A,NewUse,0.3068478477,0.01391413088,0.1133634388
+Nicotine (Vaping),Low peer / Low access,beta_A,EndActive,0.4627028742,0.01184814739,0.06401595953
+Nicotine (Vaping),Low peer / Low access,beta_A,NewA,0.2815737713,0.005974299107,0.0530438176
+Nicotine (Vaping),Low peer / Low access,beta_A,EndA,0.2869249639,0.005545009338,0.04831410679
+Nicotine (Vaping),Low peer / Low access,beta_A,MonthsA,7.98456911,0.09275320376,0.02904139299
+Nicotine (Vaping),Low peer / Low access,gamma,NewUse,0.3068478477,-0.002856866494,-0.02327592091
+Nicotine (Vaping),Low peer / Low access,gamma,EndActive,0.4627028742,0.006722725478,0.03632312361
+Nicotine (Vaping),Low peer / Low access,gamma,NewA,0.2815737713,0.06177780948,0.5485046528
+Nicotine (Vaping),Low peer / Low access,gamma,EndA,0.2869249639,0.05603884892,0.4882709417
+Nicotine (Vaping),Low peer / Low access,gamma,MonthsA,7.98456911,1.671738193,0.523427805
+Nicotine (Vaping),Low peer / Low access,delta_1,NewUse,0.3068478477,-0.004505312807,-0.03670640711
+Nicotine (Vaping),Low peer / Low access,delta_1,EndActive,0.4627028742,-0.02603095816,-0.140646188
+Nicotine (Vaping),Low peer / Low access,delta_1,NewA,0.2815737713,-0.0160026011,-0.1420817805
+Nicotine (Vaping),Low peer / Low access,delta_1,EndA,0.2869249639,-0.01480715745,-0.129015939
+Nicotine (Vaping),Low peer / Low access,delta_1,MonthsA,7.98456911,-0.3071858856,-0.09618110925
+Nicotine (Vaping),Low peer / Low access,delta_2,NewUse,0.3068478477,-0.0007595643581,-0.006188444565
+Nicotine (Vaping),Low peer / Low access,delta_2,EndActive,0.4627028742,-0.009613283818,-0.0519409126
+Nicotine (Vaping),Low peer / Low access,delta_2,NewA,0.2815737713,-0.0002845458675,-0.002526388255
+Nicotine (Vaping),Low peer / Low access,delta_2,EndA,0.2869249639,-0.01302919052,-0.1135243719
+Nicotine (Vaping),Low peer / Low access,delta_2,MonthsA,7.98456911,-0.2452952028,-0.07680289301
+Nicotine (Vaping),Low peer / Low access,rho,NewUse,0.3068478477,0.002910885842,0.02371603601
+Nicotine (Vaping),Low peer / Low access,rho,EndActive,0.4627028742,0.02410903453,0.1302619665
+Nicotine (Vaping),Low peer / Low access,rho,NewA,0.2815737713,0.01094653791,0.09719067456
+Nicotine (Vaping),Low peer / Low access,rho,EndA,0.2869249639,0.01153100431,0.1004705564
+Nicotine (Vaping),Low peer / Low access,rho,MonthsA,7.98456911,0.201067683,0.06295508256
+Nicotine (Vaping),Low peer / Low access,susceptibility,NewUse,0.3068478477,0.03644178971,0.296904394
+Nicotine (Vaping),Low peer / Low access,susceptibility,EndActive,0.4627028742,0.03056478414,0.1651426101
+Nicotine (Vaping),Low peer / Low access,susceptibility,NewA,0.2815737713,0.0180163059,0.1599607965
+Nicotine (Vaping),Low peer / Low access,susceptibility,EndA,0.2869249639,0.01652242888,0.1439612352
+Nicotine (Vaping),Low peer / Low access,susceptibility,MonthsA,7.98456911,0.3273687226,0.1025004349
+Nicotine (Vaping),Low peer / Low access,access,NewUse,0.3068478477,0,0
+Nicotine (Vaping),Low peer / Low access,access,EndActive,0.4627028742,-0.008957551274,-0.04839796646
+Nicotine (Vaping),Low peer / Low access,access,NewA,0.2815737713,0,0
+Nicotine (Vaping),Low peer / Low access,access,EndA,0.2869249639,-0.01276198705,-0.1111962068
+Nicotine (Vaping),Low peer / Low access,access,MonthsA,7.98456911,-0.2415941123,-0.07564406699
+Nicotine (Vaping),Low peer / High access,mu,NewUse,0.3068478477,-0.01132831103,-0.09229583256
+Nicotine (Vaping),Low peer / High access,mu,EndActive,0.4485958902,-0.009603055722,-0.05351729659
+Nicotine (Vaping),Low peer / High access,mu,NewA,0.2815737713,-0.004421273441,-0.0392550185
+Nicotine (Vaping),Low peer / High access,mu,EndA,0.2667615377,-0.003964351611,-0.03715257872
+Nicotine (Vaping),Low peer / High access,mu,MonthsA,7.597328215,-0.05854084742,-0.01926362985
+Nicotine (Vaping),Low peer / High access,alpha,NewUse,0.3068478477,0.06806688608,0.5545654515
+Nicotine (Vaping),Low peer / High access,alpha,EndActive,0.4485958902,0.05589724668,0.3115122536
+Nicotine (Vaping),Low peer / High access,alpha,NewA,0.2815737713,0.0334097881,0.2966344126
+Nicotine (Vaping),Low peer / High access,alpha,EndA,0.2667615377,0.02901437501,0.2719130283
+Nicotine (Vaping),Low peer / High access,alpha,MonthsA,7.597328215,0.577931375,0.1901758614
+Nicotine (Vaping),Low peer / High access,beta_U,NewUse,0.3068478477,0.03129931615,0.2550068086
+Nicotine (Vaping),Low peer / High access,beta_U,EndActive,0.4485958902,0.02565366312,0.1429664409
+Nicotine (Vaping),Low peer / High access,beta_U,NewA,0.2815737713,0.01556712366,0.1382153208
+Nicotine (Vaping),Low peer / High access,beta_U,EndA,0.2667615377,0.01349181419,0.1264407747
+Nicotine (Vaping),Low peer / High access,beta_U,MonthsA,7.597328215,0.2732729827,0.0899240414
+Nicotine (Vaping),Low peer / High access,beta_A,NewUse,0.3068478477,0.01391413088,0.1133634388
+Nicotine (Vaping),Low peer / High access,beta_A,EndActive,0.4485958902,0.01165004488,0.06492505354
+Nicotine (Vaping),Low peer / High access,beta_A,NewA,0.2815737713,0.005974299107,0.0530438176
+Nicotine (Vaping),Low peer / High access,beta_A,EndA,0.2667615377,0.005284004419,0.04951992391
+Nicotine (Vaping),Low peer / High access,beta_A,MonthsA,7.597328215,0.08956406644,0.02947222494
+Nicotine (Vaping),Low peer / High access,gamma,NewUse,0.3068478477,-0.002856866494,-0.02327592091
+Nicotine (Vaping),Low peer / High access,gamma,EndActive,0.4485958902,0.003827932157,0.02133285347
+Nicotine (Vaping),Low peer / High access,gamma,NewA,0.2815737713,0.06177780948,0.5485046528
+Nicotine (Vaping),Low peer / High access,gamma,EndA,0.2667615377,0.05265388966,0.493454661
+Nicotine (Vaping),Low peer / High access,gamma,MonthsA,7.597328215,1.601790683,0.5270901288
+Nicotine (Vaping),Low peer / High access,delta_1,NewUse,0.3068478477,-0.004505312807,-0.03670640711
+Nicotine (Vaping),Low peer / High access,delta_1,EndActive,0.4485958902,-0.02580238842,-0.1437952787
+Nicotine (Vaping),Low peer / High access,delta_1,NewA,0.2815737713,-0.0160026011,-0.1420817805
+Nicotine (Vaping),Low peer / High access,delta_1,EndA,0.2667615377,-0.0140843205,-0.1319935459
+Nicotine (Vaping),Low peer / High access,delta_1,MonthsA,7.597328215,-0.2964202605,-0.09754095523
+Nicotine (Vaping),Low peer / High access,delta_2,NewUse,0.3068478477,-0.0007595643581,-0.006188444565
+Nicotine (Vaping),Low peer / High access,delta_2,EndActive,0.4485958902,-0.01397782702,-0.07789765423
+Nicotine (Vaping),Low peer / High access,delta_2,NewA,0.2815737713,-0.0002845458675,-0.002526388255
+Nicotine (Vaping),Low peer / High access,delta_2,EndA,0.2667615377,-0.01937224533,-0.1815502106
+Nicotine (Vaping),Low peer / High access,delta_2,MonthsA,7.597328215,-0.3760502265,-0.1237442348
+Nicotine (Vaping),Low peer / High access,rho,NewUse,0.3068478477,0.002910885842,0.02371603601
+Nicotine (Vaping),Low peer / High access,rho,EndActive,0.4485958902,0.02607618236,0.1453211171
+Nicotine (Vaping),Low peer / High access,rho,NewA,0.2815737713,0.01094653791,0.09719067456
+Nicotine (Vaping),Low peer / High access,rho,EndA,0.2667615377,0.01180599881,0.1106418762
+Nicotine (Vaping),Low peer / High access,rho,MonthsA,7.597328215,0.2043705413,0.06725079381
+Nicotine (Vaping),Low peer / High access,susceptibility,NewUse,0.3068478477,0.03644178971,0.296904394
+Nicotine (Vaping),Low peer / High access,susceptibility,EndActive,0.4485958902,0.02989897362,0.1666253207
+Nicotine (Vaping),Low peer / High access,susceptibility,NewA,0.2815737713,0.0180163059,0.1599607965
+Nicotine (Vaping),Low peer / High access,susceptibility,EndA,0.2667615377,0.01562400667,0.1464229702
+Nicotine (Vaping),Low peer / High access,susceptibility,MonthsA,7.597328215,0.3149269587,0.1036308258
+Nicotine (Vaping),Low peer / High access,access,NewUse,0.3068478477,0,0
+Nicotine (Vaping),Low peer / High access,access,EndActive,0.4485958902,-0.01333040111,-0.07428958561
+Nicotine (Vaping),Low peer / High access,access,NewA,0.2815737713,0,0
+Nicotine (Vaping),Low peer / High access,access,EndA,0.2667615377,-0.01911569034,-0.1791458629
+Nicotine (Vaping),Low peer / High access,access,MonthsA,7.597328215,-0.3724597215,-0.1225627323
+Nicotine (Vaping),High peer / Low access,mu,NewUse,0.3636677705,-0.01650257084,-0.1134453763
+Nicotine (Vaping),High peer / Low access,mu,EndActive,0.5102422887,-0.01413058281,-0.06923467106
+Nicotine (Vaping),High peer / Low access,mu,NewA,0.3102075037,-0.006649553798,-0.05358956279
+Nicotine (Vaping),High peer / Low access,mu,EndA,0.3131512436,-0.006213067977,-0.04960117598
+Nicotine (Vaping),High peer / Low access,mu,MonthsA,8.512704372,-0.0932879024,-0.02739667041
+Nicotine (Vaping),High peer / Low access,alpha,NewUse,0.3636677705,0.06574342195,0.4519469917
+Nicotine (Vaping),High peer / Low access,alpha,EndActive,0.5102422887,0.05500294612,0.2694942547
+Nicotine (Vaping),High peer / Low access,alpha,NewA,0.3102075037,0.03298168463,0.2658034077
+Nicotine (Vaping),High peer / Low access,alpha,EndA,0.3131512436,0.03023950321,0.2414129261
+Nicotine (Vaping),High peer / Low access,alpha,MonthsA,8.512704372,0.6005966373,0.1763824429
+Nicotine (Vaping),High peer / Low access,beta_U,NewUse,0.3636677705,0.04558691606,0.3133829813
+Nicotine (Vaping),High peer / Low access,beta_U,EndActive,0.5102422887,0.03801059561,0.1862379719
+Nicotine (Vaping),High peer / Low access,beta_U,NewA,0.3102075037,0.02357983554,0.1900327624
+Nicotine (Vaping),High peer / Low access,beta_U,EndA,0.3131512436,0.02156069937,0.172126886
+Nicotine (Vaping),High peer / Low access,beta_U,MonthsA,8.512704372,0.4435540351,0.1302623748
+Nicotine (Vaping),High peer / Low access,beta_A,NewUse,0.3636677705,0.02027546542,0.1393817865
+Nicotine (Vaping),High peer / Low access,beta_A,EndActive,0.5102422887,0.0171908566,0.0842288898
+Nicotine (Vaping),High peer / Low access,beta_A,NewA,0.3102075037,0.009013579662,0.07264153474
+Nicotine (Vaping),High peer / Low access,beta_A,EndA,0.3131512436,0.008348451252,0.06664871545
+Nicotine (Vaping),High peer / Low access,beta_A,MonthsA,8.512704372,0.1439804715,0.04228399849
+Nicotine (Vaping),High peer / Low access,gamma,NewUse,0.3636677705,-0.00416246852,-0.02861449967
+Nicotine (Vaping),High peer / Low access,gamma,EndActive,0.5102422887,0.0065432901,0.03205972067
+Nicotine (Vaping),High peer / Low access,gamma,NewA,0.3102075037,0.06813618182,0.5491177761
+Nicotine (Vaping),High peer / Low access,gamma,EndA,0.3131512436,0.06184098155,0.4936989938
+Nicotine (Vaping),High peer / Low access,gamma,MonthsA,8.512704372,1.811448421,0.5319838272
+Nicotine (Vaping),High peer / Low access,delta_1,NewUse,0.3636677705,-0.006564660147,-0.04512814083
+Nicotine (Vaping),High peer / Low access,delta_1,EndActive,0.5102422887,-0.0303113704,-0.1485145933
+Nicotine (Vaping),High peer / Low access,delta_1,NewA,0.3102075037,-0.01838056062,-0.1481311735
+Nicotine (Vaping),High peer / Low access,delta_1,EndA,0.3131512436,-0.01701675102,-0.1358508977
+Nicotine (Vaping),High peer / Low access,delta_1,MonthsA,8.512704372,-0.3451346992,-0.1013587117
+Nicotine (Vaping),High peer / Low access,delta_2,NewUse,0.3636677705,-0.001106866144,-0.007609047554
+Nicotine (Vaping),High peer / Low access,delta_2,EndActive,0.5102422887,-0.01057989959,-0.05183762608
+Nicotine (Vaping),High peer / Low access,delta_2,NewA,0.3102075037,-0.0004275649654,-0.003445798057
+Nicotine (Vaping),High peer / Low access,delta_2,EndA,0.3131512436,-0.01406713008,-0.1123030034
+Nicotine (Vaping),High peer / Low access,delta_2,MonthsA,8.512704372,-0.2598084994,-0.07630022378
+Nicotine (Vaping),High peer / Low access,rho,NewUse,0.3636677705,0.004242417433,0.02916410097
+Nicotine (Vaping),High peer / Low access,rho,EndActive,0.5102422887,0.02695235259,0.1320566385
+Nicotine (Vaping),High peer / Low access,rho,NewA,0.3102075037,0.01212755573,0.0977374466
+Nicotine (Vaping),High peer / Low access,rho,EndA,0.3131512436,0.01270662554,0.1014416021
+Nicotine (Vaping),High peer / Low access,rho,MonthsA,8.512704372,0.2174188495,0.06385128626
+Nicotine (Vaping),High peer / Low access,susceptibility,NewUse,0.3636677705,0.05312599598,0.3652096796
+Nicotine (Vaping),High peer / Low access,susceptibility,EndActive,0.5102422887,0.0443355456,0.2172279062
+Nicotine (Vaping),High peer / Low access,susceptibility,NewA,0.3102075037,0.02730205815,0.2200306071
+Nicotine (Vaping),High peer / Low access,susceptibility,EndA,0.3131512436,0.02497414197,0.1993776368
+Nicotine (Vaping),High peer / Low access,susceptibility,MonthsA,8.512704372,0.5112409489,0.15014058
+Nicotine (Vaping),High peer / Low access,access,NewUse,0.3636677705,0,0
+Nicotine (Vaping),High peer / Low access,access,EndActive,0.5102422887,-0.009627825003,-0.04717280994
+Nicotine (Vaping),High peer / Low access,access,NewA,0.3102075037,0,0
+Nicotine (Vaping),High peer / Low access,access,EndA,0.3131512436,-0.01366625803,-0.1091026965
+Nicotine (Vaping),High peer / Low access,access,MonthsA,8.512704372,-0.2541037504,-0.07462486048
+Nicotine (Vaping),High peer / High access,mu,NewUse,0.3636677705,-0.01650257084,-0.1134453763
+Nicotine (Vaping),High peer / High access,mu,EndActive,0.4950653868,-0.01392404565,-0.07031417475
+Nicotine (Vaping),High peer / High access,mu,NewA,0.3102075037,-0.006649553798,-0.05358956279
+Nicotine (Vaping),High peer / High access,mu,EndA,0.2915412156,-0.005945529185,-0.05098360769
+Nicotine (Vaping),High peer / High access,mu,MonthsA,8.105243893,-0.09034084639,-0.02786493768
+Nicotine (Vaping),High peer / High access,alpha,NewUse,0.3636677705,0.06574342195,0.4519469917
+Nicotine (Vaping),High peer / High access,alpha,EndActive,0.4950653868,0.0537799738,0.271580155
+Nicotine (Vaping),High peer / High access,alpha,NewA,0.3102075037,0.03298168463,0.2658034077
+Nicotine (Vaping),High peer / High access,alpha,EndA,0.2915412156,0.02858984196,0.2451612365
+Nicotine (Vaping),High peer / High access,alpha,MonthsA,8.105243893,0.5778337115,0.1782283541
+Nicotine (Vaping),High peer / High access,beta_U,NewUse,0.3636677705,0.04558691606,0.3133829813
+Nicotine (Vaping),High peer / High access,beta_U,EndActive,0.4950653868,0.03711656917,0.1874326612
+Nicotine (Vaping),High peer / High access,beta_U,NewA,0.3102075037,0.02357983554,0.1900327624
+Nicotine (Vaping),High peer / High access,beta_U,EndA,0.2915412156,0.0203487748,0.1744931223
+Nicotine (Vaping),High peer / High access,beta_U,MonthsA,8.105243893,0.4264139266,0.1315240887
+Nicotine (Vaping),High peer / High access,beta_A,NewUse,0.3636677705,0.02027546542,0.1393817865
+Nicotine (Vaping),High peer / High access,beta_A,EndActive,0.4950653868,0.01688554232,0.08526925317
+Nicotine (Vaping),High peer / High access,beta_A,NewA,0.3102075037,0.009013579662,0.07264153474
+Nicotine (Vaping),High peer / High access,beta_A,EndA,0.2915412156,0.00794468978,0.06812664346
+Nicotine (Vaping),High peer / High access,beta_A,MonthsA,8.105243893,0.138954746,0.04285952027
+Nicotine (Vaping),High peer / High access,gamma,NewUse,0.3636677705,-0.00416246852,-0.02861449967
+Nicotine (Vaping),High peer / High access,gamma,EndActive,0.4950653868,0.003380468592,0.01707081874
+Nicotine (Vaping),High peer / High access,gamma,NewA,0.3102075037,0.06813618182,0.5491177761
+Nicotine (Vaping),High peer / High access,gamma,EndA,0.2915412156,0.05812399821,0.4984200783
+Nicotine (Vaping),High peer / High access,gamma,MonthsA,8.105243893,1.736083529,0.535481582
+Nicotine (Vaping),High peer / High access,delta_1,NewUse,0.3636677705,-0.006564660147,-0.04512814083
+Nicotine (Vaping),High peer / High access,delta_1,EndActive,0.4950653868,-0.03002090363,-0.1516006998
+Nicotine (Vaping),High peer / High access,delta_1,NewA,0.3102075037,-0.01838056062,-0.1481311735
+Nicotine (Vaping),High peer / High access,delta_1,EndA,0.2915412156,-0.01619127884,-0.1388421085
+Nicotine (Vaping),High peer / High access,delta_1,MonthsA,8.105243893,-0.3331183226,-0.1027477788
+Nicotine (Vaping),High peer / High access,delta_2,NewUse,0.3636677705,-0.001106866144,-0.007609047554
+Nicotine (Vaping),High peer / High access,delta_2,EndActive,0.4950653868,-0.01529448876,-0.07723469045
+Nicotine (Vaping),High peer / High access,delta_2,NewA,0.3102075037,-0.0004275649654,-0.003445798057
+Nicotine (Vaping),High peer / High access,delta_2,EndA,0.2915412156,-0.02088878436,-0.1791237675
+Nicotine (Vaping),High peer / High access,delta_2,MonthsA,8.105243893,-0.3976019711,-0.1226372631
+Nicotine (Vaping),High peer / High access,rho,NewUse,0.3636677705,0.004242417433,0.02916410097
+Nicotine (Vaping),High peer / High access,rho,EndActive,0.4950653868,0.02903088172,0.1466012495
+Nicotine (Vaping),High peer / High access,rho,NewA,0.3102075037,0.01212755573,0.0977374466
+Nicotine (Vaping),High peer / High access,rho,EndA,0.2915412156,0.01297562527,0.1112675033
+Nicotine (Vaping),High peer / High access,rho,MonthsA,8.105243893,0.2206126787,0.06804628016
+Nicotine (Vaping),High peer / High access,susceptibility,NewUse,0.3636677705,0.05312599598,0.3652096796
+Nicotine (Vaping),High peer / High access,susceptibility,EndActive,0.4950653868,0.04330396329,0.2186779992
+Nicotine (Vaping),High peer / High access,susceptibility,NewA,0.3102075037,0.02730205815,0.2200306071
+Nicotine (Vaping),High peer / High access,susceptibility,EndA,0.2915412156,0.02357655122,0.2021716824
+Nicotine (Vaping),High peer / High access,susceptibility,MonthsA,8.105243893,0.4915240473,0.1516068035
+Nicotine (Vaping),High peer / High access,access,NewUse,0.3636677705,0,0
+Nicotine (Vaping),High peer / High access,access,EndActive,0.4950653868,-0.0143551422,-0.07249114252
+Nicotine (Vaping),High peer / High access,access,NewA,0.3102075037,0,0
+Nicotine (Vaping),High peer / High access,access,EndA,0.2915412156,-0.02050428077,-0.1758266042
+Nicotine (Vaping),High peer / High access,access,MonthsA,8.105243893,-0.3920701515,-0.120931016
+Marijuana,Low peer / Low access,mu,NewUse,0.2028888775,-0.005688216174,-0.07009029084
+Marijuana,Low peer / Low access,mu,EndActive,0.3692895206,-0.00380359561,-0.02574941474
+Marijuana,Low peer / Low access,mu,NewA,0.1123788553,-0.0006949890818,-0.0154608507
+Marijuana,Low peer / Low access,mu,EndA,0.1222600145,-0.0006062458988,-0.01239665113
+Marijuana,Low peer / Low access,mu,MonthsA,4.408494831,-0.009573245472,-0.00542886282
+Marijuana,Low peer / Low access,alpha,NewUse,0.2028888775,0.04768506336,0.5875761147
+Marijuana,Low peer / Low access,alpha,EndActive,0.3692895206,0.03013619324,0.2040146792
+Marijuana,Low peer / Low access,alpha,NewA,0.1123788553,0.006790363893,0.1510596427
+Marijuana,Low peer / Low access,alpha,EndA,0.1222600145,0.005769470813,0.1179754238
+Marijuana,Low peer / Low access,alpha,MonthsA,4.408494831,0.1104864209,0.06265541027
+Marijuana,Low peer / Low access,beta_U,NewUse,0.2028888775,0.02078669579,0.2561339986
+Marijuana,Low peer / Low access,beta_U,EndActive,0.3692895206,0.01253901603,0.0848860808
+Marijuana,Low peer / Low access,beta_U,NewA,0.1123788553,0.003277784468,0.07291817617
+Marijuana,Low peer / Low access,beta_U,EndA,0.1222600145,0.002745464498,0.05613986937
+Marijuana,Low peer / Low access,beta_U,MonthsA,4.408494831,0.05768171241,0.03271054783
+Marijuana,Low peer / Low access,beta_A,NewUse,0.2028888775,0.002038535815,0.02511887098
+Marijuana,Low peer / Low access,beta_A,EndActive,0.3692895206,0.001282661072,0.008683302666
+Marijuana,Low peer / Low access,beta_A,NewA,0.1123788553,0.0002918930142,0.006493503901
+Marijuana,Low peer / Low access,beta_A,EndA,0.1222600145,0.0002482995589,0.005077284668
+Marijuana,Low peer / Low access,beta_A,MonthsA,4.408494831,0.004716677327,0.00267476628
+Marijuana,Low peer / Low access,gamma,NewUse,0.2028888775,-0.001119953956,-0.01380009059
+Marijuana,Low peer / Low access,gamma,EndActive,0.3692895206,0.007937061225,0.05373196897
+Marijuana,Low peer / Low access,gamma,NewA,0.1123788553,0.03874535478,0.8619360526
+Marijuana,Low peer / Low access,gamma,EndA,0.1222600145,0.03102859264,0.6344795712
+Marijuana,Low peer / Low access,gamma,MonthsA,4.408494831,0.8906538202,0.5050781811
+Marijuana,Low peer / Low access,delta_1,NewUse,0.2028888775,-0.006031879621,-0.07432491734
+Marijuana,Low peer / Low access,delta_1,EndActive,0.3692895206,-0.06376081877,-0.4316451944
+Marijuana,Low peer / Low access,delta_1,NewA,0.1123788553,-0.01594953339,-0.3548161561
+Marijuana,Low peer / Low access,delta_1,EndA,0.1222600145,-0.01349902105,-0.2760309882
+Marijuana,Low peer / Low access,delta_1,MonthsA,4.408494831,-0.2767692858,-0.1569522572
+Marijuana,Low peer / Low access,delta_2,NewUse,0.2028888775,-0.0002139019939,-0.002635703796
+Marijuana,Low peer / Low access,delta_2,EndActive,0.3692895206,-0.01046092974,-0.07081794332
+Marijuana,Low peer / Low access,delta_2,NewA,0.1123788553,-2.611489984e-05,-0.000580956706
+Marijuana,Low peer / Low access,delta_2,EndA,0.1222600145,-0.01338800765,-0.2737609614
+Marijuana,Low peer / Low access,delta_2,MonthsA,4.408494831,-0.2930755143,-0.166199307
+Marijuana,Low peer / Low access,rho,NewUse,0.2028888775,0.002013998062,0.02481651639
+Marijuana,Low peer / Low access,rho,EndActive,0.3692895206,0.03730134107,0.2525209828
+Marijuana,Low peer / Low access,rho,NewA,0.1123788553,0.005792911275,0.1288701344
+Marijuana,Low peer / Low access,rho,EndA,0.1222600145,0.005434304993,0.1111218785
+Marijuana,Low peer / Low access,rho,MonthsA,4.408494831,0.08225880968,0.04664789959
+Marijuana,Low peer / Low access,susceptibility,NewUse,0.2028888775,0.02036082454,0.2508864062
+Marijuana,Low peer / Low access,susceptibility,EndActive,0.3692895206,0.01217580308,0.08242721766
+Marijuana,Low peer / Low access,susceptibility,NewA,0.1123788553,0.003267754951,0.07269505776
+Marijuana,Low peer / Low access,susceptibility,EndA,0.1222600145,0.002730426006,0.05583235895
+Marijuana,Low peer / Low access,susceptibility,MonthsA,4.408494831,0.05823607561,0.03302491998
+Marijuana,Low peer / Low access,access,NewUse,0.2028888775,0,0
+Marijuana,Low peer / Low access,access,EndActive,0.3692895206,-0.01031804774,-0.06985066702
+Marijuana,Low peer / Low access,access,NewA,0.1123788553,0,0
+Marijuana,Low peer / Low access,access,EndA,0.1222600145,-0.01336516341,-0.2732938373
+Marijuana,Low peer / Low access,access,MonthsA,4.408494831,-0.2927200308,-0.1659977169
+Marijuana,Low peer / High access,mu,NewUse,0.2028888775,-0.005688216174,-0.07009029084
+Marijuana,Low peer / High access,mu,EndActive,0.354075592,-0.00376109069,-0.02655570431
+Marijuana,Low peer / High access,mu,NewA,0.1123788553,-0.0006949890818,-0.0154608507
+Marijuana,Low peer / High access,mu,EndA,0.1024207112,-0.0005559910136,-0.01357125446
+Marijuana,Low peer / High access,mu,MonthsA,3.958278635,-0.008998817895,-0.005683542472
+Marijuana,Low peer / High access,alpha,NewUse,0.2028888775,0.04768506336,0.5875761147
+Marijuana,Low peer / High access,alpha,EndActive,0.354075592,0.02967000783,0.2094892199
+Marijuana,Low peer / High access,alpha,NewA,0.1123788553,0.006790363893,0.1510596427
+Marijuana,Low peer / High access,alpha,EndA,0.1024207112,0.005206528959,0.1270868191
+Marijuana,Low peer / High access,alpha,MonthsA,3.958278635,0.1028836481,0.06498004408
+Marijuana,Low peer / High access,beta_U,NewUse,0.2028888775,0.02078669579,0.2561339986
+Marijuana,Low peer / High access,beta_U,EndActive,0.354075592,0.01230061843,0.08685022852
+Marijuana,Low peer / High access,beta_U,NewA,0.1123788553,0.003277784468,0.07291817617
+Marijuana,Low peer / High access,beta_U,EndA,0.1024207112,0.002455026277,0.05992504462
+Marijuana,Low peer / High access,beta_U,MonthsA,3.958278635,0.05351494386,0.03379937897
+Marijuana,Low peer / High access,beta_A,NewUse,0.2028888775,0.002038535815,0.02511887098
+Marijuana,Low peer / High access,beta_A,EndActive,0.354075592,0.00126268716,0.008915378443
+Marijuana,Low peer / High access,beta_A,NewA,0.1123788553,0.0002918930142,0.006493503901
+Marijuana,Low peer / High access,beta_A,EndA,0.1024207112,0.0002242140158,0.005472868062
+Marijuana,Low peer / High access,beta_A,MonthsA,3.958278635,0.004395135212,0.00277591323
+Marijuana,Low peer / High access,gamma,NewUse,0.2028888775,-0.001119953956,-0.01380009059
+Marijuana,Low peer / High access,gamma,EndActive,0.354075592,0.004610102399,0.03255026965
+Marijuana,Low peer / High access,gamma,NewA,0.1123788553,0.03874535478,0.8619360526
+Marijuana,Low peer / High access,gamma,EndA,0.1024207112,0.02700081777,0.659066351
+Marijuana,Low peer / High access,gamma,MonthsA,3.958278635,0.8150394003,0.5147688399
+Marijuana,Low peer / High access,delta_1,NewUse,0.2028888775,-0.006031879621,-0.07432491734
+Marijuana,Low peer / High access,delta_1,EndActive,0.354075592,-0.06318202333,-0.4461054698
+Marijuana,Low peer / High access,delta_1,NewA,0.1123788553,-0.01594953339,-0.3548161561
+Marijuana,Low peer / High access,delta_1,EndA,0.1024207112,-0.01215259792,-0.2966342883
+Marijuana,Low peer / High access,delta_1,MonthsA,3.958278635,-0.2575870141,-0.1626887833
+Marijuana,Low peer / High access,delta_2,NewUse,0.2028888775,-0.0002139019939,-0.002635703796
+Marijuana,Low peer / High access,delta_2,EndActive,0.354075592,-0.01359080514,-0.09595977137
+Marijuana,Low peer / High access,delta_2,NewA,0.1123788553,-2.611489984e-05,-0.000580956706
+Marijuana,Low peer / High access,delta_2,EndA,0.1024207112,-0.01768296749,-0.4316257735
+Marijuana,Low peer / High access,delta_2,MonthsA,3.958278635,-0.4159316224,-0.2626972864
+Marijuana,Low peer / High access,rho,NewUse,0.2028888775,0.002013998062,0.02481651639
+Marijuana,Low peer / High access,rho,EndActive,0.354075592,0.03856649111,0.2723040784
+Marijuana,Low peer / High access,rho,NewA,0.1123788553,0.005792911275,0.1288701344
+Marijuana,Low peer / High access,rho,EndA,0.1024207112,0.00518860023,0.1266491945
+Marijuana,Low peer / High access,rho,MonthsA,3.958278635,0.07984871457,0.05043146398
+Marijuana,Low peer / High access,susceptibility,NewUse,0.2028888775,0.02036082454,0.2508864062
+Marijuana,Low peer / High access,susceptibility,EndActive,0.354075592,0.01193591219,0.08427516931
+Marijuana,Low peer / High access,susceptibility,NewA,0.1123788553,0.003267754951,0.07269505776
+Marijuana,Low peer / High access,susceptibility,EndA,0.1024207112,0.002437752725,0.05950341234
+Marijuana,Low peer / High access,susceptibility,MonthsA,3.958278635,0.05399750106,0.03410415615
+Marijuana,Low peer / High access,access,NewUse,0.2028888775,0,0
+Marijuana,Low peer / High access,access,EndActive,0.354075592,-0.01344948856,-0.09496198595
+Marijuana,Low peer / High access,access,NewA,0.1123788553,0,0
+Marijuana,Low peer / High access,access,EndA,0.1024207112,-0.01766197114,-0.4311132711
+Marijuana,Low peer / High access,access,MonthsA,3.958278635,-0.4155969725,-0.2624859256
+Marijuana,High peer / Low access,mu,NewUse,0.2352464445,-0.00861090135,-0.09150936765
+Marijuana,High peer / Low access,mu,EndActive,0.3885107216,-0.005710305038,-0.03674483561
+Marijuana,High peer / Low access,mu,NewA,0.1176398604,-0.001073996111,-0.02282381388
+Marijuana,High peer / Low access,mu,EndA,0.1266486218,-0.0009348277704,-0.01845317694
+Marijuana,High peer / Low access,mu,MonthsA,4.503058007,-0.01501553937,-0.008336301322
+Marijuana,High peer / Low access,alpha,NewUse,0.2352464445,0.0456302899,0.4849200803
+Marijuana,High peer / Low access,alpha,EndActive,0.3885107216,0.02865917339,0.1844168758
+Marijuana,High peer / Low access,alpha,NewA,0.1176398604,0.006585417624,0.1399486875
+Marijuana,High peer / Low access,alpha,EndA,0.1266486218,0.005586929624,0.1102840589
+Marijuana,High peer / Low access,alpha,MonthsA,4.503058007,0.108073716,0.06000017977
+Marijuana,High peer / Low access,beta_U,NewUse,0.2352464445,0.03147618695,0.3345022601
+Marijuana,High peer / Low access,beta_U,EndActive,0.3885107216,0.01873773657,0.1205741279
+Marijuana,High peer / Low access,beta_U,NewA,0.1176398604,0.005094320099,0.1082609262
+Marijuana,High peer / Low access,beta_U,EndA,0.1266486218,0.004252833443,0.08394946157
+Marijuana,High peer / Low access,beta_U,MonthsA,4.503058007,0.09120614383,0.05063567007
+Marijuana,High peer / Low access,beta_A,NewUse,0.2352464445,0.003087069534,0.03280676081
+Marijuana,High peer / Low access,beta_A,EndActive,0.3885107216,0.00192105571,0.01236166471
+Marijuana,High peer / Low access,beta_A,NewA,0.1176398604,0.0004527375494,0.009621261616
+Marijuana,High peer / Low access,beta_A,EndA,0.1266486218,0.0003840034043,0.007580094417
+Marijuana,High peer / Low access,beta_A,MonthsA,4.503058007,0.00743858016,0.00412973814
+Marijuana,High peer / Low access,gamma,NewUse,0.2352464445,-0.001695772157,-0.01802123047
+Marijuana,High peer / Low access,gamma,EndActive,0.3885107216,0.007946049016,0.05113146546
+Marijuana,High peer / Low access,gamma,NewA,0.1176398604,0.0405306953,0.8613299768
+Marijuana,High peer / Low access,gamma,EndA,0.1266486218,0.03251006191,0.6417373805
+Marijuana,High peer / Low access,gamma,MonthsA,4.503058007,0.9241878549,0.5130890239
+Marijuana,High peer / Low access,delta_1,NewUse,0.2352464445,-0.009130689268,-0.09703323347
+Marijuana,High peer / Low access,delta_1,EndActive,0.3885107216,-0.06901914102,-0.4441263599
+Marijuana,High peer / Low access,delta_1,NewA,0.1176398604,-0.01701935769,-0.3616834811
+Marijuana,High peer / Low access,delta_1,EndA,0.1266486218,-0.01442618312,-0.2847678664
+Marijuana,High peer / Low access,delta_1,MonthsA,4.503058007,-0.2922733925,-0.1622638394
+Marijuana,High peer / Low access,delta_2,NewUse,0.2352464445,-0.0003238733812,-0.003441852032
+Marijuana,High peer / Low access,delta_2,EndActive,0.3885107216,-0.01078587081,-0.06940523268
+Marijuana,High peer / Low access,delta_2,NewA,0.1176398604,-4.035109564e-05,-0.0008575132505
+Marijuana,High peer / Low access,delta_2,EndA,0.1266486218,-0.0137086638,-0.270604283
+Marijuana,High peer / Low access,delta_2,MonthsA,4.503058007,-0.2976771551,-0.165263891
+Marijuana,High peer / Low access,rho,NewUse,0.2352464445,0.003049432872,0.03240679024
+Marijuana,High peer / Low access,rho,EndActive,0.3885107216,0.03940369897,0.2535560589
+Marijuana,High peer / Low access,rho,NewA,0.1176398604,0.006077567426,0.1291562104
+Marijuana,High peer / Low access,rho,EndA,0.1266486218,0.005693455073,0.1123868344
+Marijuana,High peer / Low access,rho,MonthsA,4.503058007,0.08553174278,0.04748536585
+Marijuana,High peer / Low access,susceptibility,NewUse,0.2352464445,0.03084479507,0.327792362
+Marijuana,High peer / Low access,susceptibility,EndActive,0.3885107216,0.01819664898,0.1170923218
+Marijuana,High peer / Low access,susceptibility,NewA,0.1176398604,0.005081711194,0.1079929706
+Marijuana,High peer / Low access,susceptibility,EndA,0.1266486218,0.004231867049,0.08353559221
+Marijuana,High peer / Low access,susceptibility,MonthsA,4.503058007,0.09213039091,0.05114879198
+Marijuana,High peer / Low access,access,NewUse,0.2352464445,0,0
+Marijuana,High peer / Low access,access,EndActive,0.3885107216,-0.01057130333,-0.06802452768
+Marijuana,High peer / Low access,access,NewA,0.1176398604,0,0
+Marijuana,High peer / Low access,access,EndA,0.1266486218,-0.01367343959,-0.2699089694
+Marijuana,High peer / Low access,access,MonthsA,4.503058007,-0.2971198242,-0.164954473
+Marijuana,High peer / High access,mu,NewUse,0.2352464445,-0.00861090135,-0.09150936765
+Marijuana,High peer / High access,mu,EndActive,0.3729081018,-0.00564385563,-0.03783677267
+Marijuana,High peer / High access,mu,NewA,0.1176398604,-0.001073996111,-0.02282381388
+Marijuana,High peer / High access,mu,EndA,0.1063346629,-0.0008561475994,-0.02012861037
+Marijuana,High peer / High access,mu,MonthsA,4.045925861,-0.01410623188,-0.008716318811
+Marijuana,High peer / High access,alpha,NewUse,0.2352464445,0.0456302899,0.4849200803
+Marijuana,High peer / High access,alpha,EndActive,0.3729081018,0.02820406974,0.1890819052
+Marijuana,High peer / High access,alpha,NewA,0.1176398604,0.006585417624,0.1399486875
+Marijuana,High peer / High access,alpha,EndA,0.1063346629,0.00503689312,0.1184207713
+Marijuana,High peer / High access,alpha,MonthsA,4.045925861,0.1006018256,0.06216242527
+Marijuana,High peer / High access,beta_U,NewUse,0.2352464445,0.03147618695,0.3345022601
+Marijuana,High peer / High access,beta_U,EndActive,0.3729081018,0.01836241703,0.1231028298
+Marijuana,High peer / High access,beta_U,NewA,0.1176398604,0.005094320099,0.1082609262
+Marijuana,High peer / High access,beta_U,EndA,0.1063346629,0.003794727077,0.0892166057
+Marijuana,High peer / High access,beta_U,MonthsA,4.045925861,0.08455287493,0.05224568976
+Marijuana,High peer / High access,beta_A,NewUse,0.2352464445,0.003087069534,0.03280676081
+Marijuana,High peer / High access,beta_A,EndActive,0.3729081018,0.001889683601,0.01266856091
+Marijuana,High peer / High access,beta_A,NewA,0.1176398604,0.0004527375494,0.009621261616
+Marijuana,High peer / High access,beta_A,EndA,0.1063346629,0.0003461063504,0.008137194895
+Marijuana,High peer / High access,beta_A,MonthsA,4.045925861,0.006926451264,0.004279892602
+Marijuana,High peer / High access,gamma,NewUse,0.2352464445,-0.001695772157,-0.01802123047
+Marijuana,High peer / High access,gamma,EndActive,0.3729081018,0.004482941819,0.0300539315
+Marijuana,High peer / High access,gamma,NewA,0.1176398604,0.0405306953,0.8613299768
+Marijuana,High peer / High access,gamma,EndA,0.1063346629,0.02831770386,0.6657684118
+Marijuana,High peer / High access,gamma,MonthsA,4.045925861,0.8460878707,0.5228023818
+Marijuana,High peer / High access,delta_1,NewUse,0.2352464445,-0.009130689268,-0.09703323347
+Marijuana,High peer / High access,delta_1,EndActive,0.3729081018,-0.06838023578,-0.4584255173
+Marijuana,High peer / High access,delta_1,NewA,0.1176398604,-0.01701935769,-0.3616834811
+Marijuana,High peer / High access,delta_1,EndA,0.1063346629,-0.01299936165,-0.3056238036
+Marijuana,High peer / High access,delta_1,MonthsA,4.045925861,-0.2721379111,-0.1681555226
+Marijuana,High peer / High access,delta_2,NewUse,0.2352464445,-0.0003238733812,-0.003441852032
+Marijuana,High peer / High access,delta_2,EndActive,0.3729081018,-0.01401954634,-0.09398794418
+Marijuana,High peer / High access,delta_2,NewA,0.1176398604,-4.035109564e-05,-0.0008575132505
+Marijuana,High peer / High access,delta_2,EndA,0.1063346629,-0.0181328423,-0.4263154131
+Marijuana,High peer / High access,delta_2,MonthsA,4.045925861,-0.4226457198,-0.2611551313
+Marijuana,High peer / High access,rho,NewUse,0.2352464445,0.003049432872,0.03240679024
+Marijuana,High peer / High access,rho,EndActive,0.3729081018,0.0406848244,0.2727536905
+Marijuana,High peer / High access,rho,NewA,0.1176398604,0.006077567426,0.1291562104
+Marijuana,High peer / High access,rho,EndA,0.1063346629,0.005432618647,0.1277245467
+Marijuana,High peer / High access,rho,MonthsA,4.045925861,0.08297547609,0.05127100628
+Marijuana,High peer / High access,susceptibility,NewUse,0.2352464445,0.03084479507,0.327792362
+Marijuana,High peer / High access,susceptibility,EndActive,0.3729081018,0.01781878282,0.1194582709
+Marijuana,High peer / High access,susceptibility,NewA,0.1176398604,0.005081711194,0.1079929706
+Marijuana,High peer / High access,susceptibility,EndA,0.1063346629,0.003769996778,0.0886351796
+Marijuana,High peer / High access,susceptibility,MonthsA,4.045925861,0.08535957371,0.0527441534
+Marijuana,High peer / High access,access,NewUse,0.2352464445,0,0
+Marijuana,High peer / High access,access,EndActive,0.3729081018,-0.01380742517,-0.09256587018
+Marijuana,High peer / High access,access,NewA,0.1176398604,0,0
+Marijuana,High peer / High access,access,EndA,0.1063346629,-0.01810050997,-0.4255552582
+Marijuana,High peer / High access,access,MonthsA,4.045925861,-0.4221213489,-0.2608311196
+Unprescribed Opioids,Low peer / Low access,mu,NewUse,0.1594108764,-0.004130073774,-0.06477089058
+Unprescribed Opioids,Low peer / Low access,mu,EndActive,0.1886655299,-0.003781642643,-0.05011040763
+Unprescribed Opioids,Low peer / Low access,mu,NewA,0.1142576578,-0.001668072192,-0.03649803925
+Unprescribed Opioids,Low peer / Low access,mu,EndA,0.1169829917,-0.001609385372,-0.03439357612
+Unprescribed Opioids,Low peer / Low access,mu,MonthsA,2.776675441,-0.02038245026,-0.01835148787
+Unprescribed Opioids,Low peer / Low access,alpha,NewUse,0.1594108764,0.05268922545,0.8263116456
+Unprescribed Opioids,Low peer / Low access,alpha,EndActive,0.1886655299,0.04755796126,0.6301887961
+Unprescribed Opioids,Low peer / Low access,alpha,NewA,0.1142576578,0.02801692914,0.6130208182
+Unprescribed Opioids,Low peer / Low access,alpha,EndA,0.1169829917,0.02667291487,0.5700169419
+Unprescribed Opioids,Low peer / Low access,alpha,MonthsA,2.776675441,0.486225253,0.4377764555
+Unprescribed Opioids,Low peer / Low access,beta_U,NewUse,0.1594108764,0.01065354832,0.1670768733
+Unprescribed Opioids,Low peer / Low access,beta_U,EndActive,0.1886655299,0.009644171372,0.1277945603
+Unprescribed Opioids,Low peer / Low access,beta_U,NewA,0.1142576578,0.005357798368,0.1172306188
+Unprescribed Opioids,Low peer / Low access,beta_U,EndA,0.1169829917,0.005115007267,0.1093109176
+Unprescribed Opioids,Low peer / Low access,beta_U,MonthsA,2.776675441,0.08718729986,0.07849972181
+Unprescribed Opioids,Low peer / Low access,beta_A,NewUse,0.1594108764,0.004991483849,0.07828016445
+Unprescribed Opioids,Low peer / Low access,beta_A,EndActive,0.1886655299,0.004550111033,0.06029335401
+Unprescribed Opioids,Low peer / Low access,beta_A,NewA,0.1142576578,0.002205242166,0.04825151786
+Unprescribed Opioids,Low peer / Low access,beta_A,EndA,0.1169829917,0.002118147159,0.04526613503
+Unprescribed Opioids,Low peer / Low access,beta_A,MonthsA,2.776675441,0.03074670977,0.02768302456
+Unprescribed Opioids,Low peer / Low access,gamma,NewUse,0.1594108764,-0.001367256153,-0.02144232852
+Unprescribed Opioids,Low peer / Low access,gamma,EndActive,0.1886655299,0.001320069394,0.017492191
+Unprescribed Opioids,Low peer / Low access,gamma,NewA,0.1142576578,0.02304339391,0.5041980197
+Unprescribed Opioids,Low peer / Low access,gamma,EndA,0.1169829917,0.02191682473,0.4683763086
+Unprescribed Opioids,Low peer / Low access,gamma,MonthsA,2.776675441,0.5773568558,0.5198274592
+Unprescribed Opioids,Low peer / Low access,delta_1,NewUse,0.1594108764,-0.001025967232,-0.01608998168
+Unprescribed Opioids,Low peer / Low access,delta_1,EndActive,0.1886655299,-0.006511980937,-0.08629001997
+Unprescribed Opioids,Low peer / Low access,delta_1,NewA,0.1142576578,-0.004004282493,-0.08761518858
+Unprescribed Opioids,Low peer / Low access,delta_1,EndA,0.1169829917,-0.00383924598,-0.08204709772
+Unprescribed Opioids,Low peer / Low access,delta_1,MonthsA,2.776675441,-0.07295494923,-0.06568552104
+Unprescribed Opioids,Low peer / Low access,delta_2,NewUse,0.1594108764,-0.0001437618103,-0.002254579699
+Unprescribed Opioids,Low peer / Low access,delta_2,EndActive,0.1886655299,-0.00202466475,-0.02682875816
+Unprescribed Opioids,Low peer / Low access,delta_2,NewA,0.1142576578,-5.769754233e-05,-0.001262443661
+Unprescribed Opioids,Low peer / Low access,delta_2,EndA,0.1169829917,-0.002833651259,-0.06055690698
+Unprescribed Opioids,Low peer / Low access,delta_2,MonthsA,2.776675441,-0.04847878227,-0.04364822547
+Unprescribed Opioids,Low peer / Low access,rho,NewUse,0.1594108764,0.0006687060003,0.01048714516
+Unprescribed Opioids,Low peer / Low access,rho,EndActive,0.1886655299,0.00564169927,0.07475794961
+Unprescribed Opioids,Low peer / Low access,rho,NewA,0.1142576578,0.002678726897,0.05861153967
+Unprescribed Opioids,Low peer / Low access,rho,EndA,0.1169829917,0.002920284237,0.06240830813
+Unprescribed Opioids,Low peer / Low access,rho,MonthsA,2.776675441,0.04874262581,0.04388577892
+Unprescribed Opioids,Low peer / Low access,susceptibility,NewUse,0.1594108764,0.01303519091,0.2044275649
+Unprescribed Opioids,Low peer / Low access,susceptibility,EndActive,0.1886655299,0.01180779044,0.156464597
+Unprescribed Opioids,Low peer / Low access,susceptibility,NewA,0.1142576578,0.006485656814,0.1419085806
+Unprescribed Opioids,Low peer / Low access,susceptibility,EndA,0.1169829917,0.00619445915,0.1323794823
+Unprescribed Opioids,Low peer / Low access,susceptibility,MonthsA,2.776675441,0.1044725208,0.09406259669
+Unprescribed Opioids,Low peer / Low access,access,NewUse,0.1594108764,0,0
+Unprescribed Opioids,Low peer / Low access,access,EndActive,0.1886655299,-0.001892995759,-0.0250840172
+Unprescribed Opioids,Low peer / Low access,access,NewA,0.1142576578,0,0
+Unprescribed Opioids,Low peer / Low access,access,EndA,0.1169829917,-0.00277795719,-0.05936668976
+Unprescribed Opioids,Low peer / Low access,access,MonthsA,2.776675441,-0.04778227497,-0.04302112004
+Unprescribed Opioids,Low peer / High access,mu,NewUse,0.1594108764,-0.004130073774,-0.06477089058
+Unprescribed Opioids,Low peer / High access,mu,EndActive,0.1856100563,-0.003753404719,-0.05055497524
+Unprescribed Opioids,Low peer / High access,mu,NewA,0.1142576578,-0.001668072192,-0.03649803925
+Unprescribed Opioids,Low peer / High access,mu,EndA,0.1124915187,-0.001572062931,-0.03493736571
+Unprescribed Opioids,Low peer / High access,mu,MonthsA,2.698849589,-0.02001520037,-0.01854049264
+Unprescribed Opioids,Low peer / High access,alpha,NewUse,0.1594108764,0.05268922545,0.8263116456
+Unprescribed Opioids,Low peer / High access,alpha,EndActive,0.1856100563,0.04695589339,0.6324535202
+Unprescribed Opioids,Low peer / High access,alpha,NewA,0.1142576578,0.02801692914,0.6130208182
+Unprescribed Opioids,Low peer / High access,alpha,EndA,0.1124915187,0.02583014886,0.5740465851
+Unprescribed Opioids,Low peer / High access,alpha,MonthsA,2.698849589,0.4750963503,0.4400915415
+Unprescribed Opioids,Low peer / High access,beta_U,NewUse,0.1594108764,0.01065354832,0.1670768733
+Unprescribed Opioids,Low peer / High access,beta_U,EndActive,0.1856100563,0.00953400131,0.128414396
+Unprescribed Opioids,Low peer / High access,beta_U,NewA,0.1142576578,0.005357798368,0.1172306188
+Unprescribed Opioids,Low peer / High access,beta_U,EndA,0.1124915187,0.004962376223,0.1102833414
+Unprescribed Opioids,Low peer / High access,beta_U,MonthsA,2.698849589,0.08526587743,0.07898353968
+Unprescribed Opioids,Low peer / High access,beta_A,NewUse,0.1594108764,0.004991483849,0.07828016445
+Unprescribed Opioids,Low peer / High access,beta_A,EndActive,0.1856100563,0.004509361525,0.06073703138
+Unprescribed Opioids,Low peer / High access,beta_A,NewA,0.1142576578,0.002205242166,0.04825151786
+Unprescribed Opioids,Low peer / High access,beta_A,EndA,0.1124915187,0.00206306677,0.04584938479
+Unprescribed Opioids,Low peer / High access,beta_A,MonthsA,2.698849589,0.03013176983,0.02791167944
+Unprescribed Opioids,Low peer / High access,gamma,NewUse,0.1594108764,-0.001367256153,-0.02144232852
+Unprescribed Opioids,Low peer / High access,gamma,EndActive,0.1856100563,0.0007069421228,0.00952187259
+Unprescribed Opioids,Low peer / High access,gamma,NewA,0.1142576578,0.02304339391,0.5041980197
+Unprescribed Opioids,Low peer / High access,gamma,EndA,0.1124915187,0.02121489798,0.4714777218
+Unprescribed Opioids,Low peer / High access,gamma,MonthsA,2.698849589,0.5636703088,0.5221394249
+Unprescribed Opioids,Low peer / High access,delta_1,NewUse,0.1594108764,-0.001025967232,-0.01608998168
+Unprescribed Opioids,Low peer / High access,delta_1,EndActive,0.1856100563,-0.006486068415,-0.08736148981
+Unprescribed Opioids,Low peer / High access,delta_1,NewA,0.1142576578,-0.004004282493,-0.08761518858
+Unprescribed Opioids,Low peer / High access,delta_1,EndA,0.1124915187,-0.003735191557,-0.08301051493
+Unprescribed Opioids,Low peer / High access,delta_1,MonthsA,2.698849589,-0.07147049234,-0.06620459013
+Unprescribed Opioids,Low peer / High access,delta_2,NewUse,0.1594108764,-0.0001437618103,-0.002254579699
+Unprescribed Opioids,Low peer / High access,delta_2,EndActive,0.1856100563,-0.00308994906,-0.04161882608
+Unprescribed Opioids,Low peer / High access,delta_2,NewA,0.1142576578,-5.769754233e-05,-0.001262443661
+Unprescribed Opioids,Low peer / High access,delta_2,EndA,0.1124915187,-0.004411819045,-0.09804781498
+Unprescribed Opioids,Low peer / High access,delta_2,MonthsA,2.698849589,-0.07674394482,-0.07108949786
+Unprescribed Opioids,Low peer / High access,rho,NewUse,0.1594108764,0.0006687060003,0.01048714516
+Unprescribed Opioids,Low peer / High access,rho,EndActive,0.1856100563,0.006148429712,0.0828138011
+Unprescribed Opioids,Low peer / High access,rho,NewA,0.1142576578,0.002678726897,0.05861153967
+Unprescribed Opioids,Low peer / High access,rho,EndA,0.1124915187,0.003059957634,0.06800418532
+Unprescribed Opioids,Low peer / High access,rho,MonthsA,2.698849589,0.05035927613,0.04664883543
+Unprescribed Opioids,Low peer / High access,susceptibility,NewUse,0.1594108764,0.01303519091,0.2044275649
+Unprescribed Opioids,Low peer / High access,susceptibility,EndActive,0.1856100563,0.01167541365,0.1572572882
+Unprescribed Opioids,Low peer / High access,susceptibility,NewA,0.1142576578,0.006485656814,0.1419085806
+Unprescribed Opioids,Low peer / High access,susceptibility,EndA,0.1124915187,0.006011334713,0.1335952875
+Unprescribed Opioids,Low peer / High access,susceptibility,MonthsA,2.698849589,0.1021820363,0.09465332627
+Unprescribed Opioids,Low peer / High access,access,NewUse,0.1594108764,0,0
+Unprescribed Opioids,Low peer / High access,access,EndActive,0.1856100563,-0.002959244849,-0.03985835828
+Unprescribed Opioids,Low peer / High access,access,NewA,0.1142576578,0,0
+Unprescribed Opioids,Low peer / High access,access,EndA,0.1124915187,-0.004357397591,-0.09683835815
+Unprescribed Opioids,Low peer / High access,access,MonthsA,2.698849589,-0.07605981839,-0.07045577745
+Unprescribed Opioids,High peer / Low access,mu,NewUse,0.1808465228,-0.00670060964,-0.09262840029
+Unprescribed Opioids,High peer / Low access,mu,EndActive,0.2080780631,-0.006132776509,-0.07368360241
+Unprescribed Opioids,High peer / Low access,mu,NewA,0.1249635927,-0.002723814985,-0.05449217102
+Unprescribed Opioids,High peer / Low access,mu,EndA,0.1272068088,-0.00262747475,-0.05163785602
+Unprescribed Opioids,High peer / Low access,mu,MonthsA,2.949693712,-0.0334735958,-0.02837039967
+Unprescribed Opioids,High peer / Low access,alpha,NewUse,0.1808465228,0.05617172243,0.7765109548
+Unprescribed Opioids,High peer / Low access,alpha,EndActive,0.2080780631,0.05071505899,0.6093273148
+Unprescribed Opioids,High peer / Low access,alpha,NewA,0.1249635927,0.02966370861,0.5934470187
+Unprescribed Opioids,High peer / Low access,alpha,EndA,0.1272068088,0.02825309923,0.555259178
+Unprescribed Opioids,High peer / Low access,alpha,MonthsA,2.949693712,0.5096475768,0.4319495738
+Unprescribed Opioids,High peer / Low access,beta_U,NewUse,0.1808465228,0.01728276248,0.2389147744
+Unprescribed Opioids,High peer / Low access,beta_U,EndActive,0.2080780631,0.01563753872,0.1878806743
+Unprescribed Opioids,High peer / Low access,beta_U,NewA,0.1249635927,0.008759110892,0.1752332561
+Unprescribed Opioids,High peer / Low access,beta_U,EndA,0.1272068088,0.008359795129,0.1642953551
+Unprescribed Opioids,High peer / Low access,beta_U,MonthsA,2.949693712,0.1434790966,0.1216050806
+Unprescribed Opioids,High peer / Low access,beta_A,NewUse,0.1808465228,0.008098564156,0.1119535509
+Unprescribed Opioids,High peer / Low access,beta_A,EndActive,0.2080780631,0.007379172457,0.08865870273
+Unprescribed Opioids,High peer / Low access,beta_A,NewA,0.1249635927,0.003602968758,0.0720803692
+Unprescribed Opioids,High peer / Low access,beta_A,EndA,0.1272068088,0.003459858371,0.06799672133
+Unprescribed Opioids,High peer / Low access,beta_A,MonthsA,2.949693712,0.05054724833,0.04284109916
+Unprescribed Opioids,High peer / Low access,gamma,NewUse,0.1808465228,-0.002218279448,-0.03066522118
+Unprescribed Opioids,High peer / Low access,gamma,EndActive,0.2080780631,0.0007801112867,0.009372819928
+Unprescribed Opioids,High peer / Low access,gamma,NewA,0.1249635927,0.02516366267,0.5034198789
+Unprescribed Opioids,High peer / Low access,gamma,EndA,0.1272068088,0.02394131157,0.4705194596
+Unprescribed Opioids,High peer / Low access,gamma,MonthsA,2.949693712,0.6187150308,0.5243892173
+Unprescribed Opioids,High peer / Low access,delta_1,NewUse,0.1808465228,-0.001664616568,-0.0230114539
+Unprescribed Opioids,High peer / Low access,delta_1,EndActive,0.2080780631,-0.007703758446,-0.09255851302
+Unprescribed Opioids,High peer / Low access,delta_1,NewA,0.1249635927,-0.004618835058,-0.09240361453
+Unprescribed Opioids,High peer / Low access,delta_1,EndA,0.1272068088,-0.004430292183,-0.08706869204
+Unprescribed Opioids,High peer / Low access,delta_1,MonthsA,2.949693712,-0.08168809189,-0.06923438487
+Unprescribed Opioids,High peer / Low access,delta_2,NewUse,0.1808465228,-0.000233257913,-0.003224528586
+Unprescribed Opioids,High peer / Low access,delta_2,EndActive,0.2080780631,-0.002241208606,-0.02692749745
+Unprescribed Opioids,High peer / Low access,delta_2,NewA,0.1249635927,-9.421532389e-05,-0.001884855458
+Unprescribed Opioids,High peer / Low access,delta_2,EndA,0.1272068088,-0.003055044239,-0.0600408946
+Unprescribed Opioids,High peer / Low access,delta_2,MonthsA,2.949693712,-0.05124703523,-0.04343420048
+Unprescribed Opioids,High peer / Low access,rho,NewUse,0.1808465228,0.001085005168,0.01499897747
+Unprescribed Opioids,High peer / Low access,rho,EndActive,0.2080780631,0.006410722104,0.07702304135
+Unprescribed Opioids,High peer / Low access,rho,NewA,0.1249635927,0.003003869369,0.06009489055
+Unprescribed Opioids,High peer / Low access,rho,EndA,0.1272068088,0.003250569934,0.06388356813
+Unprescribed Opioids,High peer / Low access,rho,MonthsA,2.949693712,0.05290517198,0.04483954703
+Unprescribed Opioids,High peer / Low access,susceptibility,NewUse,0.1808465228,0.02114935319,0.2923660469
+Unprescribed Opioids,High peer / Low access,susceptibility,EndActive,0.2080780631,0.01914857342,0.2300647787
+Unprescribed Opioids,High peer / Low access,susceptibility,NewA,0.1249635927,0.0106033823,0.2121294306
+Unprescribed Opioids,High peer / Low access,susceptibility,EndA,0.1272068088,0.01012445403,0.1989762602
+Unprescribed Opioids,High peer / Low access,susceptibility,MonthsA,2.949693712,0.1719230842,0.1457126578
+Unprescribed Opioids,High peer / Low access,access,NewUse,0.1808465228,0,0
+Unprescribed Opioids,High peer / Low access,access,EndActive,0.2080780631,-0.002027659121,-0.02436175984
+Unprescribed Opioids,High peer / Low access,access,NewA,0.1249635927,0,0
+Unprescribed Opioids,High peer / Low access,access,EndA,0.1272068088,-0.002964117621,-0.05825391049
+Unprescribed Opioids,High peer / Low access,access,MonthsA,2.949693712,-0.05010325723,-0.04246479644
+Unprescribed Opioids,High peer / High access,mu,NewUse,0.1808465228,-0.00670060964,-0.09262840029
+Unprescribed Opioids,High peer / High access,mu,EndActive,0.2048035454,-0.006086464283,-0.07429637352
+Unprescribed Opioids,High peer / High access,mu,NewA,0.1249635927,-0.002723814985,-0.05449217102
+Unprescribed Opioids,High peer / High access,mu,EndA,0.1224121799,-0.002566216236,-0.05240933209
+Unprescribed Opioids,High peer / High access,mu,MonthsA,2.868068504,-0.03286855868,-0.02865043027
+Unprescribed Opioids,High peer / High access,alpha,NewUse,0.1808465228,0.05617172243,0.7765109548
+Unprescribed Opioids,High peer / High access,alpha,EndActive,0.2048035454,0.05008178695,0.6113393551
+Unprescribed Opioids,High peer / High access,alpha,NewA,0.1249635927,0.02966370861,0.5934470187
+Unprescribed Opioids,High peer / High access,alpha,EndA,0.1224121799,0.02736818393,0.5589350656
+Unprescribed Opioids,High peer / High access,alpha,MonthsA,2.868068504,0.4980575581,0.4341402213
+Unprescribed Opioids,High peer / High access,beta_U,NewUse,0.1808465228,0.01728276248,0.2389147744
+Unprescribed Opioids,High peer / High access,beta_U,EndActive,0.2048035454,0.01545654977,0.1886753198
+Unprescribed Opioids,High peer / High access,beta_U,NewA,0.1249635927,0.008759110892,0.1752332561
+Unprescribed Opioids,High peer / High access,beta_U,EndA,0.1224121799,0.008108817841,0.1656048002
+Unprescribed Opioids,High peer / High access,beta_U,MonthsA,2.868068504,0.1403070109,0.1223009586
+Unprescribed Opioids,High peer / High access,beta_A,NewUse,0.1808465228,0.008098564156,0.1119535509
+Unprescribed Opioids,High peer / High access,beta_A,EndActive,0.2048035454,0.007312285259,0.08925974945
+Unprescribed Opioids,High peer / High access,beta_A,NewA,0.1249635927,0.003602968758,0.0720803692
+Unprescribed Opioids,High peer / High access,beta_A,EndA,0.1224121799,0.003369370205,0.06881198846
+Unprescribed Opioids,High peer / High access,beta_A,MonthsA,2.868068504,0.0495329807,0.04317625313
+Unprescribed Opioids,High peer / High access,gamma,NewUse,0.1808465228,-0.002218279448,-0.03066522118
+Unprescribed Opioids,High peer / High access,gamma,EndActive,0.2048035454,0.0001178052211,0.001438027121
+Unprescribed Opioids,High peer / High access,gamma,NewA,0.1249635927,0.02516366267,0.5034198789
+Unprescribed Opioids,High peer / High access,gamma,EndA,0.1224121799,0.02317935084,0.4733873471
+Unprescribed Opioids,High peer / High access,gamma,MonthsA,2.868068504,0.6041223156,0.5265933456
+Unprescribed Opioids,High peer / High access,delta_1,NewUse,0.1808465228,-0.001664616568,-0.0230114539
+Unprescribed Opioids,High peer / High access,delta_1,EndActive,0.2048035454,-0.007669212851,-0.09361670028
+Unprescribed Opioids,High peer / High access,delta_1,NewA,0.1249635927,-0.004618835058,-0.09240361453
+Unprescribed Opioids,High peer / High access,delta_1,EndA,0.1224121799,-0.004311343372,-0.08804972215
+Unprescribed Opioids,High peer / High access,delta_1,MonthsA,2.868068504,-0.08003775724,-0.06976625307
+Unprescribed Opioids,High peer / High access,delta_2,NewUse,0.1808465228,-0.000233257913,-0.003224528586
+Unprescribed Opioids,High peer / High access,delta_2,EndActive,0.2048035454,-0.003384998266,-0.0413200643
+Unprescribed Opioids,High peer / High access,delta_2,NewA,0.1249635927,-9.421532389e-05,-0.001884855458
+Unprescribed Opioids,High peer / High access,delta_2,EndA,0.1224121799,-0.004742453734,-0.09685420472
+Unprescribed Opioids,High peer / High access,delta_2,MonthsA,2.868068504,-0.08091496978,-0.07053089008
+Unprescribed Opioids,High peer / High access,rho,NewUse,0.1808465228,0.001085005168,0.01499897747
+Unprescribed Opioids,High peer / High access,rho,EndActive,0.2048035454,0.006944874842,0.08477483664
+Unprescribed Opioids,High peer / High access,rho,NewA,0.1249635927,0.003003869369,0.06009489055
+Unprescribed Opioids,High peer / High access,rho,EndA,0.1224121799,0.003393110735,0.06929683666
+Unprescribed Opioids,High peer / High access,rho,MonthsA,2.868068504,0.05453935888,0.04754014661
+Unprescribed Opioids,High peer / High access,susceptibility,NewUse,0.1808465228,0.02114935319,0.2923660469
+Unprescribed Opioids,High peer / High access,susceptibility,EndActive,0.2048035454,0.01893110174,0.23108855
+Unprescribed Opioids,High peer / High access,susceptibility,NewA,0.1249635927,0.0106033823,0.2121294306
+Unprescribed Opioids,High peer / High access,susceptibility,EndA,0.1224121799,0.009823335509,0.2006200591
+Unprescribed Opioids,High peer / High access,susceptibility,MonthsA,2.868068504,0.1681417504,0.1465635759
+Unprescribed Opioids,High peer / High access,access,NewUse,0.1808465228,0,0
+Unprescribed Opioids,High peer / High access,access,EndActive,0.2048035454,-0.003173031008,-0.03873261814
+Unprescribed Opioids,High peer / High access,access,NewA,0.1249635927,0,0
+Unprescribed Opioids,High peer / High access,access,EndA,0.1224121799,-0.004653615768,-0.09503988433
+Unprescribed Opioids,High peer / High access,access,MonthsA,2.868068504,-0.07979158719,-0.06955167482

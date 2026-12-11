@@ -1,0 +1,7 @@
+Substance,StudyMeasure,Year,Incidence,SE,Role
+Marijuana,Marijuana,2,0.128,0.008,Fit
+Marijuana,Marijuana,3,0.105,0.008,Fit
+Marijuana,Marijuana,4,0.078,0.007,Holdout
+Unprescribed Opioids,Nonmedical prescription analgesics,2,0.064,0.005,Fit
+Unprescribed Opioids,Nonmedical prescription analgesics,3,0.040,0.004,Fit
+Unprescribed Opioids,Nonmedical prescription analgesics,4,0.048,0.004,Holdout

@@ -23,17 +23,20 @@ NAMES = {"Alcohol":"Alcohol","Nicotine (Vaping)":"Nicotine vaping","Marijuana":"
 
 
 class Slides:
-    def __init__(self):
+    def __init__(self, folder=HERE, figures=DATA/"figures", notes="speaker_notes.md", stem="slides"):
+        self.folder = folder
+        self.figures = figures
+        self.stem = stem
         self.deck=Presentation()
         self.deck.slide_width=Inches(W)
         self.deck.slide_height=Inches(H)
-        self.pdf=Canvas(str(HERE/"slides.pdf"),pagesize=(72*W,72*H))
+        self.pdf=Canvas(str(folder/(stem+".pdf")),pagesize=(72*W,72*H))
         import matplotlib
         font=Path(matplotlib.get_data_path())/"fonts"/"ttf"
         for name,file in (("Body","DejaVuSans.ttf"),("Bold","DejaVuSans-Bold.ttf")):
             pdfmetrics.registerFont(TTFont(name,str(font/file)))
         self.number=0
-        self.notes=re.split(r"^## ",(HERE/"speaker_notes.md").read_text(),flags=re.M)[1:]
+        self.notes=re.split(r"^## ",(folder/notes).read_text(),flags=re.M)[1:]
 
     def start(self,kicker,title):
         self.slide=self.deck.slides.add_slide(self.deck.slide_layouts[6])
@@ -81,7 +84,7 @@ class Slides:
             self.pdf.drawString(72*x,72*(H-row)-size*.96,line)
 
     def image(self,name,x,y,w,h):
-        filename=DATA/"figures"/f"{name}.png"
+        filename=self.figures/f"{name}.png"
         with Image.open(filename) as im:
             ratio=im.width/im.height
         scale=min(w/ratio,h)
@@ -89,7 +92,7 @@ class Slides:
         x += (w-width)/2
         y += (h-scale)/2
         self.slide.shapes.add_picture(str(filename),Inches(x),Inches(y),width=Inches(width),height=Inches(scale))
-        self.pdf.drawImage(str(filename),72*x,72*(H-y-scale),72*width,72*scale)
+        self.pdf.drawImage(str(filename),72*x,72*(H-y-scale),72*width,72*scale,mask="auto")
 
     def table(self,x,y,columns,rows,spacing,width):
         self.rect(x-.12,y-.08,width,.47,TEAL)
@@ -103,7 +106,7 @@ class Slides:
                 self.text(x+offset,top,str(text),16,bold=(offset==0))
 
     def save(self):
-        self.deck.save(HERE/"slides.pptx")
+        self.deck.save(self.folder/(self.stem+".pptx"))
         self.pdf.save()
 
 

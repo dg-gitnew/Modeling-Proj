@@ -1,5 +1,9 @@
 # Modeling substance use among college students
 
+**Final submission:** [Open the report, slide deck, speaker notes, executed notebook, and results](final_submission). The primary individual model now uses chronological monthly probabilities generated from the changing campus trajectory. Use the [final submission instructions](final_submission/README.md) for the current workflow.
+
+## Earlier office-hours revision
+
 MATH 4470 final project for Professor Slyman. The December 11 office-hours revision uses two complementary models for alcohol, nicotine vaping, marijuana and unprescribed opioids.
 
 - An open SUAR population ODE estimates campus counts, equilibrium and the peer-only threshold.

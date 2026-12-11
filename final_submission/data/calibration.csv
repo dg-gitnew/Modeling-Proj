@@ -1,0 +1,7 @@
+Substance,StudyMeasure,Year,Role,Observed,SE,Original,Final
+Marijuana,Marijuana,2,Fit,0.128,0.008,0.155109442,0.119974223
+Marijuana,Marijuana,3,Fit,0.105,0.008,0.1479101082,0.1131749718
+Marijuana,Marijuana,4,Holdout,0.078,0.007,0.1443223462,0.1097219066
+Unprescribed Opioids,Nonmedical prescription analgesics,2,Fit,0.064,0.005,0.01811835337,0.04722086206
+Unprescribed Opioids,Nonmedical prescription analgesics,3,Fit,0.04,0.004,0.01819855747,0.04960814565
+Unprescribed Opioids,Nonmedical prescription analgesics,4,Holdout,0.048,0.004,0.01828689254,0.05151682058

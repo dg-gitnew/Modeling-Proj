@@ -1,0 +1,1 @@
+Passed conservation, nonnegativity, equilibrium root, reduced Jacobian, stability exchange, matrix stochasticity (every scenario), chronological propagation, first-passage masses, restricted and conditional time, occupation, transition counts, cohort variance, reproducibility and Monte Carlo checks.

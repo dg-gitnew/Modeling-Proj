@@ -1,0 +1,12 @@
+test_calibration_and_results (test_final_submission.FinalSubmissionTests.test_calibration_and_results) ... ok
+test_invalid_step_fails (test_final_submission.FinalSubmissionTests.test_invalid_step_fails) ... ok
+test_known_chronological_product (test_final_submission.FinalSubmissionTests.test_known_chronological_product) ... ok
+test_unreachable_first_hit (test_final_submission.FinalSubmissionTests.test_unreachable_first_hit) ... ok
+test_generated_results_and_mc (test_revision.RevisionChecks.test_generated_results_and_mc) ... ok
+test_markov_and_income_assignment (test_revision.RevisionChecks.test_markov_and_income_assignment) ... ok
+test_population (test_revision.RevisionChecks.test_population) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.319s
+
+OK
